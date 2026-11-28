@@ -4,7 +4,7 @@ publish_date: 2026-11-29
 slot: "18:43"
 series: shortcuts
 topic: "Ctrl + Shift + T: يرجّع التاب اللي قفلته"
-status: سكربت
+status: معتمد
 version: 1
 target_length_s: 46
 researched_at: 2026-11-28
@@ -91,3 +91,15 @@ researched_at: 2026-11-28
 - **لا تعرض ولا تذكر** استرجاع نافذة كاملة، ولا Firefox، ولا File Explorer/Terminal، ولا InPrivate (محذوفة، شوف المراجع).
 - ما فيه أسعار ولا FPS.
 - عدد كلمات التعليق ≈ 88 كلمة ← ~43ث كلام + الختام ≈ 46ث (ضمن 40–60).
+
+## التدقيق — جولة 1 — 2026-11-28 20:35
+**النتيجة: معتمد**
+| # | البند | الحالة | الملاحظة/التصحيح المطلوب (مع المصدر الصحيح) |
+|---|---|---|---|
+| 1 | Ctrl + Shift + T يرجّع التاب (Edge) | ✅ | Microsoft Support (Edge shortcuts، Edge for Windows): "Reopen the last closed tab, and switch to it". |
+| 2 | الضغط مرة ثانية يرجّع اللي قبله بالترتيب | ✅ | Edge Learning Center: "If you enter it again, it will open other closed tabs in reverse order". |
+| 3 | يشتغل في Chrome | ✅ | Chrome Help (Windows): "Reopen previously closed tabs in the order they were closed — Ctrl + Shift + t". |
+| 4 | Ctrl + H السجل / Ctrl + W يقفل التاب | ✅ | Edge: "Open History" / "Close the current tab"؛ Chrome: "Open the History page in a new tab" / "Close the current tab". |
+| 5 | "تدوّر في السجل" للتاب القديم | ✅ | Edge Learning Center: "search your browser's History". |
+| 6 | التعليق الصوتي ↔ الكابشن | ✅ | 13 جملة بـ 13، نفس المعنى؛ Control/تي/إتش/دبليو صحيحة. |
+| 7 | القواعد العامة والتكرار | ✅ | مؤشر سهم فقط، بدون شعارات، الموضوع غير منشور سابقاً (published.md فيه Win+Shift+S و Ctrl+Shift+Esc فقط). |
