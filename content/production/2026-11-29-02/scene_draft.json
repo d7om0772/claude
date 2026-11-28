@@ -1,0 +1,364 @@
+{
+ "id": "2026-11-29-02",
+ "series": "shortcuts",
+ "style": "13_mini_desk_diorama",
+ "camera": {
+  "variant": 2
+ },
+ "header": {
+  "label": "اختصارات ويندوز",
+  "dots": 3
+ },
+ "hook": {
+  "title": {
+   "main": "قفلت التاب **بالغلط**؟",
+   "desc": "Ctrl + Shift + T",
+   "desc_at": "w2"
+  }
+ },
+ "events": [
+  {
+   "el": "E01",
+   "start": 0,
+   "end": 2.4,
+   "params": {
+    "big": "",
+    "text": "",
+    "clock": false
+   }
+  },
+  {
+   "el": "E09",
+   "start": 0,
+   "end": 2.4,
+   "params": {
+    "tabs": [
+     "بحث",
+     "فيديو",
+     "المستند"
+    ]
+   }
+  },
+  {
+   "el": "X01",
+   "start": 0,
+   "end": "w7.end",
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "؟",
+    "size": 0.3
+   }
+  },
+  {
+   "el": "T",
+   "start": "w5",
+   "end": "w7.end",
+   "params": {
+    "cam": "main",
+    "main": "لا **تدوّر** عليه من جديد"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w5",
+   "end": "w7.end",
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "؟",
+    "size": 0.3
+   }
+  },
+  {
+   "el": "E03",
+   "start": "w8",
+   "end": "w18.end",
+   "params": {
+    "index": 1,
+    "label": "الاختصار الأول",
+    "keys": [
+     "Ctrl",
+     "Shift",
+     "T"
+    ],
+    "key_times": [
+     "w9",
+     "w11",
+     "w13"
+    ],
+    "desc": "يرجّع آخر تاب قفلته",
+    "desc_at": "w15"
+   }
+  },
+  {
+   "el": "E10",
+   "start": "w15",
+   "end": "w18.end",
+   "params": {
+    "tabs": [
+     "بحث",
+     "فيديو",
+     "المستند"
+    ]
+   }
+  },
+  {
+   "el": "E09",
+   "start": "w19",
+   "end": "w22.end",
+   "params": {
+    "tabs": [
+     "بحث",
+     "المستند",
+     "فيديو"
+    ]
+   }
+  },
+  {
+   "el": "T",
+   "start": "w19",
+   "end": "w25.end",
+   "params": {
+    "cam": "main",
+    "chip": "قفلت أكثر من تاب؟",
+    "keys": [
+     "Ctrl",
+     "Shift",
+     "T"
+    ],
+    "key_times": [
+     "w23",
+     "w24",
+     "w25"
+    ],
+    "desc": "اضغطها مرة ثانية",
+    "desc_at": "w23"
+   }
+  },
+  {
+   "el": "E04",
+   "start": "w23",
+   "end": "w25.end",
+   "params": {
+    "keys": [
+     "Ctrl",
+     "Shift",
+     "T"
+    ],
+    "key_times": [
+     "w23",
+     "w24",
+     "w25"
+    ]
+   }
+  },
+  {
+   "el": "E10",
+   "start": "w26",
+   "end": "w34.end",
+   "params": {
+    "tabs": [
+     "بحث",
+     "المستند",
+     "فيديو"
+    ]
+   }
+  },
+  {
+   "el": "T",
+   "start": "w26",
+   "end": "w34.end",
+   "params": {
+    "cam": "main",
+    "main": "ترجع **بالترتيب**",
+    "desc": "من آخر واحد قفلته",
+    "desc_at": "w31"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w35",
+   "end": "w40.end",
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "Edge  /  Chrome",
+    "size": 0.11
+   }
+  },
+  {
+   "el": "T",
+   "start": "w35",
+   "end": "w40.end",
+   "params": {
+    "cam": "screens",
+    "main": "يشتغل في **Edge** و **Chrome**"
+   }
+  },
+  {
+   "el": "T",
+   "start": "w41",
+   "end": "w45.end",
+   "params": {
+    "cam": "main",
+    "main": "التاب اللي قفلته **من زمان**؟"
+   }
+  },
+  {
+   "el": "E03",
+   "start": "w46",
+   "end": "w51.end",
+   "params": {
+    "index": 2,
+    "label": "الاختصار الثاني",
+    "keys": [
+     "Ctrl",
+     "H"
+    ],
+    "key_times": [
+     "w46",
+     "w48"
+    ],
+    "desc": "يفتح لك **السجل**",
+    "desc_at": "w49"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w49",
+   "end": "w54.end",
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "السجل",
+    "size": 0.2
+   }
+  },
+  {
+   "el": "T",
+   "start": "w52",
+   "end": "w56.end",
+   "params": {
+    "cam": "main",
+    "main": "دوّر على **الموقع** وترجّعه"
+   }
+  },
+  {
+   "el": "E10",
+   "start": "w55",
+   "end": "w56.end",
+   "params": {
+    "tabs": [
+     "بحث",
+     "فيديو",
+     "المستند"
+    ]
+   }
+  },
+  {
+   "el": "E03",
+   "start": "w57",
+   "end": "w68.end",
+   "params": {
+    "index": 3,
+    "label": "انتبه",
+    "keys": [
+     "Ctrl",
+     "W"
+    ],
+    "key_times": [
+     "w58",
+     "w60"
+    ],
+    "desc": "!!يقفل التاب اللي أنت فيه!!",
+    "desc_at": "w61"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w61",
+   "end": "w68.end",
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "انتبه",
+    "size": 0.2
+   }
+  },
+  {
+   "el": "E15",
+   "start": "w69",
+   "end": "w74.end",
+   "params": {
+    "text": "احفظ",
+    "title": "احفظها",
+    "desc": "Ctrl + Shift + T"
+   }
+  },
+  {
+   "el": "E04",
+   "start": "w69",
+   "end": "w74.end",
+   "params": {
+    "keys": [
+     "Ctrl",
+     "Shift",
+     "T"
+    ],
+    "key_times": [
+     "w70",
+     "w72",
+     "w74"
+    ]
+   }
+  },
+  {
+   "el": "E16",
+   "start": "w75",
+   "end": "w81.end",
+   "params": {
+    "text": "علّمه",
+    "title": "تستخدمه ولا أول مرة؟",
+    "desc": "اكتبها بالتعليقات"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w46",
+   "end": "w56.end",
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "Ctrl + H",
+    "size": 0.16
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w57",
+   "end": "w68.end",
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "Ctrl + W",
+    "size": 0.16
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "t": "w4",
+   "name": "gs_swipe_grass2"
+  },
+  {
+   "t": "w38",
+   "name": "gs_selection9_fwd"
+  },
+  {
+   "t": "w55",
+   "name": "gs_selection12_fwd"
+  }
+ ],
+ "auto_sfx": true
+}
