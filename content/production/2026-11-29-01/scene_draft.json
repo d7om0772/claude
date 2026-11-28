@@ -1,0 +1,361 @@
+{
+ "id": "2026-11-29-01",
+ "series": "budget-builds",
+ "style": "15_iso_build_drop",
+ "camera": {
+  "variant": 1
+ },
+ "budget": 6000,
+ "goal": "ITX",
+ "hook_ghosts": [
+  "psu"
+ ],
+ "header": {
+  "label": "تجميعة 6,000 ريال",
+  "counter": {
+   "label": "باقي",
+   "start": 6000
+  }
+ },
+ "hook": {
+  "title": {
+   "main": "عندك **6,000** ريال؟",
+   "desc": "صغير · ITX",
+   "desc_at": "w5"
+  }
+ },
+ "events": [
+  {
+   "el": "E01",
+   "start": 0,
+   "end": "w7.end",
+   "params": {
+    "goal": "ITX"
+   }
+  },
+  {
+   "el": "E02",
+   "start": 0,
+   "end": "w14.end",
+   "params": {
+    "goal": "ITX"
+   }
+  },
+  {
+   "el": "T",
+   "start": "w8",
+   "end": "w14.end",
+   "params": {
+    "chip": "Mini-ITX",
+    "main": "تجميعة **ITX** صغيرة",
+    "size": "mid",
+    "desc": "الكيس تقريباً 18 لتر · 18L",
+    "desc_at": "w13"
+   }
+  },
+  {
+   "el": "T",
+   "start": "w15",
+   "end": "w19.end",
+   "params": {
+    "chip": "SFX",
+    "main": "الحجم الصغير له !!ضريبة!!",
+    "size": "mid"
+   }
+  },
+  {
+   "el": "E08",
+   "start": "w23",
+   "end": "w31.end",
+   "params": {
+    "title": "باور 850W",
+    "bars": [
+     {
+      "label": "SFX",
+      "value": 699,
+      "unit": "ريال"
+     },
+     {
+      "label": "ATX",
+      "value": 399,
+      "unit": "ريال"
+     }
+    ]
+   }
+  },
+  {
+   "el": "T",
+   "start": "w20",
+   "end": "w31.end",
+   "params": {
+    "chip": "باور 850W",
+    "main": "SFX بـ !!699!! ريال",
+    "size": "mid",
+    "desc": "ATX بنفس القوة 399",
+    "desc_at": "w28"
+   }
+  },
+  {
+   "el": "E08",
+   "start": "w32",
+   "end": "w40.end",
+   "params": {
+    "title": "رام 16GB",
+    "bars": [
+     {
+      "label": "DDR5",
+      "value": 1150,
+      "unit": "ريال"
+     },
+     {
+      "label": "DDR4",
+      "value": 625,
+      "unit": "ريال"
+     }
+    ]
+   }
+  },
+  {
+   "el": "T",
+   "start": "w32",
+   "end": "w40.end",
+   "params": {
+    "chip": "رام 16GB",
+    "main": "DDR5 بـ !!1,150!! ريال",
+    "size": "mid",
+    "desc": "فرحنا لـ DDR4",
+    "desc_at": "w40"
+   }
+  },
+  {
+   "el": "E03",
+   "start": "w41",
+   "end": "w42.end"
+  },
+  {
+   "el": "T",
+   "start": "w41",
+   "end": "w42.end",
+   "params": {
+    "chip": "DDR4",
+    "main": "عشان **الكرت**",
+    "size": "mid"
+   }
+  },
+  {
+   "el": "E07",
+   "start": "w43",
+   "end": "w49.end",
+   "params": {
+    "part": "gpu",
+    "category": "كرت الشاشة",
+    "name": "ASUS Dual RTX 5060",
+    "list_name": "Dual RTX 5060",
+    "drop_at": "w44",
+    "price": 2350,
+    "price_at": "w49",
+    "desc": "8GB GDDR7",
+    "desc_at": "w47"
+   }
+  },
+  {
+   "el": "E04",
+   "start": "w50",
+   "end": "w54.end",
+   "params": {
+    "part": "cpu",
+    "category": "المعالج",
+    "name": "Core i5-12400F",
+    "list_name": "Core i5-12400F",
+    "drop_at": "w51",
+    "price": 552,
+    "price_at": "w54",
+    "desc": "6 أنوية · LGA1700",
+    "desc_at": "w52"
+   }
+  },
+  {
+   "el": "E04",
+   "start": "w55",
+   "end": "w58.end",
+   "params": {
+    "part": "cooler",
+    "category": "مبرد هوائي",
+    "name": "Thermalright Assassin X120 SE",
+    "size": "sm",
+    "list_name": "Assassin X120 SE",
+    "drop_at": "w56",
+    "price": 75,
+    "price_at": "w58",
+    "desc": "148mm",
+    "desc_at": "w57"
+   }
+  },
+  {
+   "el": "E04",
+   "start": "w59",
+   "end": "w65.end",
+   "params": {
+    "part": "mobo",
+    "category": "الماذربورد",
+    "name": "ASUS PRIME H610I-PLUS D4",
+    "size": "xs",
+    "list_name": "PRIME H610I-PLUS D4",
+    "drop_at": "w60",
+    "price": 519,
+    "price_at": "w65",
+    "desc": "Mini-ITX · DDR4",
+    "desc_at": "w62"
+   }
+  },
+  {
+   "el": "E04",
+   "start": "w66",
+   "end": "w71.end",
+   "params": {
+    "part": "ram",
+    "category": "الرام",
+    "name": "XPG 16GB DDR4 3200",
+    "en": true,
+    "list_name": "XPG 16GB DDR4",
+    "drop_at": "w67",
+    "price": 625,
+    "price_at": "w71",
+    "desc": "CL16 · XMP",
+    "desc_at": "w69"
+   }
+  },
+  {
+   "el": "E04",
+   "start": "w72",
+   "end": "w76.end",
+   "params": {
+    "part": "ssd",
+    "category": "التخزين",
+    "name": "SanDisk SSD Plus 1TB",
+    "size": "sm",
+    "list_name": "SanDisk 1TB",
+    "drop_at": "w73",
+    "price": 579,
+    "price_at": "w76",
+    "desc": "NVMe Gen3",
+    "desc_at": "w74"
+   }
+  },
+  {
+   "el": "E10",
+   "start": "w77",
+   "end": "w82.end",
+   "params": {
+    "part": "psu",
+    "category": "الباور",
+    "name": "Lian Li SP850 V2",
+    "list_name": "Lian Li SP850",
+    "drop_at": "w78",
+    "price": 699,
+    "price_at": "w82",
+    "desc": "SFX · 850W",
+    "desc_at": "w80"
+   }
+  },
+  {
+   "el": "E11",
+   "start": "w83",
+   "end": "w88.end",
+   "params": {
+    "category": "الكيس",
+    "name": "Cooler Master NR200P",
+    "size": "sm",
+    "list_name": "NR200P",
+    "price": 499,
+    "price_at": "w88",
+    "desc": "18L · Mini-ITX",
+    "desc_at": "w86"
+   }
+  },
+  {
+   "el": "E12",
+   "start": "w89",
+   "end": "w93.end",
+   "params": {
+    "total": 5898,
+    "title": "المجموع **5,898** · الباقي ++102++",
+    "desc": "أسعار Amazon.sa بتاريخ 28 نوفمبر، شاملة الضريبة، وممكن تتغير · الكيس + شحن 12 ريال"
+   }
+  },
+  {
+   "el": "E13",
+   "start": "w94",
+   "end": "w104.end",
+   "params": {
+    "res": "1080p",
+    "fps": 89,
+    "plus": false,
+    "chips": [
+     "Ultra",
+     "متوسط 11 لعبة",
+     "تقريبي"
+    ],
+    "title": "جدول Tom's Hardware للكرت",
+    "desc": "RTX 5060 · 1080p Ultra · تقريباً 89 FPS",
+    "desc_at": "w102"
+   }
+  },
+  {
+   "el": "E14",
+   "start": "w105",
+   "end": "w113.end",
+   "params": {
+    "title": "جهاز صغير ولا كيس كبير؟",
+    "desc": "اكتبها بالتعليقات"
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "t": "w26",
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": "w37",
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": "w49",
+   "name": "gs_coins3"
+  },
+  {
+   "t": "w54",
+   "name": "gs_coins3"
+  },
+  {
+   "t": "w58",
+   "name": "gs_coins3"
+  },
+  {
+   "t": "w65",
+   "name": "gs_coins3"
+  },
+  {
+   "t": "w71",
+   "name": "gs_coins3"
+  },
+  {
+   "t": "w76",
+   "name": "gs_coins3"
+  },
+  {
+   "t": "w82",
+   "name": "gs_coins3"
+  },
+  {
+   "t": "w88",
+   "name": "gs_coins3"
+  },
+  {
+   "t": "w89",
+   "name": "gs_notification2"
+  }
+ ],
+ "auto_sfx": true
+}

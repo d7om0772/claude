@@ -1,0 +1,1321 @@
+{
+ "id": "2026-11-29-01",
+ "series": "budget-builds",
+ "style": "15_iso_build_drop",
+ "camera": {
+  "variant": 1
+ },
+ "budget": 6000,
+ "goal": "ITX",
+ "hook_ghosts": [
+  "psu"
+ ],
+ "header": {
+  "label": "تجميعة 6,000 ريال",
+  "counter": {
+   "label": "باقي",
+   "start": 6000
+  }
+ },
+ "hook": {
+  "title": {
+   "main": "عندك **6,000** ريال؟",
+   "desc": "صغير · ITX",
+   "desc_at": 1.76
+  }
+ },
+ "duration": 73.347,
+ "fps": 30,
+ "closing": {
+  "start": 70.747
+ },
+ "captions": {
+  "lines": [
+   {
+    "start": 0.0,
+    "end": 1.76,
+    "words": [
+     {
+      "w": "عندك",
+      "start": 0.0,
+      "end": 0.3
+     },
+     {
+      "w": "6,000",
+      "start": 0.3,
+      "end": 0.56
+     },
+     {
+      "w": "ريال",
+      "start": 0.72,
+      "end": 1.14
+     },
+     {
+      "w": "وتبي",
+      "start": 1.14,
+      "end": 1.54
+     },
+     {
+      "w": "جهاز",
+      "start": 1.54,
+      "end": 1.76
+     }
+    ]
+   },
+   {
+    "start": 1.76,
+    "end": 2.64,
+    "words": [
+     {
+      "w": "صغير",
+      "start": 1.76,
+      "end": 2.0
+     },
+     {
+      "w": "على",
+      "start": 2.0,
+      "end": 2.12
+     },
+     {
+      "w": "مكتبك؟",
+      "start": 2.12,
+      "end": 2.64
+     }
+    ]
+   },
+   {
+    "start": 2.64,
+    "end": 4.58,
+    "words": [
+     {
+      "w": "هذي",
+      "start": 2.64,
+      "end": 3.08
+     },
+     {
+      "w": "تجميعة",
+      "start": 3.08,
+      "end": 3.96
+     },
+     {
+      "w": "ITX",
+      "start": 3.96,
+      "end": 4.58
+     }
+    ]
+   },
+   {
+    "start": 4.58,
+    "end": 6.88,
+    "words": [
+     {
+      "w": "وكيسها",
+      "start": 4.58,
+      "end": 5.28
+     },
+     {
+      "w": "تقريباً",
+      "start": 5.28,
+      "end": 5.64
+     },
+     {
+      "w": "18",
+      "start": 5.64,
+      "end": 5.88
+     },
+     {
+      "w": "لتر",
+      "start": 5.88,
+      "end": 6.88
+     }
+    ]
+   },
+   {
+    "start": 6.886,
+    "end": 8.42,
+    "words": [
+     {
+      "w": "بس",
+      "start": 6.886,
+      "end": 7.0
+     },
+     {
+      "w": "الحجم",
+      "start": 7.0,
+      "end": 7.38
+     },
+     {
+      "w": "الصغير",
+      "start": 7.38,
+      "end": 7.7
+     },
+     {
+      "w": "له",
+      "start": 7.7,
+      "end": 7.82
+     },
+     {
+      "w": "ضريبة",
+      "start": 7.82,
+      "end": 8.42
+     }
+    ]
+   },
+   {
+    "start": 8.42,
+    "end": 11.44,
+    "words": [
+     {
+      "w": "باور",
+      "start": 8.42,
+      "end": 9.1
+     },
+     {
+      "w": "SFX",
+      "start": 9.1,
+      "end": 9.64
+     },
+     {
+      "w": "بـ",
+      "start": 9.64,
+      "end": 10.18
+     },
+     {
+      "w": "850",
+      "start": 9.64,
+      "end": 10.18
+     },
+     {
+      "w": "واط",
+      "start": 10.48,
+      "end": 10.8
+     },
+     {
+      "w": "سعره",
+      "start": 10.8,
+      "end": 11.44
+     }
+    ]
+   },
+   {
+    "start": 12.04,
+    "end": 12.72,
+    "words": [
+     {
+      "w": "699",
+      "start": 12.04,
+      "end": 12.72
+     }
+    ]
+   },
+   {
+    "start": 12.765,
+    "end": 14.36,
+    "words": [
+     {
+      "w": "والـ",
+      "start": 12.765,
+      "end": 13.2
+     },
+     {
+      "w": "ATX",
+      "start": 12.765,
+      "end": 13.2
+     },
+     {
+      "w": "بنفس",
+      "start": 13.2,
+      "end": 13.48
+     },
+     {
+      "w": "القوة",
+      "start": 13.48,
+      "end": 13.78
+     },
+     {
+      "w": "399",
+      "start": 13.78,
+      "end": 14.36
+     }
+    ]
+   },
+   {
+    "start": 15.278,
+    "end": 17.96,
+    "words": [
+     {
+      "w": "وأرخص",
+      "start": 15.278,
+      "end": 15.96
+     },
+     {
+      "w": "16GB",
+      "start": 15.96,
+      "end": 16.58
+     },
+     {
+      "w": "DDR5",
+      "start": 16.58,
+      "end": 17.14
+     },
+     {
+      "w": "لقيناها",
+      "start": 17.14,
+      "end": 17.58
+     },
+     {
+      "w": "بـ",
+      "start": 17.58,
+      "end": 17.96
+     },
+     {
+      "w": "1,150",
+      "start": 17.58,
+      "end": 17.96
+     }
+    ]
+   },
+   {
+    "start": 19.122,
+    "end": 21.32,
+    "words": [
+     {
+      "w": "فرحنا",
+      "start": 19.122,
+      "end": 19.4
+     },
+     {
+      "w": "لـ",
+      "start": 19.4,
+      "end": 19.58
+     },
+     {
+      "w": "DDR4",
+      "start": 19.58,
+      "end": 20.06
+     },
+     {
+      "w": "عشان",
+      "start": 20.06,
+      "end": 20.34
+     },
+     {
+      "w": "الكرت",
+      "start": 20.34,
+      "end": 21.32
+     }
+    ]
+   },
+   {
+    "start": 21.243,
+    "end": 24.6,
+    "words": [
+     {
+      "w": "الكرت",
+      "start": 21.243,
+      "end": 22.0
+     },
+     {
+      "w": "ASUS",
+      "start": 22.0,
+      "end": 22.7
+     },
+     {
+      "w": "Dual",
+      "start": 22.7,
+      "end": 22.96
+     },
+     {
+      "w": "RTX",
+      "start": 22.96,
+      "end": 23.5
+     },
+     {
+      "w": "5060",
+      "start": 23.5,
+      "end": 24.6
+     }
+    ]
+   },
+   {
+    "start": 24.6,
+    "end": 26.34,
+    "words": [
+     {
+      "w": "بـ",
+      "start": 24.6,
+      "end": 25.38
+     },
+     {
+      "w": "2,350",
+      "start": 25.8,
+      "end": 26.34
+     }
+    ]
+   },
+   {
+    "start": 26.34,
+    "end": 29.18,
+    "words": [
+     {
+      "w": "المعالج",
+      "start": 26.34,
+      "end": 27.36
+     },
+     {
+      "w": "Core",
+      "start": 27.36,
+      "end": 27.66
+     },
+     {
+      "w": "i5-12400F",
+      "start": 27.66,
+      "end": 29.18
+     }
+    ]
+   },
+   {
+    "start": 29.18,
+    "end": 30.22,
+    "words": [
+     {
+      "w": "بـ",
+      "start": 29.18,
+      "end": 30.22
+     },
+     {
+      "w": "552",
+      "start": 29.18,
+      "end": 30.22
+     }
+    ]
+   },
+   {
+    "start": 30.82,
+    "end": 32.8,
+    "words": [
+     {
+      "w": "ومبرد",
+      "start": 30.82,
+      "end": 31.76
+     },
+     {
+      "w": "Thermalright",
+      "start": 31.76,
+      "end": 32.46
+     },
+     {
+      "w": "بـ",
+      "start": 32.46,
+      "end": 32.8
+     },
+     {
+      "w": "75",
+      "start": 32.46,
+      "end": 32.8
+     }
+    ]
+   },
+   {
+    "start": 32.8,
+    "end": 35.12,
+    "words": [
+     {
+      "w": "الماذربورد",
+      "start": 32.8,
+      "end": 34.36
+     },
+     {
+      "w": "ASUS",
+      "start": 34.36,
+      "end": 34.72
+     },
+     {
+      "w": "PRIME",
+      "start": 34.72,
+      "end": 35.12
+     }
+    ]
+   },
+   {
+    "start": 35.12,
+    "end": 36.98,
+    "words": [
+     {
+      "w": "H610I-PLUS",
+      "start": 35.12,
+      "end": 36.3
+     },
+     {
+      "w": "D4",
+      "start": 36.3,
+      "end": 36.98
+     }
+    ]
+   },
+   {
+    "start": 36.98,
+    "end": 38.14,
+    "words": [
+     {
+      "w": "بـ",
+      "start": 36.98,
+      "end": 38.14
+     },
+     {
+      "w": "519",
+      "start": 36.98,
+      "end": 38.14
+     }
+    ]
+   },
+   {
+    "start": 38.4,
+    "end": 41.54,
+    "words": [
+     {
+      "w": "الرام",
+      "start": 38.4,
+      "end": 39.72
+     },
+     {
+      "w": "XPG",
+      "start": 39.72,
+      "end": 40.32
+     },
+     {
+      "w": "16GB",
+      "start": 40.32,
+      "end": 40.92
+     },
+     {
+      "w": "DDR4",
+      "start": 40.92,
+      "end": 41.54
+     }
+    ]
+   },
+   {
+    "start": 41.54,
+    "end": 42.26,
+    "words": [
+     {
+      "w": "بـ",
+      "start": 41.54,
+      "end": 42.26
+     },
+     {
+      "w": "625",
+      "start": 41.54,
+      "end": 42.26
+     }
+    ]
+   },
+   {
+    "start": 42.92,
+    "end": 44.82,
+    "words": [
+     {
+      "w": "التخزين",
+      "start": 42.92,
+      "end": 43.92
+     },
+     {
+      "w": "SanDisk",
+      "start": 43.92,
+      "end": 44.46
+     },
+     {
+      "w": "1TB",
+      "start": 44.46,
+      "end": 44.82
+     }
+    ]
+   },
+   {
+    "start": 44.82,
+    "end": 46.42,
+    "words": [
+     {
+      "w": "بـ",
+      "start": 44.82,
+      "end": 45.82
+     },
+     {
+      "w": "579",
+      "start": 46.06,
+      "end": 46.42
+     }
+    ]
+   },
+   {
+    "start": 46.42,
+    "end": 48.94,
+    "words": [
+     {
+      "w": "الباور",
+      "start": 46.42,
+      "end": 47.44
+     },
+     {
+      "w": "Lian",
+      "start": 47.44,
+      "end": 48.0
+     },
+     {
+      "w": "Li",
+      "start": 48.0,
+      "end": 48.18
+     },
+     {
+      "w": "SP850",
+      "start": 48.18,
+      "end": 48.94
+     }
+    ]
+   },
+   {
+    "start": 48.94,
+    "end": 50.3,
+    "words": [
+     {
+      "w": "بـ",
+      "start": 48.94,
+      "end": 49.76
+     },
+     {
+      "w": "699",
+      "start": 49.98,
+      "end": 50.3
+     }
+    ]
+   },
+   {
+    "start": 50.3,
+    "end": 53.08,
+    "words": [
+     {
+      "w": "والكيس",
+      "start": 50.3,
+      "end": 51.42
+     },
+     {
+      "w": "Cooler",
+      "start": 51.42,
+      "end": 51.78
+     },
+     {
+      "w": "Master",
+      "start": 51.78,
+      "end": 52.02
+     },
+     {
+      "w": "NR200P",
+      "start": 52.02,
+      "end": 53.08
+     }
+    ]
+   },
+   {
+    "start": 53.08,
+    "end": 54.0,
+    "words": [
+     {
+      "w": "بـ",
+      "start": 53.08,
+      "end": 54.0
+     },
+     {
+      "w": "499",
+      "start": 53.08,
+      "end": 54.0
+     }
+    ]
+   },
+   {
+    "start": 54.6,
+    "end": 55.64,
+    "words": [
+     {
+      "w": "المجموع",
+      "start": 54.6,
+      "end": 55.64
+     }
+    ]
+   },
+   {
+    "start": 56.78,
+    "end": 57.78,
+    "words": [
+     {
+      "w": "5,898",
+      "start": 56.78,
+      "end": 57.5
+     },
+     {
+      "w": "ريال",
+      "start": 57.5,
+      "end": 57.78
+     }
+    ]
+   },
+   {
+    "start": 57.78,
+    "end": 58.66,
+    "words": [
+     {
+      "w": "والباقي",
+      "start": 57.78,
+      "end": 58.48
+     },
+     {
+      "w": "102",
+      "start": 58.48,
+      "end": 58.66
+     }
+    ]
+   },
+   {
+    "start": 58.88,
+    "end": 60.72,
+    "words": [
+     {
+      "w": "وحسب",
+      "start": 58.88,
+      "end": 59.86
+     },
+     {
+      "w": "جدول",
+      "start": 59.86,
+      "end": 60.12
+     },
+     {
+      "w": "Tom's",
+      "start": 60.12,
+      "end": 60.334
+     },
+     {
+      "w": "Hardware",
+      "start": 60.334,
+      "end": 60.72
+     }
+    ]
+   },
+   {
+    "start": 60.72,
+    "end": 62.38,
+    "words": [
+     {
+      "w": "الكرت",
+      "start": 60.72,
+      "end": 61.26
+     },
+     {
+      "w": "هذا",
+      "start": 61.26,
+      "end": 61.42
+     },
+     {
+      "w": "على",
+      "start": 61.42,
+      "end": 61.66
+     },
+     {
+      "w": "1080p",
+      "start": 61.66,
+      "end": 62.38
+     }
+    ]
+   },
+   {
+    "start": 62.38,
+    "end": 63.96,
+    "words": [
+     {
+      "w": "تقريباً",
+      "start": 62.38,
+      "end": 63.08
+     },
+     {
+      "w": "89",
+      "start": 63.08,
+      "end": 63.48
+     },
+     {
+      "w": "FPS",
+      "start": 63.48,
+      "end": 63.96
+     }
+    ]
+   },
+   {
+    "start": 63.96,
+    "end": 64.94,
+    "words": [
+     {
+      "w": "وش",
+      "start": 63.96,
+      "end": 64.46
+     },
+     {
+      "w": "تفضّل",
+      "start": 64.46,
+      "end": 64.94
+     }
+    ]
+   },
+   {
+    "start": 64.94,
+    "end": 67.18,
+    "words": [
+     {
+      "w": "جهاز",
+      "start": 64.94,
+      "end": 65.6
+     },
+     {
+      "w": "صغير",
+      "start": 65.6,
+      "end": 66.06
+     },
+     {
+      "w": "ولا",
+      "start": 66.06,
+      "end": 66.52
+     },
+     {
+      "w": "كيس",
+      "start": 66.52,
+      "end": 66.82
+     },
+     {
+      "w": "كبير؟",
+      "start": 66.82,
+      "end": 67.18
+     }
+    ]
+   },
+   {
+    "start": 67.18,
+    "end": 68.48,
+    "words": [
+     {
+      "w": "اكتبها",
+      "start": 67.18,
+      "end": 67.86
+     },
+     {
+      "w": "بالتعليقات",
+      "start": 67.86,
+      "end": 68.48
+     }
+    ]
+   },
+   {
+    "start": 68.48,
+    "end": 70.34,
+    "words": [
+     {
+      "w": "تابع",
+      "start": 68.48,
+      "end": 69.14
+     },
+     {
+      "w": "تيربو",
+      "start": 69.14,
+      "end": 69.44
+     },
+     {
+      "w": "عشان",
+      "start": 69.44,
+      "end": 69.68
+     },
+     {
+      "w": "ما",
+      "start": 69.68,
+      "end": 69.78
+     },
+     {
+      "w": "يفوتك",
+      "start": 69.78,
+      "end": 70.12
+     },
+     {
+      "w": "الجاي",
+      "start": 70.12,
+      "end": 70.34
+     }
+    ]
+   }
+  ]
+ },
+ "loop": {
+  "start": 72.347,
+  "dur": 1.0
+ },
+ "events": [
+  {
+   "el": "E01",
+   "start": 0.0,
+   "end": 2.64,
+   "params": {
+    "goal": "ITX"
+   }
+  },
+  {
+   "el": "E02",
+   "start": 0.0,
+   "end": 6.88,
+   "params": {
+    "goal": "ITX"
+   }
+  },
+  {
+   "el": "T",
+   "start": 2.64,
+   "end": 6.88,
+   "params": {
+    "chip": "Mini-ITX",
+    "main": "تجميعة **ITX** صغيرة",
+    "size": "mid",
+    "desc": "الكيس تقريباً 18 لتر · 18L",
+    "desc_at": 5.64
+   }
+  },
+  {
+   "el": "T",
+   "start": 6.886,
+   "end": 8.42,
+   "params": {
+    "chip": "SFX",
+    "main": "الحجم الصغير له !!ضريبة!!",
+    "size": "mid"
+   }
+  },
+  {
+   "el": "T",
+   "start": 8.42,
+   "end": 14.36,
+   "params": {
+    "chip": "باور 850W",
+    "main": "SFX بـ !!699!! ريال",
+    "size": "mid",
+    "desc": "ATX بنفس القوة 399",
+    "desc_at": 12.765
+   }
+  },
+  {
+   "el": "E08",
+   "start": 9.64,
+   "end": 14.36,
+   "params": {
+    "title": "باور 850W",
+    "bars": [
+     {
+      "label": "SFX",
+      "value": 699,
+      "unit": "ريال"
+     },
+     {
+      "label": "ATX",
+      "value": 399,
+      "unit": "ريال"
+     }
+    ]
+   }
+  },
+  {
+   "el": "E08",
+   "start": 15.278,
+   "end": 20.06,
+   "params": {
+    "title": "رام 16GB",
+    "bars": [
+     {
+      "label": "DDR5",
+      "value": 1150,
+      "unit": "ريال"
+     },
+     {
+      "label": "DDR4",
+      "value": 625,
+      "unit": "ريال"
+     }
+    ]
+   }
+  },
+  {
+   "el": "T",
+   "start": 15.278,
+   "end": 20.06,
+   "params": {
+    "chip": "رام 16GB",
+    "main": "DDR5 بـ !!1,150!! ريال",
+    "size": "mid",
+    "desc": "فرحنا لـ DDR4",
+    "desc_at": 19.58
+   }
+  },
+  {
+   "el": "E03",
+   "start": 20.06,
+   "end": 21.32
+  },
+  {
+   "el": "T",
+   "start": 20.06,
+   "end": 21.32,
+   "params": {
+    "chip": "DDR4",
+    "main": "عشان **الكرت**",
+    "size": "mid"
+   }
+  },
+  {
+   "el": "E07",
+   "start": 21.243,
+   "end": 26.34,
+   "params": {
+    "part": "gpu",
+    "category": "كرت الشاشة",
+    "name": "ASUS Dual RTX 5060",
+    "list_name": "Dual RTX 5060",
+    "drop_at": 22.0,
+    "price": 2350,
+    "price_at": 25.8,
+    "desc": "8GB GDDR7",
+    "desc_at": 23.5
+   }
+  },
+  {
+   "el": "E04",
+   "start": 26.34,
+   "end": 30.22,
+   "params": {
+    "part": "cpu",
+    "category": "المعالج",
+    "name": "Core i5-12400F",
+    "list_name": "Core i5-12400F",
+    "drop_at": 27.36,
+    "price": 552,
+    "price_at": 29.18,
+    "desc": "6 أنوية · LGA1700",
+    "desc_at": 27.66
+   }
+  },
+  {
+   "el": "E04",
+   "start": 30.82,
+   "end": 32.8,
+   "params": {
+    "part": "cooler",
+    "category": "مبرد هوائي",
+    "name": "Thermalright Assassin X120 SE",
+    "size": "sm",
+    "list_name": "Assassin X120 SE",
+    "drop_at": 31.76,
+    "price": 75,
+    "price_at": 32.46,
+    "desc": "148mm",
+    "desc_at": 32.46
+   }
+  },
+  {
+   "el": "E04",
+   "start": 32.8,
+   "end": 38.14,
+   "params": {
+    "part": "mobo",
+    "category": "الماذربورد",
+    "name": "ASUS PRIME H610I-PLUS D4",
+    "size": "xs",
+    "list_name": "PRIME H610I-PLUS D4",
+    "drop_at": 34.36,
+    "price": 519,
+    "price_at": 36.98,
+    "desc": "Mini-ITX · DDR4",
+    "desc_at": 35.12
+   }
+  },
+  {
+   "el": "E04",
+   "start": 38.4,
+   "end": 42.26,
+   "params": {
+    "part": "ram",
+    "category": "الرام",
+    "name": "XPG 16GB DDR4 3200",
+    "en": true,
+    "list_name": "XPG 16GB DDR4",
+    "drop_at": 39.72,
+    "price": 625,
+    "price_at": 41.54,
+    "desc": "CL16 · XMP",
+    "desc_at": 40.92
+   }
+  },
+  {
+   "el": "E04",
+   "start": 42.92,
+   "end": 46.42,
+   "params": {
+    "part": "ssd",
+    "category": "التخزين",
+    "name": "SanDisk SSD Plus 1TB",
+    "size": "sm",
+    "list_name": "SanDisk 1TB",
+    "drop_at": 43.92,
+    "price": 579,
+    "price_at": 46.06,
+    "desc": "NVMe Gen3",
+    "desc_at": 44.46
+   }
+  },
+  {
+   "el": "E10",
+   "start": 46.42,
+   "end": 50.3,
+   "params": {
+    "part": "psu",
+    "category": "الباور",
+    "name": "Lian Li SP850 V2",
+    "list_name": "Lian Li SP850",
+    "drop_at": 47.44,
+    "price": 699,
+    "price_at": 49.98,
+    "desc": "SFX · 850W",
+    "desc_at": 48.18
+   }
+  },
+  {
+   "el": "E11",
+   "start": 50.3,
+   "end": 54.0,
+   "params": {
+    "category": "الكيس",
+    "name": "Cooler Master NR200P",
+    "size": "sm",
+    "list_name": "NR200P",
+    "price": 499,
+    "price_at": 53.08,
+    "desc": "18L · Mini-ITX",
+    "desc_at": 52.02
+   }
+  },
+  {
+   "el": "E12",
+   "start": 54.6,
+   "end": 58.66,
+   "params": {
+    "total": 5898,
+    "title": "المجموع **5,898** · الباقي ++102++",
+    "desc": "أسعار Amazon.sa بتاريخ 28 نوفمبر، شاملة الضريبة، وممكن تتغير · الكيس + شحن 12 ريال"
+   }
+  },
+  {
+   "el": "E13",
+   "start": 58.88,
+   "end": 63.96,
+   "params": {
+    "res": "1080p",
+    "fps": 89,
+    "plus": false,
+    "chips": [
+     "Ultra",
+     "متوسط 11 لعبة",
+     "تقريبي"
+    ],
+    "title": "جدول Tom's Hardware للكرت",
+    "desc": "RTX 5060 · 1080p Ultra · تقريباً 89 FPS",
+    "desc_at": 62.38
+   }
+  },
+  {
+   "el": "E14",
+   "start": 63.96,
+   "end": 68.48,
+   "params": {
+    "title": "جهاز صغير ولا كيس كبير؟",
+    "desc": "اكتبها بالتعليقات"
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 0.1,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 9.64,
+   "name": "gs_swipe_grass2"
+  },
+  {
+   "t": 10.04,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 12.04,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 15.278,
+   "name": "gs_swipe_grass2"
+  },
+  {
+   "t": 15.678,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 17.58,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 20.06,
+   "name": "gs_swipe_grass2"
+  },
+  {
+   "t": 22.0,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 22.5,
+   "name": "gs_lock"
+  },
+  {
+   "t": 25.8,
+   "name": "gs_coins3"
+  },
+  {
+   "t": 27.36,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 27.86,
+   "name": "gs_drop_item2"
+  },
+  {
+   "t": 27.91,
+   "name": "gs_lock"
+  },
+  {
+   "t": 29.18,
+   "name": "gs_coins3"
+  },
+  {
+   "t": 31.76,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 32.26,
+   "name": "gs_drop_item2"
+  },
+  {
+   "t": 32.31,
+   "name": "gs_lock"
+  },
+  {
+   "t": 32.46,
+   "name": "gs_coins3"
+  },
+  {
+   "t": 34.36,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 34.86,
+   "name": "gs_drop_item2"
+  },
+  {
+   "t": 34.91,
+   "name": "gs_lock"
+  },
+  {
+   "t": 36.98,
+   "name": "gs_coins3"
+  },
+  {
+   "t": 39.72,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 40.22,
+   "name": "gs_drop_item2"
+  },
+  {
+   "t": 40.27,
+   "name": "gs_lock"
+  },
+  {
+   "t": 41.54,
+   "name": "gs_coins3"
+  },
+  {
+   "t": 43.92,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 44.42,
+   "name": "gs_drop_item2"
+  },
+  {
+   "t": 44.47,
+   "name": "gs_lock"
+  },
+  {
+   "t": 46.06,
+   "name": "gs_coins3"
+  },
+  {
+   "t": 47.44,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 48.24,
+   "name": "gs_lock"
+  },
+  {
+   "t": 49.98,
+   "name": "gs_coins3"
+  },
+  {
+   "t": 50.3,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 50.6,
+   "name": "gs_charging2"
+  },
+  {
+   "t": 53.08,
+   "name": "gs_coins3"
+  },
+  {
+   "t": 54.6,
+   "name": "gs_notification2"
+  },
+  {
+   "t": 55.0,
+   "name": "gs_notification2"
+  },
+  {
+   "t": 59.18,
+   "name": "gs_charging2"
+  },
+  {
+   "t": 60.28,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 70.447,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 70.997,
+   "name": "gs_notification2"
+  }
+ ]
+}
