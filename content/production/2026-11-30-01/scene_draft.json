@@ -1,0 +1,413 @@
+{
+ "id": "2026-11-30-01",
+ "series": "troubleshooting",
+ "style": "14_desk_pc_red_green",
+ "camera": {
+  "variant": 3
+ },
+ "header": {
+  "label": "المشاكل وحلولها",
+  "dots": 3
+ },
+ "initial_state": "problem",
+ "hook": {
+  "title": {
+   "main": "جهازك صاير مثل !!الطيارة؟!!"
+  }
+ },
+ "events": [
+  {
+   "el": "E01",
+   "start": 0,
+   "end": "w3.end",
+   "params": {}
+  },
+  {
+   "el": "X01",
+   "start": 0,
+   "end": "w3.end",
+   "params": {
+    "mode": "fan_curve",
+    "text": "Fan curve",
+    "dur": 600,
+    "sfx": false
+   }
+  },
+  {
+   "el": "E15",
+   "start": 0,
+   "end": "w3.end",
+   "params": {
+    "sfx": false
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w4",
+   "end": "w12.end",
+   "params": {
+    "mode": "fan_curve",
+    "text": "Fan curve",
+    "dur": 600,
+    "cam": "monitor",
+    "sfx": false
+   }
+  },
+  {
+   "el": "T",
+   "start": "w4",
+   "end": "w8.end",
+   "params": {
+    "main": "السرعة تتغير ++حسب الحرارة++"
+   }
+  },
+  {
+   "el": "T",
+   "start": "w9",
+   "end": "w12.end",
+   "params": {
+    "chip": "Fan curve",
+    "main": "اسمه ++منحنى المراوح++"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w13",
+   "end": "w18.end",
+   "params": {
+    "mode": "bios_xmp",
+    "path": "BIOS",
+    "nav": [
+     "Monitor",
+     "Q-Fan Configuration"
+    ],
+    "nav_times": [
+     100000,
+     100000
+    ],
+    "cam": "wide",
+    "sfx": false
+   }
+  },
+  {
+   "el": "T",
+   "start": "w13",
+   "end": "w18.end",
+   "params": {
+    "main": "تضبطه بنفسك من ++BIOS++"
+   }
+  },
+  {
+   "el": "E03",
+   "start": "w19",
+   "end": "w30.end",
+   "params": {
+    "index": 1,
+    "title": "ادخل ++BIOS++",
+    "desc": "حسب بوردتك",
+    "desc_at": "w29",
+    "keys": [
+     "Del",
+     "F2"
+    ],
+    "key_times": [
+     "w24",
+     "w26"
+    ],
+    "fix_at": "w28",
+    "cam": "desk"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w19",
+   "end": "w27.end",
+   "params": {
+    "mode": "off",
+    "sfx": false
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w28",
+   "end": "w30.end",
+   "params": {
+    "mode": "bios_xmp",
+    "path": "BIOS",
+    "nav": [
+     "Monitor",
+     "Q-Fan Configuration"
+    ],
+    "nav_times": [
+     100000,
+     100000
+    ],
+    "sfx": false
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w31",
+   "end": "w38.end",
+   "params": {
+    "mode": "bios_xmp",
+    "path": "BIOS",
+    "nav": [
+     "Monitor",
+     "Q-Fan Configuration"
+    ],
+    "nav_times": [
+     "w35",
+     "w37"
+    ],
+    "sub": "مثال",
+    "cam": "monitor",
+    "sfx": false
+   }
+  },
+  {
+   "el": "T",
+   "start": "w31",
+   "end": "w38.end",
+   "params": {
+    "main": "في بوردات ++ASUS++ مثلاً"
+   }
+  },
+  {
+   "el": "E03",
+   "start": "w39",
+   "end": "w50.end",
+   "params": {
+    "index": 2,
+    "title": "++CPU Fan Profile++",
+    "desc": "Standard أو Silent بدل Turbo",
+    "desc_at": "w45",
+    "fix_at": "w48",
+    "cam": "wide"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w41",
+   "end": "w50.end",
+   "params": {
+    "mode": "input_menu",
+    "title": "CPU Fan Profile",
+    "items": [
+     "Standard",
+     "Silent",
+     "Turbo"
+    ],
+    "from": 2,
+    "to": 1,
+    "pick_at": "w48",
+    "cam": "monitor",
+    "sfx": false
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w51",
+   "end": "w61.end",
+   "params": {
+    "mode": "fan_curve",
+    "text": "Manual",
+    "dur": 3.9,
+    "cam": "monitor",
+    "sfx": false
+   }
+  },
+  {
+   "el": "T",
+   "start": "w51",
+   "end": "w61.end",
+   "params": {
+    "main": "أو اختر ++Manual++",
+    "desc": "أقل للحرارة المنخفضة، وأعلى لما يسخن",
+    "desc_at": "w56"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w62",
+   "end": "w71.end",
+   "params": {
+    "mode": "spec_table",
+    "title": "Q-Fan · Manual",
+    "rows": [
+     [
+      "CPU Temp",
+      "75°C"
+     ],
+     [
+      "CPU Fan",
+      "100%",
+      "fix"
+     ]
+    ],
+    "cam": "monitor",
+    "sfx": false
+   }
+  },
+  {
+   "el": "T",
+   "start": "w62",
+   "end": "w71.end",
+   "params": {
+    "chip": "توصية ASUS",
+    "main": "تعدّت ++75 درجة++؟ خلها ++100%++"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w72",
+   "end": "w84.end",
+   "params": {
+    "mode": "settings_nav",
+    "title": "Windows",
+    "items": [
+     "Armoury Crate",
+     "Fan Xpert"
+    ],
+    "times": [
+     "w77",
+     "w80"
+    ],
+    "cam": "monitor",
+    "sfx": false
+   }
+  },
+  {
+   "el": "T",
+   "start": "w72",
+   "end": "w84.end",
+   "params": {
+    "main": "نفس الضبط في ++الويندوز++",
+    "desc": "Fan Xpert في Armoury Crate",
+    "desc_at": "w80"
+   }
+  },
+  {
+   "el": "E03",
+   "start": "w85",
+   "end": "w92.end",
+   "params": {
+    "index": 3,
+    "title": "++احفظ++ وراقب الحرارة",
+    "fix_at": "w87",
+    "cam": "wide"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w85",
+   "end": "w88.end",
+   "params": {
+    "mode": "text",
+    "text": "Save & Exit",
+    "size": 0.1,
+    "color": "fix",
+    "ring": true,
+    "sfx": false
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w89",
+   "end": "w92.end",
+   "params": {
+    "mode": "temps_limit",
+    "title": "Hardware Monitor",
+    "items": [
+     "CPU",
+     "GPU"
+    ],
+    "base": [
+     0.45,
+     0.38
+    ],
+    "limit_at": "w90",
+    "cam": "monitor",
+    "sfx": false
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w91",
+   "end": "w92.end",
+   "params": {
+    "mode": "keep",
+    "pc_fx": "fan_ok",
+    "fx_at": "w91"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w93",
+   "end": "w101.end",
+   "params": {
+    "mode": "text",
+    "text": "سخونة",
+    "size": 0.14,
+    "color": "problem",
+    "pulse": true,
+    "state": "problem",
+    "cam": "wide",
+    "sfx": false
+   }
+  },
+  {
+   "el": "T",
+   "start": "w93",
+   "end": "w101.end",
+   "params": {
+    "main": "لا تنزّل السرعة !!زيادة!!",
+    "desc": "ممكن تسبب سخونة",
+    "desc_at": "w98"
+   }
+  },
+  {
+   "el": "E16",
+   "start": "w102",
+   "end": "w106.end",
+   "params": {
+    "title": "مراوحك على ++Silent++ ولا !!Turbo؟!!",
+    "desc": "قول بالتعليقات",
+    "text": "Silent ولا Turbo؟"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w107",
+   "end": "w113.end",
+   "params": {
+    "mode": "keep",
+    "state": "fix"
+   }
+  },
+  {
+   "el": "T",
+   "start": "w107",
+   "end": "w113.end",
+   "params": {
+    "main": "تابع **تيربو**",
+    "desc": "عشان ما يفوتك الحل الجاي"
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.05,
+   "name": "gs_error5"
+  },
+  {
+   "t": "w93",
+   "name": "gs_error5"
+  },
+  {
+   "t": "w102",
+   "name": "gs_notification2"
+  }
+ ],
+ "auto_sfx": true
+}
