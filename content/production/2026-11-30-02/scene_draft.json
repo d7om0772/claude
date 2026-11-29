@@ -1,0 +1,296 @@
+{
+ "id": "2026-11-30-02",
+ "series": "budget-builds",
+ "style": "15_iso_build_drop",
+ "camera": {
+  "variant": 2
+ },
+ "budget": 18000,
+ "goal": "1440p · 4K",
+ "hook_ghosts": [
+  "gpu"
+ ],
+ "header": {
+  "label": "تجميعة 18,000 ريال",
+  "counter": {
+   "label": "باقي",
+   "start": 18000
+  }
+ },
+ "hook": {
+  "title": {
+   "main": "طلبتوها: **18,000** ريال",
+   "desc": "1440p · 4K",
+   "desc_at": "w6"
+  }
+ },
+ "events": [
+  {
+   "el": "E01",
+   "start": 0,
+   "end": "w7.end",
+   "params": {
+    "goal": "1440p · 4K"
+   }
+  },
+  {
+   "el": "E02",
+   "start": 0,
+   "end": "w7.end",
+   "params": {
+    "goal": "1440p · 4K"
+   }
+  },
+  {
+   "el": "E03",
+   "start": "w8",
+   "end": "w9.end"
+  },
+  {
+   "el": "E07",
+   "start": "w10",
+   "end": "w17.end",
+   "params": {
+    "part": "gpu",
+    "category": "كرت الشاشة",
+    "name": "Gigabyte RTX 5080 AERO OC",
+    "size": "sm",
+    "list_name": "RTX 5080 AERO OC",
+    "drop_at": "w11",
+    "price": 8490,
+    "price_at": "w16",
+    "desc": "16GB GDDR7",
+    "desc_at": "w13"
+   }
+  },
+  {
+   "el": "E04",
+   "start": "w18",
+   "end": "w23.end",
+   "params": {
+    "part": "cpu",
+    "category": "المعالج",
+    "name": "Ryzen 7 9800X3D",
+    "list_name": "Ryzen 7 9800X3D",
+    "drop_at": "w19",
+    "price": 1799,
+    "price_at": "w23",
+    "desc": "8 أنوية · 16 Threads",
+    "desc_at": "w21"
+   }
+  },
+  {
+   "el": "E06",
+   "start": "w24",
+   "end": "w33.end",
+   "params": {
+    "part": "cpu",
+    "mode": "flash"
+   }
+  },
+  {
+   "el": "T",
+   "start": "w24",
+   "end": "w33.end",
+   "params": {
+    "chip": "AMD",
+    "main": "ما يجي معه **مبرد**",
+    "size": "mid",
+    "desc": "المعالج نسخة Tray",
+    "desc_at": "w27"
+   }
+  },
+  {
+   "el": "E04",
+   "start": "w34",
+   "end": "w39.end",
+   "params": {
+    "part": "cooler",
+    "category": "تبريد مائي",
+    "name": "Corsair NAUTILUS 360 RS",
+    "size": "sm",
+    "list_name": "NAUTILUS 360 RS",
+    "drop_at": "w35",
+    "price": 329,
+    "price_at": "w39",
+    "desc": "AMD تنصح بتبريد مائي",
+    "desc_at": "w36"
+   }
+  },
+  {
+   "el": "E04",
+   "start": "w40",
+   "end": "w47.end",
+   "params": {
+    "part": "mobo",
+    "category": "الماذربورد",
+    "name": "ASUS TUF Gaming X870-PLUS WiFi",
+    "size": "xs",
+    "list_name": "TUF X870-PLUS WiFi",
+    "drop_at": "w41",
+    "price": 1339,
+    "price_at": "w47",
+    "desc": "تدعم 9800X3D من أول BIOS",
+    "desc_at": "w44"
+   }
+  },
+  {
+   "el": "E04",
+   "start": "w48",
+   "end": "w53.end",
+   "params": {
+    "part": "ram",
+    "category": "الرام",
+    "name": "32GB DDR5 6000",
+    "en": true,
+    "list_name": "32GB DDR5 6000",
+    "drop_at": "w49",
+    "price": 2218,
+    "price_at": "w53",
+    "desc": "2×16GB",
+    "desc_at": "w50"
+   }
+  },
+  {
+   "el": "E04",
+   "start": "w54",
+   "end": "w59.end",
+   "params": {
+    "part": "ssd",
+    "category": "التخزين",
+    "name": "Kingston NV3 4TB",
+    "list_name": "Kingston NV3 4TB",
+    "drop_at": "w55",
+    "price": 2349,
+    "price_at": "w59",
+    "desc": "NVMe · PCIe 4.0",
+    "desc_at": "w56"
+   }
+  },
+  {
+   "el": "E10",
+   "start": "w60",
+   "end": "w64.end",
+   "params": {
+    "part": "psu",
+    "category": "الباور",
+    "name": "Corsair RM850e",
+    "list_name": "Corsair RM850e",
+    "drop_at": "w61",
+    "price": 399,
+    "price_at": "w64",
+    "desc": "850W · توصية NVIDIA",
+    "desc_at": "w62"
+   }
+  },
+  {
+   "el": "E11",
+   "start": "w65",
+   "end": "w72.end",
+   "params": {
+    "category": "الكيس",
+    "name": "Corsair FRAME 4000D RS ARGB",
+    "size": "sm",
+    "list_name": "FRAME 4000D RS",
+    "price": 299,
+    "price_at": "w72",
+    "desc": "3 مراوح",
+    "desc_at": "w68"
+   }
+  },
+  {
+   "el": "E12",
+   "start": "w73",
+   "end": "w77.end",
+   "params": {
+    "total": 17222,
+    "title": "المجموع **17,222** · الباقي ++778++",
+    "desc": "أسعار Amazon.sa بتاريخ 29 نوفمبر، شاملة الضريبة، وممكن تتغير · التخزين + شحن 12 ريال"
+   }
+  },
+  {
+   "el": "E13",
+   "start": "w78",
+   "end": "w86.end",
+   "params": {
+    "res": "1440p",
+    "fps": 110,
+    "plus": false,
+    "chips": [
+     "Ultra",
+     "بدون RT",
+     "تقريبي"
+    ],
+    "title": "حسب Tom's Hardware",
+    "desc": "متوسط 16 لعبة",
+    "desc_at": "w78"
+   }
+  },
+  {
+   "el": "E13",
+   "start": "w87",
+   "end": "w90.end",
+   "params": {
+    "res": "4K",
+    "fps": 70,
+    "plus": false,
+    "chips": [
+     "Ultra",
+     "بدون RT",
+     "تقريبي"
+    ],
+    "title": "حسب Tom's Hardware",
+    "desc": "متوسط 16 لعبة",
+    "desc_at": "w87"
+   }
+  },
+  {
+   "el": "E14",
+   "start": "w91",
+   "end": "w96.end",
+   "params": {
+    "title": "شاشتك 1440p ولا 4K؟",
+    "desc": "اكتبها بالتعليقات"
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "t": "w16",
+   "name": "gs_coins3"
+  },
+  {
+   "t": "w23",
+   "name": "gs_coins3"
+  },
+  {
+   "t": "w39",
+   "name": "gs_coins3"
+  },
+  {
+   "t": "w47",
+   "name": "gs_coins3"
+  },
+  {
+   "t": "w53",
+   "name": "gs_coins3"
+  },
+  {
+   "t": "w59",
+   "name": "gs_coins3"
+  },
+  {
+   "t": "w64",
+   "name": "gs_coins3"
+  },
+  {
+   "t": "w72",
+   "name": "gs_coins3"
+  },
+  {
+   "t": "w73",
+   "name": "gs_notification2"
+  }
+ ],
+ "auto_sfx": true
+}

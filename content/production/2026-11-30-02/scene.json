@@ -1,0 +1,1155 @@
+{
+ "id": "2026-11-30-02",
+ "series": "budget-builds",
+ "style": "15_iso_build_drop",
+ "camera": {
+  "variant": 2
+ },
+ "budget": 18000,
+ "goal": "1440p · 4K",
+ "hook_ghosts": [
+  "gpu"
+ ],
+ "header": {
+  "label": "تجميعة 18,000 ريال",
+  "counter": {
+   "label": "باقي",
+   "start": 18000
+  }
+ },
+ "hook": {
+  "title": {
+   "main": "طلبتوها: **18,000** ريال",
+   "desc": "1440p · 4K",
+   "desc_at": 3.2
+  }
+ },
+ "duration": 77.007,
+ "fps": 30,
+ "closing": {
+  "start": 74.407
+ },
+ "captions": {
+  "lines": [
+   {
+    "start": 0.0,
+    "end": 1.08,
+    "words": [
+     {
+      "w": "طلبتوها",
+      "start": 0.0,
+      "end": 0.4
+     },
+     {
+      "w": "بالتعليقات",
+      "start": 0.4,
+      "end": 1.08
+     }
+    ]
+   },
+   {
+    "start": 1.08,
+    "end": 5.2,
+    "words": [
+     {
+      "w": "تجميعة",
+      "start": 1.08,
+      "end": 1.9
+     },
+     {
+      "w": "18,000",
+      "start": 1.9,
+      "end": 2.74
+     },
+     {
+      "w": "ريال",
+      "start": 2.74,
+      "end": 3.2
+     },
+     {
+      "w": "لـ",
+      "start": 3.2,
+      "end": 5.2
+     }
+    ]
+   },
+   {
+    "start": 3.2,
+    "end": 6.04,
+    "words": [
+     {
+      "w": "1440p",
+      "start": 3.2,
+      "end": 5.2
+     },
+     {
+      "w": "و4K",
+      "start": 5.2,
+      "end": 6.04
+     }
+    ]
+   },
+   {
+    "start": 6.04,
+    "end": 7.46,
+    "words": [
+     {
+      "w": "نبدأ",
+      "start": 6.04,
+      "end": 6.96
+     },
+     {
+      "w": "بالكرت",
+      "start": 6.96,
+      "end": 7.46
+     }
+    ]
+   },
+   {
+    "start": 7.46,
+    "end": 10.82,
+    "words": [
+     {
+      "w": "Gigabyte",
+      "start": 7.46,
+      "end": 8.42
+     },
+     {
+      "w": "RTX",
+      "start": 8.42,
+      "end": 8.8
+     },
+     {
+      "w": "5080",
+      "start": 8.8,
+      "end": 9.9
+     },
+     {
+      "w": "AERO",
+      "start": 9.9,
+      "end": 10.4
+     },
+     {
+      "w": "OC",
+      "start": 10.4,
+      "end": 10.82
+     }
+    ]
+   },
+   {
+    "start": 10.82,
+    "end": 13.28,
+    "words": [
+     {
+      "w": "بـ",
+      "start": 10.82,
+      "end": 12.86
+     },
+     {
+      "w": "8,490",
+      "start": 10.82,
+      "end": 12.86
+     },
+     {
+      "w": "ريال",
+      "start": 12.86,
+      "end": 13.28
+     }
+    ]
+   },
+   {
+    "start": 13.28,
+    "end": 16.96,
+    "words": [
+     {
+      "w": "المعالج",
+      "start": 13.28,
+      "end": 14.42
+     },
+     {
+      "w": "Ryzen",
+      "start": 14.42,
+      "end": 15.16
+     },
+     {
+      "w": "7",
+      "start": 15.16,
+      "end": 16.16
+     },
+     {
+      "w": "9800X3D",
+      "start": 16.16,
+      "end": 16.96
+     }
+    ]
+   },
+   {
+    "start": 16.96,
+    "end": 18.74,
+    "words": [
+     {
+      "w": "بـ",
+      "start": 16.96,
+      "end": 18.74
+     },
+     {
+      "w": "1,799",
+      "start": 16.96,
+      "end": 18.74
+     }
+    ]
+   },
+   {
+    "start": 18.74,
+    "end": 20.48,
+    "words": [
+     {
+      "w": "وما",
+      "start": 18.74,
+      "end": 19.7
+     },
+     {
+      "w": "يجي",
+      "start": 19.7,
+      "end": 19.9
+     },
+     {
+      "w": "معه",
+      "start": 19.9,
+      "end": 20.0
+     },
+     {
+      "w": "مبرد",
+      "start": 20.0,
+      "end": 20.48
+     }
+    ]
+   },
+   {
+    "start": 20.48,
+    "end": 22.22,
+    "words": [
+     {
+      "w": "فالمبرد",
+      "start": 20.48,
+      "end": 21.0
+     },
+     {
+      "w": "مائي",
+      "start": 21.0,
+      "end": 21.32
+     },
+     {
+      "w": "زي",
+      "start": 21.32,
+      "end": 21.48
+     },
+     {
+      "w": "ما",
+      "start": 21.48,
+      "end": 21.58
+     },
+     {
+      "w": "تنصح",
+      "start": 21.58,
+      "end": 21.92
+     },
+     {
+      "w": "AMD",
+      "start": 21.92,
+      "end": 22.22
+     }
+    ]
+   },
+   {
+    "start": 22.22,
+    "end": 24.66,
+    "words": [
+     {
+      "w": "Corsair",
+      "start": 22.22,
+      "end": 23.18
+     },
+     {
+      "w": "NAUTILUS",
+      "start": 23.18,
+      "end": 23.66
+     },
+     {
+      "w": "360",
+      "start": 23.66,
+      "end": 24.16
+     },
+     {
+      "w": "RS",
+      "start": 24.16,
+      "end": 24.66
+     }
+    ]
+   },
+   {
+    "start": 24.66,
+    "end": 26.08,
+    "words": [
+     {
+      "w": "بـ",
+      "start": 24.66,
+      "end": 26.08
+     },
+     {
+      "w": "329",
+      "start": 24.66,
+      "end": 26.08
+     }
+    ]
+   },
+   {
+    "start": 26.08,
+    "end": 28.8,
+    "words": [
+     {
+      "w": "الماذربورد",
+      "start": 26.08,
+      "end": 27.58
+     },
+     {
+      "w": "ASUS",
+      "start": 27.58,
+      "end": 28.32
+     },
+     {
+      "w": "TUF",
+      "start": 28.32,
+      "end": 28.52
+     },
+     {
+      "w": "Gaming",
+      "start": 28.52,
+      "end": 28.8
+     }
+    ]
+   },
+   {
+    "start": 28.8,
+    "end": 30.463,
+    "words": [
+     {
+      "w": "X870-PLUS",
+      "start": 28.8,
+      "end": 30.12
+     },
+     {
+      "w": "WiFi",
+      "start": 30.12,
+      "end": 30.463
+     }
+    ]
+   },
+   {
+    "start": 30.463,
+    "end": 32.24,
+    "words": [
+     {
+      "w": "بـ",
+      "start": 30.463,
+      "end": 30.6
+     },
+     {
+      "w": "1,339",
+      "start": 30.6,
+      "end": 32.24
+     }
+    ]
+   },
+   {
+    "start": 32.24,
+    "end": 35.6,
+    "words": [
+     {
+      "w": "الرام",
+      "start": 32.24,
+      "end": 33.48
+     },
+     {
+      "w": "32GB",
+      "start": 33.48,
+      "end": 34.76
+     },
+     {
+      "w": "DDR5",
+      "start": 34.76,
+      "end": 35.38
+     },
+     {
+      "w": "6000",
+      "start": 35.38,
+      "end": 35.6
+     }
+    ]
+   },
+   {
+    "start": 35.6,
+    "end": 37.68,
+    "words": [
+     {
+      "w": "بـ",
+      "start": 35.6,
+      "end": 35.74
+     },
+     {
+      "w": "2,218",
+      "start": 35.74,
+      "end": 37.68
+     }
+    ]
+   },
+   {
+    "start": 37.68,
+    "end": 40.673,
+    "words": [
+     {
+      "w": "التخزين",
+      "start": 37.68,
+      "end": 39.0
+     },
+     {
+      "w": "Kingston",
+      "start": 39.0,
+      "end": 39.58
+     },
+     {
+      "w": "NV3",
+      "start": 39.58,
+      "end": 40.3
+     },
+     {
+      "w": "4TB",
+      "start": 40.3,
+      "end": 40.673
+     }
+    ]
+   },
+   {
+    "start": 40.673,
+    "end": 42.96,
+    "words": [
+     {
+      "w": "بـ",
+      "start": 40.673,
+      "end": 40.86
+     },
+     {
+      "w": "2,349",
+      "start": 40.86,
+      "end": 42.96
+     }
+    ]
+   },
+   {
+    "start": 42.96,
+    "end": 46.2,
+    "words": [
+     {
+      "w": "الباور",
+      "start": 42.96,
+      "end": 44.14
+     },
+     {
+      "w": "Corsair",
+      "start": 44.14,
+      "end": 44.96
+     },
+     {
+      "w": "RM850e",
+      "start": 44.96,
+      "end": 46.2
+     }
+    ]
+   },
+   {
+    "start": 46.2,
+    "end": 47.54,
+    "words": [
+     {
+      "w": "بـ",
+      "start": 46.2,
+      "end": 46.46
+     },
+     {
+      "w": "399",
+      "start": 46.46,
+      "end": 47.54
+     }
+    ]
+   },
+   {
+    "start": 47.54,
+    "end": 51.42,
+    "words": [
+     {
+      "w": "والكيس",
+      "start": 47.54,
+      "end": 48.86
+     },
+     {
+      "w": "Corsair",
+      "start": 48.86,
+      "end": 49.62
+     },
+     {
+      "w": "FRAME",
+      "start": 49.62,
+      "end": 49.9
+     },
+     {
+      "w": "4000D",
+      "start": 49.9,
+      "end": 51.42
+     }
+    ]
+   },
+   {
+    "start": 51.42,
+    "end": 51.98,
+    "words": [
+     {
+      "w": "RS",
+      "start": 51.42,
+      "end": 51.47
+     },
+     {
+      "w": "ARGB",
+      "start": 51.42,
+      "end": 51.98
+     }
+    ]
+   },
+   {
+    "start": 51.98,
+    "end": 53.38,
+    "words": [
+     {
+      "w": "بـ",
+      "start": 51.98,
+      "end": 52.03
+     },
+     {
+      "w": "299",
+      "start": 51.98,
+      "end": 53.38
+     }
+    ]
+   },
+   {
+    "start": 53.38,
+    "end": 54.82,
+    "words": [
+     {
+      "w": "المجموع",
+      "start": 53.38,
+      "end": 54.82
+     }
+    ]
+   },
+   {
+    "start": 56.02,
+    "end": 57.24,
+    "words": [
+     {
+      "w": "17,222",
+      "start": 56.02,
+      "end": 56.9
+     },
+     {
+      "w": "ريال",
+      "start": 56.9,
+      "end": 57.24
+     }
+    ]
+   },
+   {
+    "start": 57.24,
+    "end": 59.8,
+    "words": [
+     {
+      "w": "والباقي",
+      "start": 57.24,
+      "end": 58.22
+     },
+     {
+      "w": "778",
+      "start": 58.22,
+      "end": 59.8
+     }
+    ]
+   },
+   {
+    "start": 59.8,
+    "end": 61.42,
+    "words": [
+     {
+      "w": "حسب",
+      "start": 59.8,
+      "end": 60.74
+     },
+     {
+      "w": "Tom's",
+      "start": 60.74,
+      "end": 60.983
+     },
+     {
+      "w": "Hardware",
+      "start": 60.983,
+      "end": 61.42
+     }
+    ]
+   },
+   {
+    "start": 61.42,
+    "end": 64.52,
+    "words": [
+     {
+      "w": "على",
+      "start": 61.42,
+      "end": 62.12
+     },
+     {
+      "w": "1440p",
+      "start": 62.12,
+      "end": 63.54
+     },
+     {
+      "w": "Ultra",
+      "start": 63.54,
+      "end": 63.84
+     },
+     {
+      "w": "تقريباً",
+      "start": 63.84,
+      "end": 64.52
+     }
+    ]
+   },
+   {
+    "start": 64.52,
+    "end": 65.24,
+    "words": [
+     {
+      "w": "110",
+      "start": 64.52,
+      "end": 64.96
+     },
+     {
+      "w": "FPS",
+      "start": 64.96,
+      "end": 65.24
+     }
+    ]
+   },
+   {
+    "start": 65.24,
+    "end": 67.26,
+    "words": [
+     {
+      "w": "وعلى",
+      "start": 65.24,
+      "end": 65.96
+     },
+     {
+      "w": "4K",
+      "start": 65.96,
+      "end": 66.28
+     },
+     {
+      "w": "تقريباً",
+      "start": 66.28,
+      "end": 67.04
+     },
+     {
+      "w": "70",
+      "start": 67.04,
+      "end": 67.26
+     }
+    ]
+   },
+   {
+    "start": 67.26,
+    "end": 70.2,
+    "words": [
+     {
+      "w": "شاشتك",
+      "start": 67.26,
+      "end": 68.4
+     },
+     {
+      "w": "1440p",
+      "start": 68.4,
+      "end": 69.56
+     },
+     {
+      "w": "ولا",
+      "start": 69.56,
+      "end": 69.76
+     },
+     {
+      "w": "4K؟",
+      "start": 69.76,
+      "end": 70.2
+     }
+    ]
+   },
+   {
+    "start": 70.2,
+    "end": 71.52,
+    "words": [
+     {
+      "w": "اكتبها",
+      "start": 70.2,
+      "end": 71.0
+     },
+     {
+      "w": "بالتعليقات",
+      "start": 71.0,
+      "end": 71.52
+     }
+    ]
+   },
+   {
+    "start": 71.52,
+    "end": 73.96,
+    "words": [
+     {
+      "w": "تابع",
+      "start": 71.52,
+      "end": 72.34
+     },
+     {
+      "w": "تيربو",
+      "start": 72.34,
+      "end": 72.72
+     },
+     {
+      "w": "عشان",
+      "start": 72.72,
+      "end": 73.18
+     },
+     {
+      "w": "ما",
+      "start": 73.18,
+      "end": 73.28
+     },
+     {
+      "w": "يفوتك",
+      "start": 73.28,
+      "end": 73.66
+     },
+     {
+      "w": "الجاي",
+      "start": 73.66,
+      "end": 73.96
+     }
+    ]
+   }
+  ]
+ },
+ "loop": {
+  "start": 76.007,
+  "dur": 1.0
+ },
+ "events": [
+  {
+   "el": "E01",
+   "start": 0.0,
+   "end": 6.04,
+   "params": {
+    "goal": "1440p · 4K"
+   }
+  },
+  {
+   "el": "E02",
+   "start": 0.0,
+   "end": 6.04,
+   "params": {
+    "goal": "1440p · 4K"
+   }
+  },
+  {
+   "el": "E03",
+   "start": 6.04,
+   "end": 7.46
+  },
+  {
+   "el": "E07",
+   "start": 7.46,
+   "end": 13.28,
+   "params": {
+    "part": "gpu",
+    "category": "كرت الشاشة",
+    "name": "Gigabyte RTX 5080 AERO OC",
+    "size": "sm",
+    "list_name": "RTX 5080 AERO OC",
+    "drop_at": 8.42,
+    "price": 8490,
+    "price_at": 10.82,
+    "desc": "16GB GDDR7",
+    "desc_at": 9.9
+   }
+  },
+  {
+   "el": "E04",
+   "start": 13.28,
+   "end": 18.74,
+   "params": {
+    "part": "cpu",
+    "category": "المعالج",
+    "name": "Ryzen 7 9800X3D",
+    "list_name": "Ryzen 7 9800X3D",
+    "drop_at": 14.42,
+    "price": 1799,
+    "price_at": 16.96,
+    "desc": "8 أنوية · 16 Threads",
+    "desc_at": 16.16
+   }
+  },
+  {
+   "el": "E06",
+   "start": 18.74,
+   "end": 22.22,
+   "params": {
+    "part": "cpu",
+    "mode": "flash"
+   }
+  },
+  {
+   "el": "T",
+   "start": 18.74,
+   "end": 22.22,
+   "params": {
+    "chip": "AMD",
+    "main": "ما يجي معه **مبرد**",
+    "size": "mid",
+    "desc": "المعالج نسخة Tray",
+    "desc_at": 20.0
+   }
+  },
+  {
+   "el": "E04",
+   "start": 22.22,
+   "end": 26.08,
+   "params": {
+    "part": "cooler",
+    "category": "تبريد مائي",
+    "name": "Corsair NAUTILUS 360 RS",
+    "size": "sm",
+    "list_name": "NAUTILUS 360 RS",
+    "drop_at": 23.18,
+    "price": 329,
+    "price_at": 24.66,
+    "desc": "AMD تنصح بتبريد مائي",
+    "desc_at": 23.66
+   }
+  },
+  {
+   "el": "E04",
+   "start": 26.08,
+   "end": 32.24,
+   "params": {
+    "part": "mobo",
+    "category": "الماذربورد",
+    "name": "ASUS TUF Gaming X870-PLUS WiFi",
+    "size": "xs",
+    "list_name": "TUF X870-PLUS WiFi",
+    "drop_at": 27.58,
+    "price": 1339,
+    "price_at": 30.6,
+    "desc": "تدعم 9800X3D من أول BIOS",
+    "desc_at": 28.8
+   }
+  },
+  {
+   "el": "E04",
+   "start": 32.24,
+   "end": 37.68,
+   "params": {
+    "part": "ram",
+    "category": "الرام",
+    "name": "32GB DDR5 6000",
+    "en": true,
+    "list_name": "32GB DDR5 6000",
+    "drop_at": 33.48,
+    "price": 2218,
+    "price_at": 35.74,
+    "desc": "2×16GB",
+    "desc_at": 34.76
+   }
+  },
+  {
+   "el": "E04",
+   "start": 37.68,
+   "end": 42.96,
+   "params": {
+    "part": "ssd",
+    "category": "التخزين",
+    "name": "Kingston NV3 4TB",
+    "list_name": "Kingston NV3 4TB",
+    "drop_at": 39.0,
+    "price": 2349,
+    "price_at": 40.86,
+    "desc": "NVMe · PCIe 4.0",
+    "desc_at": 39.58
+   }
+  },
+  {
+   "el": "E10",
+   "start": 42.96,
+   "end": 47.54,
+   "params": {
+    "part": "psu",
+    "category": "الباور",
+    "name": "Corsair RM850e",
+    "list_name": "Corsair RM850e",
+    "drop_at": 44.14,
+    "price": 399,
+    "price_at": 46.46,
+    "desc": "850W · توصية NVIDIA",
+    "desc_at": 44.96
+   }
+  },
+  {
+   "el": "E11",
+   "start": 47.54,
+   "end": 53.38,
+   "params": {
+    "category": "الكيس",
+    "name": "Corsair FRAME 4000D RS ARGB",
+    "size": "sm",
+    "list_name": "FRAME 4000D RS",
+    "price": 299,
+    "price_at": 51.98,
+    "desc": "3 مراوح",
+    "desc_at": 49.9
+   }
+  },
+  {
+   "el": "E12",
+   "start": 53.38,
+   "end": 59.8,
+   "params": {
+    "total": 17222,
+    "title": "المجموع **17,222** · الباقي ++778++",
+    "desc": "أسعار Amazon.sa بتاريخ 29 نوفمبر، شاملة الضريبة، وممكن تتغير · التخزين + شحن 12 ريال"
+   }
+  },
+  {
+   "el": "E13",
+   "start": 59.8,
+   "end": 65.24,
+   "params": {
+    "res": "1440p",
+    "fps": 110,
+    "plus": false,
+    "chips": [
+     "Ultra",
+     "بدون RT",
+     "تقريبي"
+    ],
+    "title": "حسب Tom's Hardware",
+    "desc": "متوسط 16 لعبة",
+    "desc_at": 59.8
+   }
+  },
+  {
+   "el": "E13",
+   "start": 65.24,
+   "end": 67.26,
+   "params": {
+    "res": "4K",
+    "fps": 70,
+    "plus": false,
+    "chips": [
+     "Ultra",
+     "بدون RT",
+     "تقريبي"
+    ],
+    "title": "حسب Tom's Hardware",
+    "desc": "متوسط 16 لعبة",
+    "desc_at": 65.24
+   }
+  },
+  {
+   "el": "E14",
+   "start": 67.26,
+   "end": 71.52,
+   "params": {
+    "title": "شاشتك 1440p ولا 4K؟",
+    "desc": "اكتبها بالتعليقات"
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 0.1,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 6.04,
+   "name": "gs_swipe_grass2"
+  },
+  {
+   "t": 8.42,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 8.92,
+   "name": "gs_lock"
+  },
+  {
+   "t": 10.82,
+   "name": "gs_coins3"
+  },
+  {
+   "t": 14.42,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 14.92,
+   "name": "gs_drop_item2"
+  },
+  {
+   "t": 14.97,
+   "name": "gs_lock"
+  },
+  {
+   "t": 16.96,
+   "name": "gs_coins3"
+  },
+  {
+   "t": 18.74,
+   "name": "gs_lock"
+  },
+  {
+   "t": 23.18,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 23.68,
+   "name": "gs_drop_item2"
+  },
+  {
+   "t": 23.73,
+   "name": "gs_lock"
+  },
+  {
+   "t": 24.66,
+   "name": "gs_coins3"
+  },
+  {
+   "t": 27.58,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 28.08,
+   "name": "gs_drop_item2"
+  },
+  {
+   "t": 28.13,
+   "name": "gs_lock"
+  },
+  {
+   "t": 30.6,
+   "name": "gs_coins3"
+  },
+  {
+   "t": 33.48,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 33.98,
+   "name": "gs_drop_item2"
+  },
+  {
+   "t": 34.03,
+   "name": "gs_lock"
+  },
+  {
+   "t": 35.74,
+   "name": "gs_coins3"
+  },
+  {
+   "t": 39.0,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 39.5,
+   "name": "gs_drop_item2"
+  },
+  {
+   "t": 39.55,
+   "name": "gs_lock"
+  },
+  {
+   "t": 40.86,
+   "name": "gs_coins3"
+  },
+  {
+   "t": 44.14,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 44.94,
+   "name": "gs_lock"
+  },
+  {
+   "t": 46.46,
+   "name": "gs_coins3"
+  },
+  {
+   "t": 47.54,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 47.84,
+   "name": "gs_charging2"
+  },
+  {
+   "t": 51.98,
+   "name": "gs_coins3"
+  },
+  {
+   "t": 53.38,
+   "name": "gs_notification2"
+  },
+  {
+   "t": 53.78,
+   "name": "gs_notification2"
+  },
+  {
+   "t": 60.1,
+   "name": "gs_charging2"
+  },
+  {
+   "t": 61.2,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 65.54,
+   "name": "gs_charging2"
+  },
+  {
+   "t": 66.64,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 74.107,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 74.657,
+   "name": "gs_notification2"
+  }
+ ]
+}
