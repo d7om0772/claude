@@ -4,7 +4,7 @@ publish_date: 2026-11-30
 slot: "08:53"
 series: troubleshooting
 topic: "صوت المراوح عالي: ضبط منحنى المراوح"
-status: سكربت
+status: معتمد
 version: 1
 target_length_s: 58
 researched_at: 2026-11-29
@@ -101,3 +101,15 @@ researched_at: 2026-11-29
 - نصوص الواجهة بخط Inter: BIOS، Monitor، Q-Fan Configuration، CPU Fan Profile، Standard، Silent، Turbo، Full Speed، Manual، Armoury Crate، Fan Xpert، 75°C، 100%.
 - لا ذوات أرواح: كل الفعل بحركة المؤشر (سهم) والقوائم والمراوح نفسها.
 - **الطول:** ≈ 118 كلمة في التعليق ← ≈ 57–61ث مع الختام (ضمن 45–65ث). لو طلع أطول من 65ث: اقصص الجملة 9 (Armoury Crate) في النسختين.
+
+## التدقيق — جولة 1 — 2026-11-29 20:30
+**النتيجة: معتمد**
+| # | البند | الحالة | الملاحظة/التصحيح المطلوب (مع المصدر الصحيح) |
+|---|---|---|---|
+| 1 | المراجع (كل الروابط انفتحت بنفسي) | ✅ | ASUS FAQ 1034000: "select up to three thermal sources, and the fan speed will automatically change based on the highest temperature" + أوضاع Silent/Standard/Turbo/Full speed. ASUS FAQ 1050426: Start ← Armoury Crate ← Fan Xpert، نفس الأوضاع، وتحذير "Do not set the fan speed too high or too low… cause overheating"، ويحتاج Intel 600 / AM5 أو أحدث. PC Gamer (11-11-2018): "adjust fan speed for a given temperature… graph… adjust existing points, delete points, or add new ones"، "Controlling your fans this way requires accessing your motherboard's BIOS"، "should always come second to keeping your system safe"، "read your manual to find out which key". |
+| 2 | مسار BIOS: Monitor ← Q-Fan Configuration ← CPU Fan Profile (Standard/Silent/Turbo/Full Speed/Manual) | ✅ | دليل ASUS ROG STRIX B760 BIOS (ManualsLib ص51): Monitor Menu ص49، Q-Fan Configuration 8.4، الخيارات الخمسة مطابقة. مكتوب "في بوردات ASUS مثلاً" + "يختلف الاسم حسب بوردتك" = صياغة سليمة. |
+| 3 | 75°C ← 100% منسوبة لـ ASUS | ✅ | نص الدليل حرفياً: "If you wish to set CPU FAN Profile to [Manual], we suggest raising your fan/pump duty to 100% if your CPU temperature exceeds 75°C" (أكدها بحث ثاني). منسوبة لـ ASUS ومكتوبة بعد "أو اختر Manual" = السياق صحيح؛ لا تعمّمها (مصدرها دليل B760 تحديداً، وجاء في الملاحظات). |
+| 4 | زر الدخول Delete / F2 | ✅ | ASUS FAQ 1008829: F2 (تُضغط مع التشغيل)، و"you may need to press and hold the [Del] key during startup" للديسكتوب؛ و"حسب بوردتك" مغطاة بـ PC Gamer. |
+| 5 | حفظ التغييرات | ✅ | ASUS FAQ 1042256: "Press <F10> key and click <OK>". |
+| 6 | التعليق الصوتي ↔ الكابشن | ✅ | 13 جملة = 13 جملة بنفس المعنى. F2 = F two، 75 = خمسة وسبعين درجة، 100% = مية بالمية (voice.md §٣)، الخطوة واحد/ثنين/ثلاث. |
+| 7 | القواعد العامة والتكرار | ✅ | الهوك صادق (منحنى المراوح الحاد = ضجيج)، لا ذوات أرواح، لا شعارات (ASUS/Armoury Crate/Fan Xpert نص)، تحذير "لا تنزّل السرعة زيادة" موجود، لا نصيحة خطيرة. الموضوع غير منشور (25-02 كان عن الحرارة/الإطفاء مو منحنى المراوح؛ 24-02 ملغي). |
