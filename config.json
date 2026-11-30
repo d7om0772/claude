@@ -6,7 +6,17 @@
     "platform": "tiktok",
     "schedulin_social_account_id": "1db3a149-a820-426e-bd78-c7756510bfc7",
     "schedulin_username": "تيربو | TORBO",
-    "tiktok_username": ".torbo"
+    "tiktok_username": ".torbo",
+    "instagram": {
+      "from": "2026-11-30",
+      "schedulin_social_account_id": "295b2580-150e-46cf-8931-ca5f754f06f8",
+      "username": "torbo_2026",
+      "platformConfiguration": {
+        "placement": "reels",
+        "share_to_feed": true
+      },
+      "_note": "بطلب صاحب الحساب 2026-11-30: كل فيديو ينزل في تيك توك ينزل في إنستقرام (Reel) بنفس الموعد والكابشن. الفيديوهات قبل 30/11 ما تنزل."
+    }
   },
   "timezone": "Asia/Riyadh",
   "launch_date": "2026-11-16",

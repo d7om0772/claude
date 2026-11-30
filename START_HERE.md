@@ -42,6 +42,7 @@
 | القيمة | وين | ملاحظة |
 |---|---|---|
 | معرّف حساب تيك توك في Schedulin | `config.json → account.schedulin_social_account_id` | الناشر يتأكد منه كل تشغيل بـ `list_social_accounts` |
+| معرّف حساب إنستقرام في Schedulin | `config.json → account.instagram.schedulin_social_account_id` | كل فيديو ينزل Reel بنفس موعد تيك توك |
 | صوت فهد في ElevenLabs | `brand/voice-providers.json → elevenlabs.voice_id` | |
 | جلسة المشغّل ومعرّفات المهام (`session_…`، `trig_…`) | `schedules/README.md`، `CLAUDE.md`، `schedules/dashboard.md` | تتغيّر مع كل بيئة جديدة — أنشئها من جديد |
 | روابط صفحات المتابعة (artifacts) | `CLAUDE.md`، `schedules/dashboard.md`، `scripts/build_status_page.py` | انشرها من جديد لو منصة ثانية |
