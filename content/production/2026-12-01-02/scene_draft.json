@@ -1,0 +1,63 @@
+{
+ "id": "2026-12-01-02", "series": "troubleshooting", "style": "14_desk_pc_red_green",
+ "camera": { "variant": 0 },
+ "header": { "label": "المشاكل وحلولها", "dots": 4 },
+ "initial_state": "problem",
+ "hook": { "title": { "main": "**SSD** جديد وما !!طلع؟!!" } },
+ "events": [
+  { "el": "E01", "start": 0, "end": "w5.end", "params": {} },
+  { "el": "X01", "start": 0, "end": "w5.end", "params": { "mode": "text", "text": "This PC", "sub": "C:   ·   ?", "size": 0.13, "sfx": false } },
+  { "el": "E15", "start": 0, "end": "w5.end", "params": { "sfx": false } },
+
+  { "el": "X01", "start": "w6", "end": "w16.end", "params": { "mode": "text", "text": "File Explorer", "sub": "يحتاج تهيئة", "size": 0.12, "color": "problem", "cam": "monitor", "sfx": false } },
+  { "el": "T", "start": "w6", "end": "w16.end", "params": { "main": "ما يطلع إلا بعد ما ++تهيّئه++" } },
+
+  { "el": "E03", "start": "w17", "end": "w26.end", "params": { "index": 1, "title": "++Disk Management++", "desc": "كليك يمين على Start", "desc_at": "w19", "fix_at": "w26", "cam": "wide" } },
+  { "el": "X01", "start": "w19", "end": "w26.end", "params": { "mode": "input_menu", "title": "Start", "items": ["Device Manager", "Disk Management", "Settings"], "from": 0, "to": 1, "pick_at": "w25", "cam": "monitor", "sfx": false } },
+
+  { "el": "E03", "start": "w27", "end": "w35.end", "params": { "index": 2, "title": "دوّر على !!Not Initialized!!", "fix_at": "w35", "cam": "wide" } },
+  { "el": "X01", "start": "w29", "end": "w35.end", "params": { "mode": "spec_table", "title": "Disk Management", "rows": [["Disk 0", "C: · Healthy", "fix"], ["Disk 1", "Not Initialized", "problem"]], "cam": "monitor", "sfx": false } },
+
+  { "el": "X01", "start": "w36", "end": "w39.end", "params": { "mode": "spec_table", "title": "Disk Management", "rows": [["Disk 0", "C: · Healthy", "fix"], ["Disk 1", "Offline", "problem"]], "sfx": false } },
+  { "el": "X01", "start": "w40", "end": "w43.end", "params": { "mode": "input_menu", "title": "Disk 1", "items": ["Online", "Properties"], "from": 0, "to": 0, "pick_at": "w43", "sfx": false } },
+  { "el": "T", "start": "w36", "end": "w43.end", "params": { "main": "مكتوب !!Offline!!؟", "desc": "كليك يمين واختر Online", "desc_at": "w40" } },
+
+  { "el": "E03", "start": "w44", "end": "w52.end", "params": { "index": 3, "title": "++Initialize Disk++", "desc": "كليك يمين على القرص", "desc_at": "w46", "fix_at": "w51", "cam": "wide" } },
+  { "el": "X01", "start": "w46", "end": "w52.end", "params": { "mode": "input_menu", "title": "Disk 1", "items": ["Initialize Disk", "Offline", "Properties"], "from": 0, "to": 0, "pick_at": "w51", "cam": "monitor", "sfx": false } },
+
+  { "el": "X01", "start": "w53", "end": "w59.end", "params": { "mode": "spec_table", "title": "Initialize Disk", "rows": [["GPT", "Default", "fix"], ["MBR", ""]], "cam": "monitor", "sfx": false } },
+  { "el": "T", "start": "w53", "end": "w59.end", "params": { "main": "خلّ التقسيم على ++GPT++", "desc": "هو الافتراضي", "desc_at": "w58" } },
+
+  { "el": "E03", "start": "w60", "end": "w70.end", "params": { "index": 4, "title": "++New Simple Volume++", "desc": "على المساحة Unallocated", "desc_at": "w65", "fix_at": "w69", "cam": "wide" } },
+  { "el": "X01", "start": "w62", "end": "w70.end", "params": { "mode": "input_menu", "title": "Unallocated", "items": ["New Simple Volume", "Properties"], "from": 0, "to": 0, "pick_at": "w69", "cam": "monitor", "sfx": false } },
+
+  { "el": "X01", "start": "w71", "end": "w79.end", "params": { "mode": "settings_nav", "title": "New Simple Volume", "items": ["Max size", "D:", "NTFS", "Finish"], "times": ["w73", "w75", "w77", "w79"], "cam": "monitor", "sfx": false } },
+  { "el": "T", "start": "w71", "end": "w79.end", "params": { "main": "كمّل لين ++Finish++", "desc": "المساحة كاملة · حرف · NTFS", "desc_at": "w73" } },
+
+  { "el": "X01", "start": "w80", "end": "w85.end", "params": { "mode": "text", "text": "This PC", "sub": "C:   ·   D:", "size": 0.13, "color": "fix", "ring": true, "state": "fix", "cam": "wide", "sfx": false } },
+  { "el": "T", "start": "w80", "end": "w85.end", "params": { "main": "صار ++جاهز++ لملفاتك" } },
+
+  { "el": "X01", "start": "w86", "end": "w97.end", "params": { "mode": "text", "text": "انتبه", "size": 0.15, "color": "problem", "pulse": true, "state": "problem", "cam": "monitor", "sfx": false } },
+  { "el": "T", "start": "w86", "end": "w97.end", "params": { "chip": "انتبه", "chip_color": "problem", "main": "التهيئة !!تمسح كل شي!!", "desc": "انسخ ملفاتك قبل", "desc_at": "w93" } },
+
+  { "el": "X01", "start": "w98", "end": "w103.end", "params": { "mode": "spec_table", "title": "Disk Management", "rows": [["Disk 0", "C: · Healthy", "fix"], ["Disk 1", "?", "problem"]], "cam": "monitor", "sfx": false } },
+  { "el": "T", "start": "w98", "end": "w103.end", "params": { "main": "ما !!طلع أصلاً!!؟" } },
+  { "el": "X01", "start": "w104", "end": "w105.end", "params": { "mode": "off", "cam": "wide", "state": "problem", "sfx": false } },
+  { "el": "T", "start": "w104", "end": "w105.end", "params": { "main": "!!طفّ!! الجهاز" } },
+  { "el": "X01", "start": "w106", "end": "w110.end", "params": { "mode": "keep", "cam": "case", "ram_tag": "SSD", "ram_tag_color": "fix", "state": "normal", "sfx": false } },
+  { "el": "T", "start": "w106", "end": "w110.end", "params": { "main": "تأكد إنه ++راكب صح++" } },
+
+  { "el": "E16", "start": "w111", "end": "w116.end", "params": { "title": "كم ++SSD++ في جهازك؟", "desc": "اكتبها بالتعليقات", "text": "كم SSD؟" } },
+  { "el": "X01", "start": "w117", "end": "w123.end", "params": { "mode": "keep", "state": "fix" } },
+  { "el": "T", "start": "w117", "end": "w123.end", "params": { "main": "تابع **تيربو**", "desc": "عشان ما يفوتك الحل الجاي" } }
+ ],
+ "sfx": [
+  { "t": 0.05, "name": "gs_error5" },
+  { "t": "w81", "name": "gs_selection12_fwd" },
+  { "t": "w82", "name": "gs_item_pickup4" },
+  { "t": "w86", "name": "gs_error5" },
+  { "t": "w104", "name": "gs_drop_item2" },
+  { "t": "w111", "name": "gs_notification2" }
+ ],
+ "auto_sfx": true
+}
