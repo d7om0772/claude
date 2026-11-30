@@ -19,5 +19,7 @@
 | 2026-11-26 | 18:36 | 2026-11-26-02 | shortcuts | Win + L: قفل الجهاز بثانية | dc186381-cbcd-4ae4-9b57-addb6448bcfa | منشور | https://www.tiktok.com/@.torbo/video/7712504402132667668 |
 | 2026-11-27 | 08:09 | 2026-11-27-01 | troubleshooting | البنق عالي بالألعاب: الواي فاي ولا الكيبل؟ | d90497ac-2c64-438e-b51c-e3734f0efc36 | منشور | https://www.tiktok.com/@.torbo/video/7712713878060207361 |
 | 2026-11-27 | 18:47 | 2026-11-27-02 | budget-builds | تجميعة 8000 ريال لـ 1440p | 42d3a425-0890-4133-8556-38ee4df25389 | منشور | https://www.tiktok.com/@.torbo/video/7712878013842509062 |
-| 2026-11-29 | 08:03 | 2026-11-29-01 | budget-builds | تجميعة ITX 6000 | befaf6f7-c03d-4f21-96b1-1e4c52e30e8d | مجدول | |
-| 2026-11-29 | 18:43 | 2026-11-29-02 | quick-tips | Ctrl+Shift+T | 3f2dd918-9cb3-4497-bd60-af9636e9f408 | مجدول | |
+| 2026-11-29 | 08:03 | 2026-11-29-01 | budget-builds | تجميعة ITX 6000 | befaf6f7-c03d-4f21-96b1-1e4c52e30e8d | منشور | https://www.tiktok.com/@.torbo/video/7713454533019569429 |
+| 2026-11-29 | 18:43 | 2026-11-29-02 | quick-tips | Ctrl+Shift+T | 3f2dd918-9cb3-4497-bd60-af9636e9f408 | منشور | https://www.tiktok.com/@.torbo/video/7713619413454425352 |
+| 2026-11-30 | 08:53 | 2026-11-30-01 | troubleshooting | منحنى المراوح | 9c9cb67c-43f8-4c84-94a6-e29b1a7fbe7b | مجدول | |
+| 2026-11-30 | 17:34 | 2026-11-30-02 | budget-builds | تجميعة 18,000 ريال | ba3a4221-5bcb-45d2-9f65-68bc5c01e711 | مجدول | |
