@@ -1,0 +1,1152 @@
+{
+ "id": "2026-12-01-01",
+ "series": "shortcuts",
+ "style": "13_mini_desk_diorama",
+ "camera": {
+  "variant": 3
+ },
+ "keyboard": {
+  "fn": true
+ },
+ "header": {
+  "label": "اختصارات ويندوز",
+  "dots": 4
+ },
+ "hook": {
+  "title": {
+   "main": "شاشتك **زحمة** نوافذ؟",
+   "desc": "Win + Ctrl + D",
+   "desc_at": 1.64
+  }
+ },
+ "duration": 44.505,
+ "fps": 30,
+ "closing": {
+  "start": 41.905
+ },
+ "captions": {
+  "lines": [
+   {
+    "start": 0.0,
+    "end": 1.64,
+    "words": [
+     {
+      "w": "شاشتك",
+      "start": 0.0,
+      "end": 0.5
+     },
+     {
+      "w": "زحمة",
+      "start": 0.5,
+      "end": 0.86
+     },
+     {
+      "w": "نوافذ؟",
+      "start": 0.86,
+      "end": 1.64
+     }
+    ]
+   },
+   {
+    "start": 1.64,
+    "end": 4.0,
+    "words": [
+     {
+      "w": "اضغط",
+      "start": 1.64,
+      "end": 2.38
+     },
+     {
+      "w": "Win",
+      "start": 2.38,
+      "end": 2.88
+     },
+     {
+      "w": "+",
+      "start": 2.88,
+      "end": 2.93
+     },
+     {
+      "w": "Ctrl",
+      "start": 2.88,
+      "end": 3.5
+     },
+     {
+      "w": "+",
+      "start": 3.5,
+      "end": 3.55
+     },
+     {
+      "w": "D",
+      "start": 3.5,
+      "end": 4.0
+     }
+    ]
+   },
+   {
+    "start": 4.348,
+    "end": 5.74,
+    "words": [
+     {
+      "w": "ويطلع",
+      "start": 4.348,
+      "end": 4.68
+     },
+     {
+      "w": "لك",
+      "start": 4.68,
+      "end": 4.82
+     },
+     {
+      "w": "سطح",
+      "start": 4.82,
+      "end": 5.06
+     },
+     {
+      "w": "مكتب",
+      "start": 5.06,
+      "end": 5.36
+     },
+     {
+      "w": "جديد",
+      "start": 5.36,
+      "end": 5.74
+     }
+    ]
+   },
+   {
+    "start": 5.74,
+    "end": 7.74,
+    "words": [
+     {
+      "w": "خلّ",
+      "start": 5.74,
+      "end": 6.58
+     },
+     {
+      "w": "الشغل",
+      "start": 6.58,
+      "end": 6.86
+     },
+     {
+      "w": "في",
+      "start": 6.86,
+      "end": 6.98
+     },
+     {
+      "w": "واحد",
+      "start": 6.98,
+      "end": 7.74
+     }
+    ]
+   },
+   {
+    "start": 7.74,
+    "end": 9.5,
+    "words": [
+     {
+      "w": "والألعاب",
+      "start": 7.74,
+      "end": 8.34
+     },
+     {
+      "w": "والستريم",
+      "start": 8.34,
+      "end": 8.74
+     },
+     {
+      "w": "في",
+      "start": 8.74,
+      "end": 8.86
+     },
+     {
+      "w": "الثاني",
+      "start": 8.86,
+      "end": 9.5
+     }
+    ]
+   },
+   {
+    "start": 9.5,
+    "end": 12.06,
+    "words": [
+     {
+      "w": "وتتنقل",
+      "start": 9.5,
+      "end": 10.66
+     },
+     {
+      "w": "بينهم",
+      "start": 10.66,
+      "end": 10.98
+     },
+     {
+      "w": "بـ",
+      "start": 10.98,
+      "end": 11.5
+     },
+     {
+      "w": "Win",
+      "start": 10.98,
+      "end": 11.5
+     },
+     {
+      "w": "+",
+      "start": 11.5,
+      "end": 11.55
+     },
+     {
+      "w": "Ctrl",
+      "start": 11.5,
+      "end": 12.06
+     }
+    ]
+   },
+   {
+    "start": 12.06,
+    "end": 13.48,
+    "words": [
+     {
+      "w": "والسهم",
+      "start": 12.06,
+      "end": 12.48
+     },
+     {
+      "w": "يمين",
+      "start": 12.48,
+      "end": 12.9
+     },
+     {
+      "w": "أو",
+      "start": 12.9,
+      "end": 13.12
+     },
+     {
+      "w": "يسار",
+      "start": 13.12,
+      "end": 13.48
+     }
+    ]
+   },
+   {
+    "start": 13.92,
+    "end": 15.4,
+    "words": [
+     {
+      "w": "وتبي",
+      "start": 13.92,
+      "end": 14.54
+     },
+     {
+      "w": "تشوفهم",
+      "start": 14.54,
+      "end": 14.84
+     },
+     {
+      "w": "كلهم؟",
+      "start": 14.84,
+      "end": 15.4
+     }
+    ]
+   },
+   {
+    "start": 15.4,
+    "end": 18.32,
+    "words": [
+     {
+      "w": "Win",
+      "start": 15.4,
+      "end": 16.44
+     },
+     {
+      "w": "+",
+      "start": 16.44,
+      "end": 16.49
+     },
+     {
+      "w": "Tab",
+      "start": 16.44,
+      "end": 17.2
+     },
+     {
+      "w": "يفتح",
+      "start": 17.375,
+      "end": 17.74
+     },
+     {
+      "w": "Task",
+      "start": 17.74,
+      "end": 18.12
+     },
+     {
+      "w": "view",
+      "start": 18.12,
+      "end": 18.32
+     }
+    ]
+   },
+   {
+    "start": 19.18,
+    "end": 20.68,
+    "words": [
+     {
+      "w": "ومن",
+      "start": 19.18,
+      "end": 19.3
+     },
+     {
+      "w": "هناك",
+      "start": 19.3,
+      "end": 19.62
+     },
+     {
+      "w": "تغيّر",
+      "start": 19.62,
+      "end": 19.94
+     },
+     {
+      "w": "اسم",
+      "start": 19.94,
+      "end": 20.22
+     },
+     {
+      "w": "أي",
+      "start": 20.22,
+      "end": 20.4
+     },
+     {
+      "w": "سطح",
+      "start": 20.4,
+      "end": 20.68
+     }
+    ]
+   },
+   {
+    "start": 20.68,
+    "end": 21.26,
+    "words": [
+     {
+      "w": "مكتب",
+      "start": 20.68,
+      "end": 21.26
+     }
+    ]
+   },
+   {
+    "start": 21.547,
+    "end": 23.5,
+    "words": [
+     {
+      "w": "وتسحب",
+      "start": 21.547,
+      "end": 22.02
+     },
+     {
+      "w": "أي",
+      "start": 22.02,
+      "end": 22.3
+     },
+     {
+      "w": "نافذة",
+      "start": 22.3,
+      "end": 22.72
+     },
+     {
+      "w": "لسطح",
+      "start": 22.72,
+      "end": 23.1
+     },
+     {
+      "w": "المكتب",
+      "start": 23.1,
+      "end": 23.5
+     }
+    ]
+   },
+   {
+    "start": 23.5,
+    "end": 23.94,
+    "words": [
+     {
+      "w": "اللي",
+      "start": 23.5,
+      "end": 23.64
+     },
+     {
+      "w": "تبيه",
+      "start": 23.64,
+      "end": 23.94
+     }
+    ]
+   },
+   {
+    "start": 24.46,
+    "end": 25.98,
+    "words": [
+     {
+      "w": "وخلصت",
+      "start": 24.46,
+      "end": 25.3
+     },
+     {
+      "w": "منه؟",
+      "start": 25.3,
+      "end": 25.98
+     }
+    ]
+   },
+   {
+    "start": 25.98,
+    "end": 28.648,
+    "words": [
+     {
+      "w": "Win",
+      "start": 25.98,
+      "end": 26.78
+     },
+     {
+      "w": "+",
+      "start": 26.78,
+      "end": 26.83
+     },
+     {
+      "w": "Ctrl",
+      "start": 26.78,
+      "end": 27.32
+     },
+     {
+      "w": "+",
+      "start": 27.32,
+      "end": 27.468
+     },
+     {
+      "w": "F4",
+      "start": 27.468,
+      "end": 27.763
+     },
+     {
+      "w": "يقفله",
+      "start": 27.763,
+      "end": 28.648
+     }
+    ]
+   },
+   {
+    "start": 28.648,
+    "end": 30.2,
+    "words": [
+     {
+      "w": "ونوافذه",
+      "start": 28.648,
+      "end": 29.68
+     },
+     {
+      "w": "ما",
+      "start": 29.68,
+      "end": 29.72
+     },
+     {
+      "w": "تنقفل",
+      "start": 29.72,
+      "end": 30.2
+     }
+    ]
+   },
+   {
+    "start": 30.2,
+    "end": 32.0,
+    "words": [
+     {
+      "w": "تنتقل",
+      "start": 30.2,
+      "end": 31.1
+     },
+     {
+      "w": "لسطح",
+      "start": 31.1,
+      "end": 31.4
+     },
+     {
+      "w": "مكتب",
+      "start": 31.4,
+      "end": 31.68
+     },
+     {
+      "w": "ثاني",
+      "start": 31.68,
+      "end": 32.0
+     }
+    ]
+   },
+   {
+    "start": 32.0,
+    "end": 33.2,
+    "words": [
+     {
+      "w": "احفظها",
+      "start": 32.0,
+      "end": 33.2
+     }
+    ]
+   },
+   {
+    "start": 33.2,
+    "end": 35.08,
+    "words": [
+     {
+      "w": "Win",
+      "start": 33.2,
+      "end": 33.98
+     },
+     {
+      "w": "+",
+      "start": 33.98,
+      "end": 34.32
+     },
+     {
+      "w": "Ctrl",
+      "start": 34.32,
+      "end": 34.6
+     },
+     {
+      "w": "+",
+      "start": 34.6,
+      "end": 34.96
+     },
+     {
+      "w": "D",
+      "start": 34.96,
+      "end": 35.08
+     }
+    ]
+   },
+   {
+    "start": 35.08,
+    "end": 37.4,
+    "words": [
+     {
+      "w": "كم",
+      "start": 35.08,
+      "end": 36.22
+     },
+     {
+      "w": "سطح",
+      "start": 36.22,
+      "end": 36.46
+     },
+     {
+      "w": "مكتب",
+      "start": 36.46,
+      "end": 36.72
+     },
+     {
+      "w": "بتسوي؟",
+      "start": 36.72,
+      "end": 37.4
+     }
+    ]
+   },
+   {
+    "start": 37.4,
+    "end": 38.96,
+    "words": [
+     {
+      "w": "اكتب",
+      "start": 37.4,
+      "end": 38.06
+     },
+     {
+      "w": "الرقم",
+      "start": 38.06,
+      "end": 38.36
+     },
+     {
+      "w": "بالتعليقات",
+      "start": 38.36,
+      "end": 38.96
+     }
+    ]
+   },
+   {
+    "start": 38.96,
+    "end": 41.52,
+    "words": [
+     {
+      "w": "تابع",
+      "start": 38.96,
+      "end": 40.12
+     },
+     {
+      "w": "تيربو",
+      "start": 40.12,
+      "end": 40.46
+     },
+     {
+      "w": "عشان",
+      "start": 40.46,
+      "end": 40.76
+     },
+     {
+      "w": "ما",
+      "start": 40.76,
+      "end": 40.94
+     },
+     {
+      "w": "يفوتك",
+      "start": 40.94,
+      "end": 41.26
+     },
+     {
+      "w": "الجاي",
+      "start": 41.26,
+      "end": 41.52
+     }
+    ]
+   }
+  ]
+ },
+ "loop": {
+  "start": 43.505,
+  "dur": 1.0
+ },
+ "events": [
+  {
+   "el": "X01",
+   "start": 0.0,
+   "end": 1.64,
+   "params": {
+    "mode": "desktop",
+    "screen": "left",
+    "cam": "main"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 0.0,
+   "end": 1.64,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "Desktop 1",
+    "size": 0.12
+   }
+  },
+  {
+   "el": "E03",
+   "start": 1.64,
+   "end": 4.0,
+   "params": {
+    "index": 1,
+    "label": "الاختصار الأول",
+    "keys": [
+     "Win",
+     "Ctrl",
+     "D"
+    ],
+    "key_times": [
+     2.38,
+     2.88,
+     3.5
+    ],
+    "desc": "سطح مكتب جديد",
+    "desc_at": 4.348
+   }
+  },
+  {
+   "el": "E08",
+   "start": 4.348,
+   "end": 5.74,
+   "params": {
+    "label": "Desktop 2"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 5.74,
+   "end": 9.5,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "شغل",
+    "size": 0.2,
+    "cam": "screens"
+   }
+  },
+  {
+   "el": "T",
+   "start": 5.74,
+   "end": 7.74,
+   "params": {
+    "main": "**الشغل** في واحد"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 7.74,
+   "end": 9.5,
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "ألعاب وستريم",
+    "size": 0.14
+   }
+  },
+  {
+   "el": "T",
+   "start": 7.74,
+   "end": 9.5,
+   "params": {
+    "main": "**الألعاب** والستريم في الثاني"
+   }
+  },
+  {
+   "el": "E03",
+   "start": 9.5,
+   "end": 13.48,
+   "params": {
+    "index": 2,
+    "label": "الاختصار الثاني",
+    "keys": [
+     "Win",
+     "Ctrl",
+     "←",
+     "→"
+    ],
+    "key_times": [
+     10.98,
+     11.5,
+     12.48,
+     13.12
+    ],
+    "desc": "تتنقل بينهم",
+    "desc_at": 12.06
+   }
+  },
+  {
+   "el": "X01",
+   "start": 9.5,
+   "end": 12.48,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "Desktop 1",
+    "size": 0.12
+   }
+  },
+  {
+   "el": "X01",
+   "start": 9.5,
+   "end": 12.48,
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "Desktop 2",
+    "size": 0.12
+   }
+  },
+  {
+   "el": "X01",
+   "start": 12.48,
+   "end": 13.12,
+   "params": {
+    "mode": "desktop",
+    "screen": "left"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 13.12,
+   "end": 13.48,
+   "params": {
+    "mode": "desktop_new",
+    "screen": "left",
+    "label": "Desktop 2"
+   }
+  },
+  {
+   "el": "E03",
+   "start": 13.92,
+   "end": 18.32,
+   "params": {
+    "index": 3,
+    "label": "الاختصار الثالث",
+    "keys": [
+     "Win",
+     "Tab"
+    ],
+    "key_times": [
+     15.4,
+     16.44
+    ],
+    "desc": "يفتح Task view",
+    "desc_at": 17.375
+   }
+  },
+  {
+   "el": "X01",
+   "start": 17.375,
+   "end": 18.32,
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "Task view",
+    "size": 0.14
+   }
+  },
+  {
+   "el": "X01",
+   "start": 17.375,
+   "end": 18.32,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "Desktop 1 · Desktop 2",
+    "size": 0.08
+   }
+  },
+  {
+   "el": "X01",
+   "start": 19.18,
+   "end": 19.94,
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "Desktop 2",
+    "size": 0.14,
+    "cam": "main"
+   }
+  },
+  {
+   "el": "T",
+   "start": 19.18,
+   "end": 21.26,
+   "params": {
+    "main": "غيّر **اسم** أي سطح مكتب",
+    "desc": "مثلاً: ألعاب",
+    "desc_at": 19.94
+   }
+  },
+  {
+   "el": "X01",
+   "start": 19.94,
+   "end": 21.26,
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "ألعاب",
+    "size": 0.2
+   }
+  },
+  {
+   "el": "E06",
+   "start": 21.547,
+   "end": 23.94,
+   "params": {
+    "title": "Stream"
+   }
+  },
+  {
+   "el": "T",
+   "start": 21.547,
+   "end": 23.94,
+   "params": {
+    "main": "اسحب أي **نافذة** لسطح المكتب اللي تبيه"
+   }
+  },
+  {
+   "el": "E03",
+   "start": 24.46,
+   "end": 28.648,
+   "params": {
+    "index": 4,
+    "label": "الاختصار الرابع",
+    "keys": [
+     "Win",
+     "Ctrl",
+     "F4"
+    ],
+    "key_times": [
+     25.98,
+     26.78,
+     27.468
+    ],
+    "desc": "يقفل سطح المكتب",
+    "desc_at": 27.763
+   }
+  },
+  {
+   "el": "X01",
+   "start": 24.46,
+   "end": 27.763,
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "ألعاب",
+    "size": 0.2
+   }
+  },
+  {
+   "el": "X01",
+   "start": 27.763,
+   "end": 28.648,
+   "params": {
+    "mode": "desktop",
+    "screen": "left",
+    "windows": false
+   }
+  },
+  {
+   "el": "X01",
+   "start": 28.648,
+   "end": 32.0,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "Desktop 1",
+    "size": 0.12,
+    "cam": "screens"
+   }
+  },
+  {
+   "el": "T",
+   "start": 28.648,
+   "end": 32.0,
+   "params": {
+    "main": "نوافذه **ما تنقفل**",
+    "desc": "تنتقل لسطح مكتب ثاني",
+    "desc_at": 30.2
+   }
+  },
+  {
+   "el": "X01",
+   "start": 30.2,
+   "end": 32.0,
+   "params": {
+    "mode": "desktop",
+    "screen": "left"
+   }
+  },
+  {
+   "el": "E15",
+   "start": 32.0,
+   "end": 35.08,
+   "params": {
+    "text": "احفظ",
+    "title": "احفظها",
+    "desc": "Win + Ctrl + D"
+   }
+  },
+  {
+   "el": "E04",
+   "start": 32.0,
+   "end": 35.08,
+   "params": {
+    "keys": [
+     "Win",
+     "Ctrl",
+     "D"
+    ],
+    "key_times": [
+     33.2,
+     34.32,
+     34.96
+    ]
+   }
+  },
+  {
+   "el": "E16",
+   "start": 35.08,
+   "end": 38.96,
+   "params": {
+    "text": "كم؟",
+    "title": "كم سطح مكتب بتسوي؟",
+    "desc": "اكتب الرقم بالتعليقات"
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 2.38,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 2.88,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 3.5,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 3.62,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 4.348,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 5.74,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 7.74,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 9.5,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 10.98,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 11.5,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 12.48,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 12.48,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 13.12,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 13.12,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 13.24,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 15.4,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 16.44,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 16.56,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 17.375,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 19.18,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 19.94,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 19.94,
+   "name": "gs_selection9_fwd"
+  },
+  {
+   "t": 21.547,
+   "name": "gs_swipe_grass2"
+  },
+  {
+   "t": 21.547,
+   "name": "gs_swipe_grass5"
+  },
+  {
+   "t": 24.46,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 25.98,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 26.78,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 27.468,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 27.588,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 27.763,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 27.763,
+   "name": "gs_drop_item2"
+  },
+  {
+   "t": 28.648,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 30.2,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 30.2,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 32.0,
+   "name": "gs_notification2"
+  },
+  {
+   "t": 33.2,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 34.32,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 34.96,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 35.08,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 41.605,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 42.155,
+   "name": "gs_notification2"
+  }
+ ]
+}

@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-01-01",
+ "series": "shortcuts",
+ "style": "13_mini_desk_diorama",
+ "camera": { "variant": 3 },
+ "keyboard": { "fn": true },
+ "header": { "label": "اختصارات ويندوز", "dots": 4 },
+ "hook": { "title": { "main": "شاشتك **زحمة** نوافذ؟", "desc": "Win + Ctrl + D", "desc_at": "w3" } },
+ "events": [
+  { "el": "X01", "start": 0, "end": "w2.end", "params": { "mode": "desktop", "screen": "left", "cam": "main" } },
+  { "el": "X01", "start": 0, "end": "w2.end", "params": { "mode": "text", "screen": "right", "text": "Desktop 1", "size": 0.12 } },
+
+  { "el": "E03", "start": "w3", "end": "w8.end", "params": { "index": 1, "label": "الاختصار الأول", "keys": ["Win", "Ctrl", "D"], "key_times": ["w4", "w6", "w8"], "desc": "سطح مكتب جديد", "desc_at": "w9" } },
+  { "el": "E08", "start": "w9", "end": "w13.end", "params": { "label": "Desktop 2" } },
+
+  { "el": "X01", "start": "w14", "end": "w21.end", "params": { "mode": "text", "screen": "right", "text": "شغل", "size": 0.2, "cam": "screens" } },
+  { "el": "T", "start": "w14", "end": "w17.end", "params": { "main": "**الشغل** في واحد" } },
+  { "el": "X01", "start": "w18", "end": "w21.end", "params": { "mode": "text", "screen": "left", "text": "ألعاب وستريم", "size": 0.14 } },
+  { "el": "T", "start": "w18", "end": "w21.end", "params": { "main": "**الألعاب** والستريم في الثاني" } },
+
+  { "el": "E03", "start": "w22", "end": "w31.end", "params": { "index": 2, "label": "الاختصار الثاني", "keys": ["Win", "Ctrl", "←", "→"], "key_times": ["w25", "w27", "w29", "w31"], "desc": "تتنقل بينهم", "desc_at": "w28" } },
+  { "el": "X01", "start": "w22", "end": "w28.end", "params": { "mode": "text", "screen": "right", "text": "Desktop 1", "size": 0.12 } },
+  { "el": "X01", "start": "w22", "end": "w28.end", "params": { "mode": "text", "screen": "left", "text": "Desktop 2", "size": 0.12 } },
+  { "el": "X01", "start": "w29", "end": "w30.end", "params": { "mode": "desktop", "screen": "left" } },
+  { "el": "X01", "start": "w31", "end": "w31.end", "params": { "mode": "desktop_new", "screen": "left", "label": "Desktop 2" } },
+
+  { "el": "E03", "start": "w32", "end": "w40.end", "params": { "index": 3, "label": "الاختصار الثالث", "keys": ["Win", "Tab"], "key_times": ["w35", "w37"], "desc": "يفتح Task view", "desc_at": "w38" } },
+  { "el": "X01", "start": "w38", "end": "w40.end", "params": { "mode": "text", "screen": "left", "text": "Task view", "size": 0.14 } },
+  { "el": "X01", "start": "w38", "end": "w40.end", "params": { "mode": "text", "screen": "right", "text": "Desktop 1 · Desktop 2", "size": 0.08 } },
+
+  { "el": "X01", "start": "w41", "end": "w43.end", "params": { "mode": "text", "screen": "left", "text": "Desktop 2", "size": 0.14, "cam": "main" } },
+  { "el": "X01", "start": "w44", "end": "w47.end", "params": { "mode": "text", "screen": "left", "text": "ألعاب", "size": 0.2 } },
+  { "el": "T", "start": "w41", "end": "w47.end", "params": { "main": "غيّر **اسم** أي سطح مكتب", "desc": "مثلاً: ألعاب", "desc_at": "w44" } },
+
+  { "el": "E06", "start": "w48", "end": "w54.end", "params": { "title": "Stream" } },
+  { "el": "T", "start": "w48", "end": "w54.end", "params": { "main": "اسحب أي **نافذة** لسطح المكتب اللي تبيه" } },
+
+  { "el": "E03", "start": "w55", "end": "w62.end", "params": { "index": 4, "label": "الاختصار الرابع", "keys": ["Win", "Ctrl", "F4"], "key_times": ["w57", "w59", "w61"], "desc": "يقفل سطح المكتب", "desc_at": "w62" } },
+  { "el": "X01", "start": "w55", "end": "w61.end", "params": { "mode": "text", "screen": "left", "text": "ألعاب", "size": 0.2 } },
+  { "el": "X01", "start": "w62", "end": "w62.end", "params": { "mode": "desktop", "screen": "left", "windows": false } },
+
+  { "el": "X01", "start": "w63", "end": "w69.end", "params": { "mode": "text", "screen": "right", "text": "Desktop 1", "size": 0.12, "cam": "screens" } },
+  { "el": "X01", "start": "w66", "end": "w69.end", "params": { "mode": "desktop", "screen": "left" } },
+  { "el": "T", "start": "w63", "end": "w69.end", "params": { "main": "نوافذه **ما تنقفل**", "desc": "تنتقل لسطح مكتب ثاني", "desc_at": "w66" } },
+
+  { "el": "E15", "start": "w70", "end": "w75.end", "params": { "text": "احفظ", "title": "احفظها", "desc": "Win + Ctrl + D" } },
+  { "el": "E04", "start": "w70", "end": "w75.end", "params": { "keys": ["Win", "Ctrl", "D"], "key_times": ["w71", "w73", "w75"] } },
+
+  { "el": "E16", "start": "w76", "end": "w82.end", "params": { "text": "كم؟", "title": "كم سطح مكتب بتسوي؟", "desc": "اكتب الرقم بالتعليقات" } }
+ ],
+ "sfx": [
+  { "t": "w9", "name": "gs_swipe2" },
+  { "t": "w44", "name": "gs_selection9_fwd" },
+  { "t": "w48", "name": "gs_swipe_grass5" },
+  { "t": "w62", "name": "gs_drop_item2" },
+  { "t": "w66", "name": "gs_item_pickup4" }
+ ],
+ "auto_sfx": true
+}
