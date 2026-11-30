@@ -4,7 +4,7 @@ publish_date: 2026-12-01
 slot: "17:12"
 series: troubleshooting
 topic: "الـ SSD الجديد ما يطلع في الويندوز"
-status: سكربت
+status: معتمد
 version: 1
 target_length_s: 62
 researched_at: 2026-11-30
@@ -102,3 +102,14 @@ researched_at: 2026-11-30
 - **الجملة 12:** لو E06 (زر OFF/ON) يربك المعنى، استخدم X01 `off` قصير بدل منه. لا تعرض فتح الكيس بأدوات ولا أي جزء جسم.
 - ما فيه أسعار ولا FPS ولا أحجام.
 - **الطول:** ≈ 123 كلمة في التعليق ← ≈ 60ث كلام + الختام ≈ 62ث (ضمن 45–65). لو طلع أطول من 65ث: احذف الجملة 7 (GPT) في النسختين.
+
+## التدقيق — جولة 1 — 2026-11-30 23:30
+**النتيجة: معتمد**
+| # | البند | الحالة | الملاحظة/التصحيح المطلوب (مع المصدر الصحيح) |
+|---|---|---|---|
+| 1 | ادعاءات 1 و4 و5 و6 و7 و8 و9 و10 (Initialize New Disks) | ✅ | فتحت الصفحة (محدّثة 2026-02-16): كل الخطوات والاقتباسات مطابقة (File Explorer، Offline→Online، Initialize Disk، GPT افتراضي، Unallocated→New Simple Volume، الحجم الكامل/الحرف/NTFS/Finish، تحذير مسح البيانات) |
+| 2 | ادعاء 2 (Start ← Disk Management) | ✅ | Microsoft Support: "Right-click (or long-press) the Start button, then select Disk Management" (Windows 11 + 10) |
+| 3 | ادعاء 3 (Not Initialized) | ✅ | Troubleshoot Disk Management: "If the drive is new and just needs to be initialized, the solution is to initialize the disk" |
+| 4 | ادعاء 11 (ما طلع في Disk Management ← طفّ الجهاز وتأكد التركيب) | ✅ | مدعوم بشكل معقول: "shut down your PC before switching cables" + "make sure the physical disk is turned on, plugged in, and attached". ملاحظة: الجملة الثانية في قسم الأقراص الديناميكية Offline/Missing، فالصياغة العامة مقبولة بدون وعد بحل مضمون |
+| 5 | التعليق الصوتي ↔ الكابشن | ✅ | 14 جملة بـ 14، نفس المعنى؛ "الخطوة واحد/ثنين/ثلاث/أربع" حسب جدول الأرقام §٣ |
+| 6 | القواعد العامة والتكرار | ✅ | لا أرقام/أسعار/أحجام، لا ذوات أرواح ولا شعارات؛ الهوك صادق؛ التنبيه عن مسح البيانات موجود؛ الموضوع غير منشور سابقاً |

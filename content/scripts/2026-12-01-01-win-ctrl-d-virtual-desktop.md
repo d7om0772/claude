@@ -4,7 +4,7 @@ publish_date: 2026-12-01
 slot: "08:26"
 series: shortcuts
 topic: "Win + Ctrl + D: سطح مكتب افتراضي جديد"
-status: سكربت
+status: معتمد
 version: 1
 target_length_s: 47
 researched_at: 2026-11-30
@@ -92,3 +92,14 @@ researched_at: 2026-11-30
 - **النطق:** F4 = "إف فور" (اسم الزر بالإنجليزي §٣.٤، والحرف بالعربي مثل "دي"). لو انقرأ غلط بالصوت: أضف استبدال بدل ما تغيّر النص.
 - ما فيه أسعار ولا FPS. لا تعرض خلفيات مختلفة لكل سطح مكتب ولا إعدادات Multitasking (محذوفة).
 - عدد كلمات التعليق ≈ 89 كلمة ← ~44ث كلام + الختام ≈ 47ث (ضمن 40–60).
+
+## التدقيق — جولة 1 — 2026-11-30 23:30
+**النتيجة: معتمد**
+| # | البند | الحالة | الملاحظة/التصحيح المطلوب (مع المصدر الصحيح) |
+|---|---|---|---|
+| 1 | ادعاءات 1 و3 و4 و7 (Win+Ctrl+D / ←→ / Win+Tab / Win+Ctrl+F4) | ✅ | فتحت صفحة Microsoft Support (Windows 11 + 10)؛ النصوص مطابقة حرفياً: Create another desktop / Switch between … right / left / Open Task view / Close the desktop you're using |
+| 2 | ادعاء 2 (الشغل مقابل الألعاب والستريم) | ✅ | Learning Center يذكر فصل الشغل عن "entertainment and games" وإخفاء تطبيقات الستريم والألعاب في سطح ثاني |
+| 3 | ادعاء 5 (تغيير الاسم) | ✅ | "Once created, you can select the name of the desktop and rename it" (Microsoft Support) |
+| 4 | ادعاءات 6 و8 (سحب النافذة / نوافذ القفل تنتقل) | ✅ | XDA يثبتها (مصدر ثانوي). **مصدر رسمي أقوى وجدته (اختياري يُضاف للجدول):** https://support.microsoft.com/windows/how-to-multitask-in-windows-b4fa0333-98f8-ef43-e25c-06d4fb1d6960 — "drag the window to the desired desktop thumbnail" و"Any open applications on the closed desktop will be moved to the next available desktop" |
+| 5 | التعليق الصوتي ↔ الكابشن | ✅ | 13 جملة بـ 13، نفس المعنى؛ الأزرار بالإنجليزي، F4 = "إف فور" حسب §٣ |
+| 6 | القواعد العامة والتكرار | ✅ | لا ذوات أرواح ولا شعارات ولا نصيحة خطرة؛ الهوك صادق؛ الموضوع غير منشور في published.md |
