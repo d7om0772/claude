@@ -1,0 +1,42 @@
+{
+ "id": "2026-12-02-01",
+ "series": "budget-builds",
+ "style": "15_iso_build_drop",
+ "camera": { "variant": 3 },
+ "budget": 3000,
+ "goal": "دراسة + شغل",
+ "ghost_parts": ["gpu"],
+ "hook_ghosts": ["ram"],
+ "header": { "label": "تجميعة 3,000 ريال", "counter": { "label": "باقي", "start": 3000 } },
+ "hook": { "title": { "main": "عندك **3000** ريال؟", "desc": "دراسة وشغل · بدون كرت", "desc_at": "w3" } },
+ "events": [
+  { "el": "E01", "start": 0, "end": "w6.end", "params": { "goal": "دراسة + شغل" } },
+  { "el": "E02", "start": 0, "end": "w6.end", "params": { "goal": "دراسة + شغل" } },
+  { "el": "E03", "start": "w7", "end": "w8.end" },
+  { "el": "T", "start": "w7", "end": "w12.end", "params": { "chip": "أغلى قطعة؟", "main": "مو المعالج… **الرام**", "size": "mid" } },
+  { "el": "T", "start": "w13", "end": "w21.end", "params": { "chip": "كرت الشاشة", "main": "!!ما تحتاجه!!", "size": "mid", "desc": "المعالج فيه كرت مدمج", "desc_at": "w17" } },
+  { "el": "E04", "start": "w22", "end": "w28.end", "params": { "part": "cpu", "category": "المعالج", "name": "Ryzen 5 8600G", "list_name": "Ryzen 5 8600G", "drop_at": "w23", "price": 689, "price_at": "w27", "desc": "AM5 · كرت مدمج", "desc_at": "w25" } },
+  { "el": "E04", "start": "w29", "end": "w30.end", "params": { "part": "cooler", "category": "المبرد", "name": "Wraith Stealth", "drop_at": "w30", "desc": "يجي مع المعالج", "desc_at": "w29" } },
+  { "el": "E06", "start": "w31", "end": "w39.end", "params": { "part": "cpu", "mode": "flash" } },
+  { "el": "T", "start": "w31", "end": "w39.end", "params": { "chip": "المواصفات", "main": "6 أنوية · 12 thread", "size": "mid", "desc": "كرت مدمج Radeon 760M", "desc_at": "w36" } },
+  { "el": "E04", "start": "w40", "end": "w52.end", "params": { "part": "mobo", "category": "الماذربورد", "name": "ASUS PRIME A620AM-K", "size": "sm", "list_name": "PRIME A620AM-K", "drop_at": "w41", "price": 469, "price_at": "w45", "desc": "تدعم 8600G من أول BIOS", "desc_at": "w47" } },
+  { "el": "E04", "start": "w53", "end": "w63.end", "params": { "part": "ram", "category": "الرام", "name": "16GB DDR5 · شريحة وحدة", "size": "sm", "list_name": "16GB DDR5", "drop_at": "w56", "price": 1049, "price_at": "w62", "desc": "!!أغلى قطعة!!", "desc_at": "w54" } },
+  { "el": "E06", "start": "w64", "end": "w69.end", "params": { "part": "ram", "mode": "flash" } },
+  { "el": "T", "start": "w64", "end": "w69.end", "params": { "chip": "البوردة", "main": "فيها مكان لشريحة **ثانية**", "size": "mid", "desc": "خانتين رام DDR5", "desc_at": "w66" } },
+  { "el": "E04", "start": "w70", "end": "w76.end", "params": { "part": "ssd", "category": "التخزين", "name": "Lexar NM610PRO 500GB", "size": "sm", "list_name": "NM610PRO 500GB", "drop_at": "w71", "price": 320, "price_at": "w75", "desc": "M.2 NVMe", "desc_at": "w73" } },
+  { "el": "E10", "start": "w77", "end": "w83.end", "params": { "part": "psu", "category": "الباور", "name": "Aerocool Lux 550W", "list_name": "Lux 550W", "drop_at": "w78", "price": 145, "price_at": "w82", "desc": "80 Plus Bronze", "desc_at": "w80" } },
+  { "el": "E11", "start": "w84", "end": "w89.end", "params": { "category": "الكيس", "name": "darkFlash A290", "list_name": "darkFlash A290", "price": 138, "price_at": "w88", "desc": "3 مراوح", "desc_at": "w86" } },
+  { "el": "E12", "start": "w90", "end": "w94.end", "params": { "total": 2810, "title": "المجموع **2,810** · الباقي ++190++", "desc": "أسعار Amazon.sa بتاريخ 1 ديسمبر 2026 وممكن تتغير" } },
+  { "el": "E14", "start": "w95", "end": "w100.end", "params": { "title": "دراسة ولا شغل؟", "desc": "قول لنا بالتعليقات" } }
+ ],
+ "sfx": [
+  { "t": "w27", "name": "gs_coins3" },
+  { "t": "w45", "name": "gs_coins3" },
+  { "t": "w62", "name": "gs_coins3" },
+  { "t": "w75", "name": "gs_coins3" },
+  { "t": "w82", "name": "gs_coins3" },
+  { "t": "w88", "name": "gs_coins3" },
+  { "t": "w90", "name": "gs_notification2" }
+ ],
+ "auto_sfx": true
+}
