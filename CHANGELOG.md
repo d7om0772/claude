@@ -10,6 +10,8 @@
   - ElevenLabs: أدوات توليد الصوت.
   - Apify: xtdata--tiktok-scraper، get-dataset-items، get-actor-run، fetch-actor-details.
   - claude-code-remote: list_events، get_session (قراءة الاستهلاك).
+- **تكملة publish 01/12 (المدير):** ريل إنستقرام لفيديو 01-02 الساعة 5:12م، والتقويم وpublished.md (30/11 ← منشور).
+- **تدوير:** الجلسة الجديدة `session_01HkQMRN1FVDG37NuPhPv8D6` تحمّل الصلاحيات الجديدة، والقديمة (الواقفة على الموافقة) انأرشفت.
 - **التحقق:** تشغيلة publish الجاية (2/12) لازم تمشي بدون طلب موافقة. لو مشت، يرجع المفكر (`config.json → thinker.enabled`).
 
 ## 2026-11-30 — مقترح للمدير من صانع الفيديو (produce لـ 01/12، وضع التوفير بدون تطوير قوالب)
