@@ -2,6 +2,16 @@
 
 > كل تعديل على النظام (وكلاء، مهام، قوالب، إعدادات، تقويم) يتسجل هنا: التاريخ، وش تغيّر، وليش. الأحدث فوق.
 
+## 2026-12-01 — صلاحيات صريحة لأدوات النشر (بطلب صاحب الحساب: "طبق الحل الدائم")
+- جلسة المشغّل (وضع auto) وقفت تطلب موافقة يدوية على `create_post` في Schedulin (ريل إنستقرام 01-02)، ومثلها Apify مع المفكر يوم 25/11، مع إن إذن الموصل العام موجود (`mcp__<الموصل>`).
+- انضاف في `.claude/settings.json` إذن صريح **لكل أداة باسمها** (بالصيغتين: الاسم والمعرّف):
+  - Schedulin: list_social_accounts، get_platform_requirements، get_tiktok_creator_info، create_media_from_url، create_post، get_post، list_posts، get_media، update_post.
+  - Cloudinary: sign-upload، delete-asset، search-assets، get-asset-details.
+  - ElevenLabs: أدوات توليد الصوت.
+  - Apify: xtdata--tiktok-scraper، get-dataset-items، get-actor-run، fetch-actor-details.
+  - claude-code-remote: list_events، get_session (قراءة الاستهلاك).
+- **التحقق:** تشغيلة publish الجاية (2/12) لازم تمشي بدون طلب موافقة. لو مشت، يرجع المفكر (`config.json → thinker.enabled`).
+
 ## 2026-11-30 — مقترح للمدير من صانع الفيديو (produce لـ 01/12، وضع التوفير بدون تطوير قوالب)
 - **shortcuts (2026-12-01-01):** ناقص في القالب: (1) شاشة Task view بمصغّرات أسطح المكتب، (2) إعادة تسمية سطح مكتب بمؤشر كتابة، (3) سحب نافذة لمصغّر سطح مكتب، (4) وضع `desktop` بعناوين نوافذ قابلة للتغيير/عدد نوافذ (الهوك "زحمة نوافذ" طلع بنافذتين Mail/Docs الثابتة). استُخدمت بدائل X01 text وE06 وE08.
 - **troubleshooting (2026-12-01-02):** ناقص: قطعة SSD (M.2) داخل الكيس (استُخدم ملصق `ram_tag:"SSD"`)، وقائمة كليك يمين بستايل ويندوز (استُخدم `input_menu` بستايل OSD)، و`spec_table`/`settings_nav` يرسمون كل القيم بخط Inter (النص العربي داخلها ما ينصح به).
