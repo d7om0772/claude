@@ -1,0 +1,1314 @@
+{
+ "id": "2026-12-02-02",
+ "series": "shortcuts",
+ "style": "13_mini_desk_diorama",
+ "camera": {
+  "variant": 0
+ },
+ "keyboard": {
+  "fn": true
+ },
+ "header": {
+  "label": "اختصارات ويندوز",
+  "dots": 4
+ },
+ "hook": {
+  "title": {
+   "main": "سجّل لعبتك **بضغطة**",
+   "desc": "بدون برامج زيادة",
+   "desc_at": 2.68
+  }
+ },
+ "duration": 47.888,
+ "fps": 30,
+ "closing": {
+  "start": 45.288
+ },
+ "captions": {
+  "lines": [
+   {
+    "start": 0.0,
+    "end": 1.3,
+    "words": [
+     {
+      "w": "تبي",
+      "start": 0.0,
+      "end": 0.14
+     },
+     {
+      "w": "تسجّل",
+      "start": 0.14,
+      "end": 0.5
+     },
+     {
+      "w": "لعبتك؟",
+      "start": 0.5,
+      "end": 1.3
+     }
+    ]
+   },
+   {
+    "start": 1.62,
+    "end": 3.14,
+    "words": [
+     {
+      "w": "الويندوز",
+      "start": 1.62,
+      "end": 2.02
+     },
+     {
+      "w": "فيه",
+      "start": 2.02,
+      "end": 2.24
+     },
+     {
+      "w": "مسجّل",
+      "start": 2.24,
+      "end": 2.68
+     },
+     {
+      "w": "جاهز",
+      "start": 2.68,
+      "end": 3.14
+     }
+    ]
+   },
+   {
+    "start": 3.14,
+    "end": 4.28,
+    "words": [
+     {
+      "w": "اسمه",
+      "start": 3.14,
+      "end": 3.78
+     },
+     {
+      "w": "Game",
+      "start": 3.78,
+      "end": 4.02
+     },
+     {
+      "w": "Bar",
+      "start": 4.02,
+      "end": 4.28
+     }
+    ]
+   },
+   {
+    "start": 4.28,
+    "end": 5.96,
+    "words": [
+     {
+      "w": "اضغط",
+      "start": 4.28,
+      "end": 5.04
+     },
+     {
+      "w": "Win",
+      "start": 5.04,
+      "end": 5.34
+     },
+     {
+      "w": "+",
+      "start": 5.34,
+      "end": 5.8
+     },
+     {
+      "w": "G",
+      "start": 5.8,
+      "end": 5.96
+     }
+    ]
+   },
+   {
+    "start": 5.96,
+    "end": 7.86,
+    "words": [
+     {
+      "w": "وتطلع",
+      "start": 5.96,
+      "end": 6.84
+     },
+     {
+      "w": "لك",
+      "start": 6.84,
+      "end": 6.98
+     },
+     {
+      "w": "أدواته",
+      "start": 6.98,
+      "end": 7.34
+     },
+     {
+      "w": "فوق",
+      "start": 7.34,
+      "end": 7.54
+     },
+     {
+      "w": "اللعبة",
+      "start": 7.54,
+      "end": 7.86
+     }
+    ]
+   },
+   {
+    "start": 7.86,
+    "end": 9.52,
+    "words": [
+     {
+      "w": "وبدون",
+      "start": 7.86,
+      "end": 8.94
+     },
+     {
+      "w": "ما",
+      "start": 8.94,
+      "end": 9.02
+     },
+     {
+      "w": "تفتحه",
+      "start": 9.02,
+      "end": 9.52
+     }
+    ]
+   },
+   {
+    "start": 9.52,
+    "end": 12.16,
+    "words": [
+     {
+      "w": "Win",
+      "start": 9.52,
+      "end": 10.02
+     },
+     {
+      "w": "+",
+      "start": 10.02,
+      "end": 10.54
+     },
+     {
+      "w": "Alt",
+      "start": 10.54,
+      "end": 10.88
+     },
+     {
+      "w": "+",
+      "start": 10.88,
+      "end": 11.26
+     },
+     {
+      "w": "R",
+      "start": 11.26,
+      "end": 11.56
+     },
+     {
+      "w": "يبدأ",
+      "start": 11.56,
+      "end": 12.16
+     }
+    ]
+   },
+   {
+    "start": 12.16,
+    "end": 12.88,
+    "words": [
+     {
+      "w": "التسجيل",
+      "start": 12.16,
+      "end": 12.48
+     },
+     {
+      "w": "على",
+      "start": 12.48,
+      "end": 12.6
+     },
+     {
+      "w": "طول",
+      "start": 12.6,
+      "end": 12.88
+     }
+    ]
+   },
+   {
+    "start": 12.88,
+    "end": 14.04,
+    "words": [
+     {
+      "w": "وتضغطه",
+      "start": 12.88,
+      "end": 13.52
+     },
+     {
+      "w": "مرة",
+      "start": 13.52,
+      "end": 13.68
+     },
+     {
+      "w": "ثانية",
+      "start": 13.68,
+      "end": 14.04
+     }
+    ]
+   },
+   {
+    "start": 14.04,
+    "end": 14.86,
+    "words": [
+     {
+      "w": "يوقف",
+      "start": 14.04,
+      "end": 14.86
+     }
+    ]
+   },
+   {
+    "start": 14.86,
+    "end": 16.42,
+    "words": [
+     {
+      "w": "تبي",
+      "start": 14.86,
+      "end": 15.76
+     },
+     {
+      "w": "صوتك",
+      "start": 15.76,
+      "end": 16.1
+     },
+     {
+      "w": "معه؟",
+      "start": 16.1,
+      "end": 16.42
+     }
+    ]
+   },
+   {
+    "start": 16.42,
+    "end": 17.66,
+    "words": [
+     {
+      "w": "وقت",
+      "start": 16.42,
+      "end": 17.06
+     },
+     {
+      "w": "التسجيل",
+      "start": 17.06,
+      "end": 17.66
+     }
+    ]
+   },
+   {
+    "start": 17.66,
+    "end": 19.86,
+    "words": [
+     {
+      "w": "Win",
+      "start": 17.66,
+      "end": 18.04
+     },
+     {
+      "w": "+",
+      "start": 18.04,
+      "end": 18.4
+     },
+     {
+      "w": "Alt",
+      "start": 18.4,
+      "end": 18.7
+     },
+     {
+      "w": "+",
+      "start": 18.7,
+      "end": 18.96
+     },
+     {
+      "w": "M",
+      "start": 18.96,
+      "end": 19.2
+     },
+     {
+      "w": "يشغّل",
+      "start": 19.2,
+      "end": 19.86
+     }
+    ]
+   },
+   {
+    "start": 19.86,
+    "end": 20.76,
+    "words": [
+     {
+      "w": "المايك",
+      "start": 19.86,
+      "end": 20.2
+     },
+     {
+      "w": "ويطفيه",
+      "start": 20.2,
+      "end": 20.76
+     }
+    ]
+   },
+   {
+    "start": 20.76,
+    "end": 22.56,
+    "words": [
+     {
+      "w": "وللقطة",
+      "start": 20.76,
+      "end": 21.84
+     },
+     {
+      "w": "شاشة",
+      "start": 21.84,
+      "end": 22.14
+     },
+     {
+      "w": "من",
+      "start": 22.14,
+      "end": 22.24
+     },
+     {
+      "w": "اللعبة",
+      "start": 22.24,
+      "end": 22.56
+     }
+    ]
+   },
+   {
+    "start": 22.56,
+    "end": 24.84,
+    "words": [
+     {
+      "w": "Win",
+      "start": 22.56,
+      "end": 23.3
+     },
+     {
+      "w": "+",
+      "start": 23.3,
+      "end": 23.6
+     },
+     {
+      "w": "Alt",
+      "start": 23.6,
+      "end": 23.94
+     },
+     {
+      "w": "+",
+      "start": 23.94,
+      "end": 24.069
+     },
+     {
+      "w": "PrtSc",
+      "start": 24.069,
+      "end": 24.84
+     }
+    ]
+   },
+   {
+    "start": 24.84,
+    "end": 26.66,
+    "words": [
+     {
+      "w": "وين",
+      "start": 24.84,
+      "end": 25.96
+     },
+     {
+      "w": "تنحفظ؟",
+      "start": 25.96,
+      "end": 26.66
+     }
+    ]
+   },
+   {
+    "start": 26.942,
+    "end": 27.74,
+    "words": [
+     {
+      "w": "في",
+      "start": 26.942,
+      "end": 27.0
+     },
+     {
+      "w": "مجلد",
+      "start": 27.0,
+      "end": 27.42
+     },
+     {
+      "w": "Videos",
+      "start": 27.42,
+      "end": 27.74
+     }
+    ]
+   },
+   {
+    "start": 27.74,
+    "end": 29.42,
+    "words": [
+     {
+      "w": "داخل",
+      "start": 27.74,
+      "end": 28.42
+     },
+     {
+      "w": "مجلد",
+      "start": 28.42,
+      "end": 28.92
+     },
+     {
+      "w": "Captures",
+      "start": 28.92,
+      "end": 29.42
+     }
+    ]
+   },
+   {
+    "start": 29.42,
+    "end": 31.0,
+    "words": [
+     {
+      "w": "الفيديو",
+      "start": 29.42,
+      "end": 30.4
+     },
+     {
+      "w": "MP4",
+      "start": 30.4,
+      "end": 31.0
+     }
+    ]
+   },
+   {
+    "start": 31.0,
+    "end": 32.5,
+    "words": [
+     {
+      "w": "واسمه",
+      "start": 31.0,
+      "end": 31.6
+     },
+     {
+      "w": "فيه",
+      "start": 31.6,
+      "end": 31.86
+     },
+     {
+      "w": "اسم",
+      "start": 31.86,
+      "end": 32.16
+     },
+     {
+      "w": "اللعبة",
+      "start": 32.16,
+      "end": 32.5
+     }
+    ]
+   },
+   {
+    "start": 32.5,
+    "end": 33.6,
+    "words": [
+     {
+      "w": "والتاريخ",
+      "start": 32.5,
+      "end": 33.18
+     },
+     {
+      "w": "والوقت",
+      "start": 33.18,
+      "end": 33.6
+     }
+    ]
+   },
+   {
+    "start": 33.6,
+    "end": 36.04,
+    "words": [
+     {
+      "w": "والصورة",
+      "start": 33.6,
+      "end": 34.62
+     },
+     {
+      "w": "PNG",
+      "start": 34.62,
+      "end": 35.14
+     },
+     {
+      "w": "في",
+      "start": 35.14,
+      "end": 35.38
+     },
+     {
+      "w": "نفس",
+      "start": 35.38,
+      "end": 35.56
+     },
+     {
+      "w": "المجلد",
+      "start": 35.56,
+      "end": 36.04
+     }
+    ]
+   },
+   {
+    "start": 36.04,
+    "end": 37.14,
+    "words": [
+     {
+      "w": "احفظها",
+      "start": 36.04,
+      "end": 37.14
+     }
+    ]
+   },
+   {
+    "start": 37.14,
+    "end": 38.88,
+    "words": [
+     {
+      "w": "Win",
+      "start": 37.14,
+      "end": 37.7
+     },
+     {
+      "w": "+",
+      "start": 37.7,
+      "end": 38.14
+     },
+     {
+      "w": "Alt",
+      "start": 38.14,
+      "end": 38.38
+     },
+     {
+      "w": "+",
+      "start": 38.38,
+      "end": 38.68
+     },
+     {
+      "w": "R",
+      "start": 38.68,
+      "end": 38.88
+     }
+    ]
+   },
+   {
+    "start": 38.88,
+    "end": 41.34,
+    "words": [
+     {
+      "w": "تستخدمه",
+      "start": 38.88,
+      "end": 40.04
+     },
+     {
+      "w": "ولا",
+      "start": 40.04,
+      "end": 40.16
+     },
+     {
+      "w": "أول",
+      "start": 40.16,
+      "end": 40.5
+     },
+     {
+      "w": "مرة",
+      "start": 40.5,
+      "end": 40.68
+     },
+     {
+      "w": "تعرفه؟",
+      "start": 40.68,
+      "end": 41.34
+     }
+    ]
+   },
+   {
+    "start": 41.34,
+    "end": 42.52,
+    "words": [
+     {
+      "w": "قول",
+      "start": 41.34,
+      "end": 41.8
+     },
+     {
+      "w": "لنا",
+      "start": 41.8,
+      "end": 41.94
+     },
+     {
+      "w": "بالتعليقات",
+      "start": 41.94,
+      "end": 42.52
+     }
+    ]
+   },
+   {
+    "start": 42.52,
+    "end": 44.88,
+    "words": [
+     {
+      "w": "تابع",
+      "start": 42.52,
+      "end": 43.44
+     },
+     {
+      "w": "تيربو",
+      "start": 43.44,
+      "end": 43.8
+     },
+     {
+      "w": "عشان",
+      "start": 43.8,
+      "end": 44.28
+     },
+     {
+      "w": "ما",
+      "start": 44.28,
+      "end": 44.36
+     },
+     {
+      "w": "يفوتك",
+      "start": 44.36,
+      "end": 44.62
+     },
+     {
+      "w": "الجاي",
+      "start": 44.62,
+      "end": 44.88
+     }
+    ]
+   }
+  ]
+ },
+ "loop": {
+  "start": 46.888,
+  "dur": 1.0
+ },
+ "events": [
+  {
+   "el": "X01",
+   "start": 0.0,
+   "end": 1.3,
+   "params": {
+    "mode": "snip",
+    "screen": "left",
+    "cam": "main",
+    "at": -1,
+    "rec": true
+   }
+  },
+  {
+   "el": "X01",
+   "start": 0.0,
+   "end": 1.3,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "REC",
+    "size": 0.2
+   }
+  },
+  {
+   "el": "X01",
+   "start": 1.62,
+   "end": 3.14,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "مدمج في الويندوز",
+    "size": 0.1,
+    "cam": "screens"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 1.62,
+   "end": 3.14,
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "مسجّل جاهز",
+    "size": 0.13
+   }
+  },
+  {
+   "el": "X01",
+   "start": 3.14,
+   "end": 4.28,
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "Game Bar",
+    "size": 0.18
+   }
+  },
+  {
+   "el": "X01",
+   "start": 3.14,
+   "end": 4.28,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "مدمج في الويندوز",
+    "size": 0.1
+   }
+  },
+  {
+   "el": "T",
+   "start": 3.14,
+   "end": 4.28,
+   "params": {
+    "main": "اسمه **Game Bar**"
+   }
+  },
+  {
+   "el": "E03",
+   "start": 4.28,
+   "end": 7.86,
+   "params": {
+    "index": 1,
+    "label": "الاختصار الأول",
+    "keys": [
+     "Win",
+     "G"
+    ],
+    "key_times": [
+     5.04,
+     5.8
+    ],
+    "desc": "أدواته فوق اللعبة",
+    "desc_at": 5.96
+   }
+  },
+  {
+   "el": "X01",
+   "start": 5.96,
+   "end": 7.86,
+   "params": {
+    "mode": "snip",
+    "screen": "left",
+    "cam": "left",
+    "times": [
+     99.0
+    ]
+   }
+  },
+  {
+   "el": "E03",
+   "start": 7.86,
+   "end": 12.88,
+   "params": {
+    "index": 2,
+    "label": "الاختصار الثاني",
+    "keys": [
+     "Win",
+     "Alt",
+     "R"
+    ],
+    "key_times": [
+     9.52,
+     10.54,
+     11.26
+    ],
+    "desc": "يبدأ التسجيل على طول",
+    "desc_at": 11.56,
+    "cam": "main"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 11.26,
+   "end": 14.04,
+   "params": {
+    "mode": "snip",
+    "screen": "left",
+    "at": 11.26,
+    "rec": true
+   }
+  },
+  {
+   "el": "T",
+   "start": 12.88,
+   "end": 14.86,
+   "params": {
+    "main": "تضغطه **مرة ثانية**",
+    "desc": "يوقف",
+    "desc_at": 14.04
+   }
+  },
+  {
+   "el": "E04",
+   "start": 12.88,
+   "end": 14.86,
+   "params": {
+    "keys": [
+     "Win",
+     "Alt",
+     "R"
+    ],
+    "key_times": [
+     12.88,
+     13.52,
+     13.68
+    ]
+   }
+  },
+  {
+   "el": "X01",
+   "start": 14.04,
+   "end": 14.86,
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "STOP",
+    "size": 0.2
+   }
+  },
+  {
+   "el": "E03",
+   "start": 14.86,
+   "end": 20.76,
+   "params": {
+    "index": 3,
+    "label": "الاختصار الثالث",
+    "keys": [
+     "Win",
+     "Alt",
+     "M"
+    ],
+    "key_times": [
+     17.66,
+     18.4,
+     18.96
+    ],
+    "desc": "يشغّل المايك ويطفيه",
+    "desc_at": 19.2,
+    "cam": "screens"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 14.86,
+   "end": 19.2,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "صوتك؟",
+    "size": 0.16
+   }
+  },
+  {
+   "el": "X01",
+   "start": 16.42,
+   "end": 20.76,
+   "params": {
+    "mode": "snip",
+    "screen": "left",
+    "at": 16.42,
+    "rec": true
+   }
+  },
+  {
+   "el": "X01",
+   "start": 19.2,
+   "end": 20.2,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "MIC ON",
+    "size": 0.16
+   }
+  },
+  {
+   "el": "X01",
+   "start": 20.2,
+   "end": 20.76,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "MIC OFF",
+    "size": 0.16
+   }
+  },
+  {
+   "el": "E03",
+   "start": 20.76,
+   "end": 24.84,
+   "params": {
+    "index": 4,
+    "label": "الاختصار الرابع",
+    "keys": [
+     "Win",
+     "Alt",
+     "PrtSc"
+    ],
+    "key_times": [
+     22.56,
+     23.6,
+     24.069
+    ],
+    "desc": "لقطة شاشة من اللعبة",
+    "desc_at": 21.84,
+    "cam": "main"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 23.94,
+   "end": 24.84,
+   "params": {
+    "mode": "fullshot",
+    "screen": "left"
+   }
+  },
+  {
+   "el": "T",
+   "start": 24.84,
+   "end": 26.66,
+   "params": {
+    "main": "وين **تنحفظ**؟"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 24.84,
+   "end": 26.66,
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "؟",
+    "size": 0.3,
+    "cam": "screens"
+   }
+  },
+  {
+   "el": "T",
+   "start": 26.942,
+   "end": 29.42,
+   "params": {
+    "chip": "المجلد",
+    "main": "مجلد **Captures**",
+    "desc": "داخل Videos",
+    "desc_at": 27.74
+   }
+  },
+  {
+   "el": "X01",
+   "start": 26.942,
+   "end": 29.42,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "Videos",
+    "size": 0.18
+   }
+  },
+  {
+   "el": "X01",
+   "start": 27.74,
+   "end": 36.04,
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "Captures",
+    "size": 0.16
+   }
+  },
+  {
+   "el": "T",
+   "start": 29.42,
+   "end": 33.6,
+   "params": {
+    "main": "الفيديو **MP4**",
+    "desc": "اسم اللعبة · التاريخ · الوقت",
+    "desc_at": 31.86
+   }
+  },
+  {
+   "el": "X01",
+   "start": 29.42,
+   "end": 33.6,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "MP4",
+    "size": 0.24
+   }
+  },
+  {
+   "el": "T",
+   "start": 33.6,
+   "end": 36.04,
+   "params": {
+    "main": "والصورة **PNG**",
+    "desc": "في نفس المجلد",
+    "desc_at": 35.14
+   }
+  },
+  {
+   "el": "X01",
+   "start": 33.6,
+   "end": 36.04,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "PNG",
+    "size": 0.24
+   }
+  },
+  {
+   "el": "E15",
+   "start": 36.04,
+   "end": 38.88,
+   "params": {
+    "text": "احفظ",
+    "title": "احفظها",
+    "desc": "Win + Alt + R"
+   }
+  },
+  {
+   "el": "E04",
+   "start": 36.04,
+   "end": 38.88,
+   "params": {
+    "keys": [
+     "Win",
+     "Alt",
+     "R"
+    ],
+    "key_times": [
+     37.14,
+     38.14,
+     38.68
+    ]
+   }
+  },
+  {
+   "el": "E16",
+   "start": 38.88,
+   "end": 42.52,
+   "params": {
+    "text": "علّق",
+    "title": "تستخدمه ولا أول مرة؟",
+    "desc": "قول لنا بالتعليقات"
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 1.62,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 3.14,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 3.78,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 5.04,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 5.8,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 5.92,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 5.96,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 9.52,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 10.54,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 11.26,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 11.26,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 11.38,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 11.56,
+   "name": "gs_charging2"
+  },
+  {
+   "t": 12.88,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 13.52,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 13.68,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 14.04,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 14.04,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 14.86,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 16.42,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 17.66,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 18.4,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 18.96,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 19.08,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 19.2,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 19.2,
+   "name": "gs_select_option11"
+  },
+  {
+   "t": 20.2,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 22.56,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 23.6,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 23.94,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 24.069,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 24.189,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 24.84,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 24.84,
+   "name": "gs_swipe_grass5"
+  },
+  {
+   "t": 26.942,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 27.74,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 29.42,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 30.4,
+   "name": "gs_selection9_fwd"
+  },
+  {
+   "t": 33.6,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 34.62,
+   "name": "gs_selection9_fwd"
+  },
+  {
+   "t": 36.04,
+   "name": "gs_notification2"
+  },
+  {
+   "t": 37.14,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 38.14,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 38.68,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 38.88,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 44.988,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 45.538,
+   "name": "gs_notification2"
+  }
+ ]
+}

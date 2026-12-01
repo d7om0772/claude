@@ -1,0 +1,64 @@
+{
+ "id": "2026-12-02-02",
+ "series": "shortcuts",
+ "style": "13_mini_desk_diorama",
+ "camera": { "variant": 0 },
+ "keyboard": { "fn": true },
+ "header": { "label": "اختصارات ويندوز", "dots": 4 },
+ "hook": { "title": { "main": "سجّل لعبتك **بضغطة**", "desc": "بدون برامج زيادة", "desc_at": "w6" } },
+ "events": [
+  { "el": "X01", "start": 0, "end": "w2.end", "params": { "mode": "snip", "screen": "left", "cam": "main", "at": -1, "rec": true } },
+  { "el": "X01", "start": 0, "end": "w2.end", "params": { "mode": "text", "screen": "right", "text": "REC", "size": 0.2 } },
+
+  { "el": "X01", "start": "w3", "end": "w6.end", "params": { "mode": "text", "screen": "right", "text": "مدمج في الويندوز", "size": 0.1, "cam": "screens" } },
+  { "el": "X01", "start": "w3", "end": "w6.end", "params": { "mode": "text", "screen": "left", "text": "مسجّل جاهز", "size": 0.13 } },
+  { "el": "X01", "start": "w7", "end": "w9.end", "params": { "mode": "text", "screen": "left", "text": "Game Bar", "size": 0.18 } },
+  { "el": "X01", "start": "w7", "end": "w9.end", "params": { "mode": "text", "screen": "right", "text": "مدمج في الويندوز", "size": 0.1 } },
+  { "el": "T", "start": "w7", "end": "w9.end", "params": { "main": "اسمه **Game Bar**" } },
+
+  { "el": "E03", "start": "w10", "end": "w18.end", "params": { "index": 1, "label": "الاختصار الأول", "keys": ["Win", "G"], "key_times": ["w11", "w13"], "desc": "أدواته فوق اللعبة", "desc_at": "w14" } },
+  { "el": "X01", "start": "w14", "end": "w18.end", "params": { "mode": "snip", "screen": "left", "cam": "left", "times": [99] } },
+
+  { "el": "E03", "start": "w19", "end": "w30.end", "params": { "index": 2, "label": "الاختصار الثاني", "keys": ["Win", "Alt", "R"], "key_times": ["w22", "w24", "w26"], "desc": "يبدأ التسجيل على طول", "desc_at": "w27", "cam": "main" } },
+  { "el": "X01", "start": "w26", "end": "w33.end", "params": { "mode": "snip", "screen": "left", "at": "w26", "rec": true } },
+  { "el": "T", "start": "w31", "end": "w34.end", "params": { "main": "تضغطه **مرة ثانية**", "desc": "يوقف", "desc_at": "w34" } },
+  { "el": "E04", "start": "w31", "end": "w34.end", "params": { "keys": ["Win", "Alt", "R"], "key_times": ["w31", "w32", "w33"] } },
+  { "el": "X01", "start": "w34", "end": "w34.end", "params": { "mode": "text", "screen": "left", "text": "STOP", "size": 0.2 } },
+
+  { "el": "E03", "start": "w35", "end": "w47.end", "params": { "index": 3, "label": "الاختصار الثالث", "keys": ["Win", "Alt", "M"], "key_times": ["w40", "w42", "w44"], "desc": "يشغّل المايك ويطفيه", "desc_at": "w45", "cam": "screens" } },
+  { "el": "X01", "start": "w38", "end": "w47.end", "params": { "mode": "snip", "screen": "left", "at": "w38", "rec": true } },
+  { "el": "X01", "start": "w35", "end": "w44.end", "params": { "mode": "text", "screen": "right", "text": "صوتك؟", "size": 0.16 } },
+  { "el": "X01", "start": "w45", "end": "w46.end", "params": { "mode": "text", "screen": "right", "text": "MIC ON", "size": 0.16 } },
+  { "el": "X01", "start": "w47", "end": "w47.end", "params": { "mode": "text", "screen": "right", "text": "MIC OFF", "size": 0.16 } },
+
+  { "el": "E03", "start": "w48", "end": "w56.end", "params": { "index": 4, "label": "الاختصار الرابع", "keys": ["Win", "Alt", "PrtSc"], "key_times": ["w52", "w54", "w56"], "desc": "لقطة شاشة من اللعبة", "desc_at": "w49", "cam": "main" } },
+  { "el": "X01", "start": "w55", "end": "w56.end", "params": { "mode": "fullshot", "screen": "left" } },
+
+  { "el": "T", "start": "w57", "end": "w58.end", "params": { "main": "وين **تنحفظ**؟" } },
+  { "el": "X01", "start": "w57", "end": "w58.end", "params": { "mode": "text", "screen": "left", "text": "؟", "size": 0.3, "cam": "screens" } },
+  { "el": "T", "start": "w59", "end": "w64.end", "params": { "chip": "المجلد", "main": "مجلد **Captures**", "desc": "داخل Videos", "desc_at": "w62" } },
+  { "el": "X01", "start": "w59", "end": "w64.end", "params": { "mode": "text", "screen": "right", "text": "Videos", "size": 0.18 } },
+  { "el": "X01", "start": "w62", "end": "w77.end", "params": { "mode": "text", "screen": "left", "text": "Captures", "size": 0.16 } },
+
+  { "el": "T", "start": "w65", "end": "w72.end", "params": { "main": "الفيديو **MP4**", "desc": "اسم اللعبة · التاريخ · الوقت", "desc_at": "w69" } },
+  { "el": "X01", "start": "w65", "end": "w72.end", "params": { "mode": "text", "screen": "right", "text": "MP4", "size": 0.24 } },
+
+  { "el": "T", "start": "w73", "end": "w77.end", "params": { "main": "والصورة **PNG**", "desc": "في نفس المجلد", "desc_at": "w75" } },
+  { "el": "X01", "start": "w73", "end": "w77.end", "params": { "mode": "text", "screen": "right", "text": "PNG", "size": 0.24 } },
+
+  { "el": "E15", "start": "w78", "end": "w83.end", "params": { "text": "احفظ", "title": "احفظها", "desc": "Win + Alt + R" } },
+  { "el": "E04", "start": "w78", "end": "w83.end", "params": { "keys": ["Win", "Alt", "R"], "key_times": ["w79", "w81", "w83"] } },
+
+  { "el": "E16", "start": "w84", "end": "w91.end", "params": { "text": "علّق", "title": "تستخدمه ولا أول مرة؟", "desc": "قول لنا بالتعليقات" } }
+ ],
+ "sfx": [
+  { "t": "w8", "name": "gs_selection12_fwd" },
+  { "t": "w27", "name": "gs_charging2" },
+  { "t": "w34", "name": "gs_item_pickup4" },
+  { "t": "w45", "name": "gs_select_option11" },
+  { "t": "w57", "name": "gs_swipe_grass5" },
+  { "t": "w66", "name": "gs_selection9_fwd" },
+  { "t": "w74", "name": "gs_selection9_fwd" }
+ ],
+ "auto_sfx": true
+}
