@@ -4,7 +4,7 @@ publish_date: 2026-12-02
 slot: "18:58"
 series: shortcuts
 topic: "Win + G: تسجيل اللعب بـ Game Bar"
-status: سكربت
+status: معتمد
 version: 1
 target_length_s: 53
 researched_at: 2026-12-01
@@ -88,3 +88,15 @@ researched_at: 2026-12-01
 - **النطق:** الحروف بالعربي حسب §٣.٤ (G = جي، R = آر، M = إم)، وPrtSc = "Print Screen"، وMP4 = "MP four". لو انقرأ شي غلط: استبدال في `voice-providers.json` بدل تغيير النص.
 - ما فيه أسعار ولا FPS. ما نذكر "آخر 30 ثانية" (Win + Alt + G) ولا خطوات تفعيل Game Bar من الإعدادات (مسميات الإعداد تختلف بين نسخ ويندوز 11 — محذوفة).
 - عدد كلمات التعليق 100 ← ~49ث كلام (2.05 كلمة/ث) + الختام ≈ 52–55ث (ضمن 40–60).
+
+## التدقيق — جولة 1 — 2026-12-01 21:00
+**النتيجة: معتمد**
+| # | البند | الحالة | الملاحظة/التصحيح المطلوب (مع المصدر الصحيح) |
+|---|---|---|---|
+| 1 | Win + G يفتح Game Bar | ✅ | Microsoft Support (Keyboard shortcuts in Windows): "Windows key+G — Open the Game Bar"؛ والمقال: "press the Windows key+ G" · Applies To Windows 11 / Windows 10. |
+| 2 | Win + Alt + R يبدأ ويوقف التسجيل | ✅ | المقال: "press the Windows key+ Alt + R to start recording a clip"، ونفس الاختصار للإيقاف. |
+| 3 | Win + Alt + M يشغّل/يطفي المايك أثناء التسجيل | ✅ | المقال: "To toggle the microphone on and off during the recording, press the Windows key+ Alt + M". |
+| 4 | Win + Alt + PrtSc لقطة شاشة | ✅ | المقال: "press the Windows key+ Alt + Print Screen". |
+| 5 | مكان الحفظ Videos > Captures، الفيديو MP4 واسمه اسم اللعبة والتاريخ والوقت، والصورة PNG | ✅ | المقال: "under Videos in a folder called Captures as an MP4 file. The file name contains the name of the game or app and the date and time"؛ "The image is saved to the Captures folder as a PNG file". |
+| 6 | التعليق الصوتي ↔ الكابشن | ✅ | 13 جملة لكل منهما، نفس المعنى؛ الأزرار والاختصارات منطوقة صح (Windows و جي / آر / إم / Print Screen / MP four). |
+| 7 | القواعد العامة والتكرار | ✅ | لا شعارات Xbox/Windows، لعبة مجرّدة بدون كائنات حية، لا موضوع مكرر في published.md، وتم استبعاد Win+Alt+G وخطوات الإعدادات عمداً. |
