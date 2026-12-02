@@ -1,0 +1,16 @@
+{
+ "video": "/home/user/claude/work/2026-12-03-01/video.mp4",
+ "duration": 62.286,
+ "size_mb": 14.3,
+ "lufs": -14.1,
+ "true_peak": -1.5,
+ "issues": [
+  "page errors: ['console.warning: [.WebGL-0xf0c003bc800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels', 'console.warning: [.WebGL-0xf0c003bc800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)', 'console.warning: [.WebGL-0x37a4003b8800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels']"
+ ],
+ "sheets": [
+  "/home/user/claude/work/2026-12-03-01/sheets/sheet_01.jpg",
+  "/home/user/claude/work/2026-12-03-01/sheets/sheet_02.jpg",
+  "/home/user/claude/work/2026-12-03-01/sheets/sheet_03.jpg",
+  "/home/user/claude/work/2026-12-03-01/sheets/sheet_04.jpg"
+ ]
+}

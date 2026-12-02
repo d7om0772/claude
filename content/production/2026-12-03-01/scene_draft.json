@@ -1,0 +1,61 @@
+{
+ "id": "2026-12-03-01", "series": "troubleshooting", "style": "14_desk_pc_red_green",
+ "camera": { "variant": 1 },
+ "header": { "label": "المشاكل وحلولها", "dots": 2 },
+ "initial_state": "problem",
+ "hook": { "title": { "main": "الويندوز يحدّث !!وانت تلعب؟!!" } },
+ "events": [
+  { "el": "E01", "start": 0, "end": "w5.end", "params": {} },
+  { "el": "X01", "start": 0, "end": "w5.end", "params": { "mode": "text", "text": "Windows Update", "sub": "جاري التحديث…", "size": 0.1, "color": "problem", "pulse": true, "state": "problem", "sfx": false } },
+  { "el": "E15", "start": 0, "end": "w5.end", "params": { "sfx": false } },
+
+  { "el": "X01", "start": "w6", "end": "w11.end", "params": { "mode": "spec_table", "title": "Settings › Windows Update", "rows": [["Pause updates", "1", "fix"], ["Active hours", "2", "fix"]], "cam": "monitor", "sfx": false } },
+  { "el": "T", "start": "w6", "end": "w11.end", "params": { "chip": "حلين", "chip_color": "fix", "main": "من ++Settings++ نفسها" } },
+
+  { "el": "E03", "start": "w12", "end": "w31.end", "params": { "index": 1, "title": "++Pause updates++", "desc": "Settings › Windows Update", "desc_at": "w15", "fix_at": "w25", "cam": "wide" } },
+  { "el": "X01", "start": "w14", "end": "w18.end", "params": { "mode": "settings_nav", "title": "Settings", "items": ["Settings", "Windows Update"], "times": ["w15", "w17"], "cam": "monitor", "sfx": false } },
+  { "el": "X01", "start": "w19", "end": "w25.end", "params": { "mode": "input_menu", "title": "Pause updates", "items": ["Pause updates", "Pick a date"], "from": 0, "to": 1, "pick_at": "w23", "cam": "monitor", "sfx": false } },
+  { "el": "X01", "start": "w26", "end": "w31.end", "params": { "mode": "text", "text": "Pick a date", "sub": "يوم رجوع التحديثات", "size": 0.1, "color": "fix", "cam": "monitor", "sfx": false } },
+
+  { "el": "X01", "start": "w32", "end": "w36.end", "params": { "mode": "text", "text": "Windows Update", "sub": "جاري التحديث…", "size": 0.1, "color": "problem", "pulse": true, "state": "problem", "cam": "monitor", "sfx": false } },
+  { "el": "T", "start": "w32", "end": "w37.end", "params": { "main": "التحديث الشغال ++يتلغى++" } },
+  { "el": "X01", "start": "w37", "end": "w37.end", "params": { "mode": "text", "text": "Canceled", "sub": "يتلغى", "size": 0.11, "color": "fix", "ring": true, "state": "fix", "cam": "monitor", "sfx": false } },
+
+  { "el": "X01", "start": "w38", "end": "w49.end", "params": { "mode": "text", "text": "Restart", "sub": "ما ينزل ولا ينثبت", "size": 0.12, "color": "problem", "state": "problem", "cam": "wide", "sfx": false } },
+  { "el": "T", "start": "w38", "end": "w49.end", "params": { "main": "اللي يحتاج !!Restart!!", "desc": "ينتظر لين ينتهي الإيقاف", "desc_at": "w47" } },
+
+  { "el": "X01", "start": "w50", "end": "w55.end", "params": { "mode": "text", "text": "35", "sub": "يوم · أطول إيقاف", "size": 0.2, "color": "fix", "ring": true, "state": "fix", "cam": "monitor", "sfx": false } },
+  { "el": "T", "start": "w50", "end": "w55.end", "params": { "main": "لين ++35 يوم++ بالكثير" } },
+
+  { "el": "E03", "start": "w56", "end": "w70.end", "params": { "index": 2, "title": "++Active hours++", "desc": "Advanced options", "desc_at": "w59", "fix_at": "w65", "cam": "wide" } },
+  { "el": "X01", "start": "w58", "end": "w63.end", "params": { "mode": "settings_nav", "title": "Windows Update", "items": ["Windows Update", "Advanced options", "Active hours"], "times": ["w58", "w59", "w62"], "cam": "monitor", "sfx": false } },
+  { "el": "X01", "start": "w64", "end": "w65.end", "params": { "mode": "input_menu", "title": "Adjust active hours", "items": ["Automatically", "Manually"], "from": 0, "to": 1, "pick_at": "w65", "cam": "monitor", "sfx": false } },
+  { "el": "X01", "start": "w66", "end": "w70.end", "params": { "mode": "text", "text": "Active hours", "sub": "ساعات لعبك", "size": 0.1, "color": "fix", "ring": true, "cam": "monitor", "sfx": false } },
+
+  { "el": "X01", "start": "w71", "end": "w77.end", "params": { "mode": "game", "state": "normal", "cam": "wide", "sfx": false } },
+  { "el": "X01", "start": "w78", "end": "w81.end", "params": { "mode": "game", "state": "fix", "cam": "wide", "sfx": false } },
+  { "el": "T", "start": "w71", "end": "w81.end", "params": { "main": "يعرف متى ++تستخدم جهازك++", "desc": "ويتجنب الريستارت المزعج", "desc_at": "w78" } },
+
+  { "el": "X01", "start": "w82", "end": "w87.end", "params": { "mode": "text", "text": "18", "sub": "ساعة · أقصى مدة", "size": 0.2, "color": "fix", "state": "fix", "cam": "monitor", "sfx": false } },
+  { "el": "T", "start": "w82", "end": "w87.end", "params": { "main": "++Active hours++ لين ++18 ساعة++" } },
+
+  { "el": "X01", "start": "w88", "end": "w97.end", "params": { "mode": "text", "text": "Windows Update", "sub": "ترجع تلقائياً", "size": 0.1, "color": "problem", "pulse": true, "state": "problem", "cam": "monitor", "sfx": false } },
+  { "el": "T", "start": "w88", "end": "w97.end", "params": { "chip": "انتبه", "chip_color": "problem", "main": "ترجع !!تلقائياً!!", "desc": "عشان أمان جهازك", "desc_at": "w95" } },
+
+  { "el": "X01", "start": "w98", "end": "w105.end", "params": { "mode": "text", "text": "رجّع التحديثات", "size": 0.1, "color": "fix", "pulse": true, "state": "fix", "cam": "wide", "sfx": false } },
+  { "el": "T", "start": "w98", "end": "w105.end", "params": { "main": "ترجّعها ++بنفسك++ بأي وقت" } },
+
+  { "el": "E16", "start": "w106", "end": "w111.end", "params": { "title": "كم ++ساعة++ تلعب باليوم؟", "desc": "اكتبها بالتعليقات", "text": "كم ساعة؟" } },
+  { "el": "X01", "start": "w112", "end": "w118.end", "params": { "mode": "keep", "state": "fix" } },
+  { "el": "T", "start": "w112", "end": "w118.end", "params": { "main": "تابع **تيربو**", "desc": "عشان ما يفوتك الحل الجاي" } }
+ ],
+ "sfx": [
+  { "t": 0.05, "name": "gs_error5" },
+  { "t": "w37", "name": "gs_selection12_fwd" },
+  { "t": "w78", "name": "gs_selection12_fwd" },
+  { "t": "w79", "name": "gs_item_pickup4" },
+  { "t": "w88", "name": "gs_error5" },
+  { "t": "w106", "name": "gs_notification2" }
+ ],
+ "auto_sfx": true
+}
