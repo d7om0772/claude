@@ -81,7 +81,8 @@
     "active": [
       "budget-builds",
       "shortcuts",
-      "troubleshooting"
+      "troubleshooting",
+      "tech-news"
     ],
     "paused": [
       "comparisons"
@@ -104,7 +105,8 @@
       "defer_max": 1,
       "expire_hours": 72,
       "note": "بطلب صاحب الحساب 2026-11-18: خبر PC واحد يومياً لو فيه خبر يستاهل (الأهم)، والثاني يتأجل لبكرة. ما يدخل ضمن عدد الفيديوهات اليومية ولا في تدوير التقويم. لازم يمر على المدقق."
-    }
+    },
+    "_note": "من 2026-12-03 (قرار صاحب الحساب): السلاسل ملغية كخطة محتوى. هذي القوالب البصرية اللي يختار منها المفكر لكل فكرة (brand/series.md). ما فيه تدوير."
   },
   "voice": {
     "primary": "elevenlabs",
@@ -170,19 +172,14 @@
     "note": "بطلب صاحب الحساب 2026-11-20: وقت كل فيديو عشوائي داخل أوقات الذروة (الصبح 8–9، العصر 5–7، والثالث بالليل 9–11)، بدقيقة مو مدوّرة (مثل 7:18 أو 6:42)، ويختلف 7 دقايق على الأقل عن نفس الموعد في اليوم اللي قبله واللي بعده. day_info يحسبه (ثابت لنفس التاريخ)، و sync_times يحدّث التقويم."
   },
   "thinker": {
-    "_note": "المفكر (بطلب صاحب الحساب 2026-11-25): داخل مهمة write الأحد والأربعاء، 3 أفكار (وحدة لكل سلسلة)، تيك توك فقط عبر Apify (إنستقرام يحتاج موافقة يدوية كل مرة فيوقف التشغيل). scripts/thinker_plan.py يختار كلمات اليوم بالتدوير.",
-    "series": [
-      "budget-builds",
-      "shortcuts",
-      "troubleshooting"
-    ],
+    "_note": "المفكر (قرار صاحب الحساب 2026-12-03: ما فيه سلاسل): كل يوم داخل مهمة write يطلع فكرة لكل موعد نشر بكرة، يختار القالب البصري، ويتأكد من brand/policy.md. البحث في تيك توك (Apify) يتجدد كل refresh_days.",
     "tiktok": {
       "actor": "xtdata/tiktok-scraper",
       "region": "SA",
       "publishTime": "WEEK",
       "sortType": 1,
       "maxItems": 20,
-      "keywords_per_day": 3,
+      "keywords_per_day": 2,
       "keywords": [
         "تجميعة بي سي",
         "كرت شاشة",
@@ -221,12 +218,13 @@
     "candidates": 3,
     "dup_reject": 0.85,
     "max_apify_usd_per_day": 0.15,
-    "days": [
-      "Sun",
-      "Wed"
-    ],
-    "ideas_per_run": 3,
-    "enabled": false,
-    "disabled_reason": "2026-11-26: أدوات Apify (حتى تيك توك) طلبت موافقة يدوية داخل التشغيل المجدول ووقّفت مهمة write 25/11 خمس ساعات. يرجع لما ينحفظ مفتاح Apify كبيانات اعتماد للشبكة (api.apify.com) ويصير السحب بسكربت بدون موصل."
+    "enabled": true,
+    "refresh_days": 3,
+    "templates": [
+      "budget-builds",
+      "shortcuts",
+      "troubleshooting",
+      "tech-news"
+    ]
   }
 }

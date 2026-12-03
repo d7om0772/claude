@@ -24,7 +24,7 @@ import argparse, difflib, json, os, re, sys, datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PATH = os.path.join(ROOT, "content", "calendar.md")
 COLS = ["id", "date", "time", "series", "topic", "angle", "status", "script", "cloudinary", "post", "voice", "notes"]
-HEAD = ["ID", "النشر", "الموعد", "السلسلة", "الموضوع", "الزاوية/الهوك", "الحالة", "السكربت", "Cloudinary", "منشور", "الصوت", "ملاحظات"]
+HEAD = ["ID", "النشر", "الموعد", "القالب", "الموضوع", "الزاوية/الهوك", "الحالة", "السكربت", "Cloudinary", "منشور", "الصوت", "ملاحظات"]
 STATUSES = ["فكرة", "سكربت", "معتمد", "فيديو جاهز", "مجدول", "منشور", "فشل", "مرفوض", "مستبدل", "ملغي"]
 SERIES = ["budget-builds", "shortcuts", "troubleshooting", "tech-news", "comparisons"]
 BEGIN, END = "<!-- CALENDAR:BEGIN -->", "<!-- CALENDAR:END -->"
