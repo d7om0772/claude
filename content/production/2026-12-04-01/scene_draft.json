@@ -1,0 +1,246 @@
+{
+ "id": "2026-12-04-01",
+ "series": "tech-news",
+ "style": "16_quick_explainer",
+ "hero": "ssd",
+ "keywords": [
+  "NVMe"
+ ],
+ "events": [
+  {
+   "el": "E01",
+   "start": 0,
+   "end": "w4",
+   "params": {
+    "text": "M.2 مو دايماً",
+    "big": "**NVMe**",
+    "big_at": "w3"
+   }
+  },
+  {
+   "el": "E02",
+   "start": "w4",
+   "end": "w10",
+   "params": {
+    "hero": "ssd",
+    "tag": "M.2",
+    "tag_at": "w4",
+    "stamp": "SATA",
+    "stamp_at": "w5",
+    "sub": "أبطأ بأضعاف",
+    "sub_at": "w8"
+   }
+  },
+  {
+   "el": "E03",
+   "start": {
+    "find": "بأضعاف",
+    "edge": "end",
+    "shift": -0.36
+   },
+   "end": {
+    "find": "بأضعاف",
+    "edge": "end",
+    "shift": -0.16
+   }
+  },
+  {
+   "el": "E04",
+   "start": "w10",
+   "end": "w12",
+   "params": {
+    "text": "وليش أبطأ؟"
+   }
+  },
+  {
+   "el": "E09",
+   "start": "w12",
+   "end": "w22",
+   "params": {
+    "center": "سقف السرعة",
+    "sub": "لكل نوع",
+    "slots_at": "w15",
+    "factors": [
+     {
+      "icon": "ssd",
+      "text": "SATA",
+      "at": "w16"
+     },
+     {
+      "icon": "speed",
+      "text": "PCIe",
+      "at": "w18"
+     }
+    ]
+   }
+  },
+  {
+   "el": "E10",
+   "start": "w22",
+   "end": 17.3,
+   "params": {
+    "focus": 0,
+    "mode": "bars",
+    "bars": [
+     {
+      "label": "870 EVO · SATA",
+      "value": 560,
+      "text": "560MB/s"
+     },
+     {
+      "label": "990 PRO · NVMe",
+      "value": 7450,
+      "text": "7,450MB/s",
+      "accent": true
+     }
+    ]
+   }
+  },
+  {
+   "el": "E03",
+   "start": 17.08,
+   "end": 17.28
+  },
+  {
+   "el": "E05",
+   "start": 17.3,
+   "end": 18.22,
+   "params": {
+    "plate": "أنواع SSD",
+    "slots": [
+     {
+      "icon": "ssd",
+      "label": "SATA 2.5",
+      "at": 17.45
+     },
+     {
+      "icon": "ssd",
+      "label": "M.2 SATA",
+      "at": 17.7
+     },
+     {
+      "icon": "ssd",
+      "label": "M.2 NVMe",
+      "light": true,
+      "at": 17.95
+     }
+    ]
+   }
+  },
+  {
+   "el": "E06",
+   "start": 18.22,
+   "end": "w35",
+   "params": {
+    "slot": 0,
+    "enter": "zoom",
+    "name": "SATA 2.5",
+    "name_at": "w31",
+    "badges": [
+     {
+      "icon": "ssd",
+      "text": "2.5 إنش",
+      "at": "w33"
+     },
+     {
+      "icon": "speed",
+      "text": "سقف SATA",
+      "at": "w34"
+     }
+    ]
+   }
+  },
+  {
+   "el": "E06",
+   "start": "w35",
+   "end": "w40",
+   "params": {
+    "slot": 1,
+    "enter": "pan",
+    "name": "M.2 SATA",
+    "name_at": "w36",
+    "badges": [
+     {
+      "icon": "motherboard",
+      "text": "منفذ M.2",
+      "at": "w37"
+     },
+     {
+      "icon": "speed",
+      "text": "سقف SATA",
+      "at": "w38"
+     }
+    ]
+   }
+  },
+  {
+   "el": "E06",
+   "start": "w40",
+   "end": "w44",
+   "params": {
+    "slot": 2,
+    "enter": "whip",
+    "name": "**M.2 NVMe**",
+    "name_at": "w41",
+    "badges": [
+     {
+      "icon": "bolt",
+      "text": "PCIe",
+      "at": "w42"
+     },
+     {
+      "icon": "check",
+      "text": "الأسرع",
+      "at": "w43"
+     }
+    ]
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w44",
+   "end": "w55",
+   "params": {
+    "hero": "motherboard",
+    "name": "دليل البوردة",
+    "corner_icon": "doc",
+    "badges": [
+     {
+      "icon": "doc",
+      "text": "منفذ M.2",
+      "at": "w47"
+     },
+     {
+      "icon": "x",
+      "text": "ما يقرأ SATA",
+      "at": "w53"
+     }
+    ]
+   }
+  },
+  {
+   "el": "E13",
+   "start": "w55",
+   "end": "w61",
+   "params": {
+    "top": "اكتب بالتعليقات",
+    "words": [
+     "NVMe",
+     "SATA"
+    ],
+    "or": "ولا"
+   }
+  },
+  {
+   "el": "E14",
+   "start": "w61",
+   "params": {
+    "top": "سقف SATA حوالي",
+    "big": "**600MB/s**",
+    "bottom": "حسب SATA-IO",
+    "hero": "ssd"
+   }
+  }
+ ],
+ "auto_sfx": true
+}
