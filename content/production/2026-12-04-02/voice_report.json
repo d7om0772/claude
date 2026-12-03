@@ -1,0 +1,17 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "models_skipped": [],
+ "duration": 61.722,
+ "tempo": 0.9212,
+ "pitch_ratio": 1.0,
+ "text": "جهازك فيه كرت شاشة بس اللعبة مو شغالة عليه؟ لو جهازك فيه أكثر من كرت، الويندوز يخليك تختار الكرت لكل لعبة. الخطوة واحد، تأكد أول من Task Manager. عمود GPU Engine فعله بكليك يمين على الأعمدة. يوريك اللعبة على أي GPU. الخطوة اثنين، من Start افتح Settings وروح System ثم Display ثم Graphics. الخطوة ثلاث تحت Custom Options for Apps اختر اللعبة واضغط Options ولو اللعبة مو في القائمة اضفها من Add Desktop App الخطوة أربعة في Graphics Preference اختر High Performance واضغط Save High Performance يعني الكرت الأقوى مثل كرت الشاشة المنفصل الخطوة خمسة سكر اللعبة وشغلها من جديد وفي الجهاز المكتبي كابل الشاشة لازم يكون في كرت الشاشة مو في الماذربورد جهازك لابتوب ولا مكتبي اكتبها بالتعليقات تابع تيربو عشان ما يفوتك الحل الجاي",
+ "match": {
+  "score": 1.0,
+  "expected_words": 126,
+  "missing": [],
+  "extra": []
+ },
+ "starts_refined": 7,
+ "words_per_s": 2.05
+}

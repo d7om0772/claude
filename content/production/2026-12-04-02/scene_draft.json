@@ -1,0 +1,53 @@
+{
+ "id": "2026-12-04-02", "series": "troubleshooting", "style": "14_desk_pc_red_green",
+ "camera": { "variant": 2 },
+ "header": { "label": "المشاكل وحلولها", "dots": 5 },
+ "initial_state": "problem",
+ "hook": { "title": { "main": "اللعبة على !!الكرت الغلط؟!!", "desc": "شغالة على الكرت المدمج", "desc_at": "w5" } },
+ "events": [
+  { "el": "E01", "start": 0, "end": "w8.end", "params": {} },
+  { "el": "X01", "start": 0, "end": "w8.end", "params": { "mode": "game", "glitch_at": "w6", "state": "problem", "sfx": false } },
+  { "el": "E15", "start": 0, "end": "w8.end", "params": { "sfx": false } },
+
+  { "el": "X01", "start": "w9", "end": "w14.end", "params": { "mode": "keep", "cam": "case", "ram_tag": "كرتين", "ram_tag_color": "problem", "state": "problem", "sfx": false } },
+  { "el": "T", "start": "w9", "end": "w14.end", "params": { "main": "جهازك فيه ++أكثر من كرت++" } },
+  { "el": "X01", "start": "w15", "end": "w20.end", "params": { "mode": "spec_table", "title": "GPU", "rows": [["GPU 0", "الكرت المدمج", "problem"], ["GPU 1", "كرت الشاشة", "fix"]], "cam": "monitor", "sfx": false } },
+  { "el": "T", "start": "w15", "end": "w20.end", "params": { "main": "تختار ++الكرت++ لكل لعبة" } },
+
+  { "el": "E03", "start": "w21", "end": "w40.end", "params": { "index": 1, "title": "++تأكد أول++", "desc": "Task Manager", "desc_at": "w26", "cam": "wide" } },
+  { "el": "X01", "start": "w26", "end": "w30.end", "params": { "mode": "text", "text": "Task Manager", "sub": "عمود GPU engine", "size": 0.1, "color": "problem", "cam": "monitor", "sfx": false } },
+  { "el": "X01", "start": "w31", "end": "w35.end", "params": { "mode": "input_menu", "title": "كليك يمين على الأعمدة", "items": ["GPU", "GPU engine"], "from": 0, "to": 1, "pick_at": "w32", "cam": "monitor", "sfx": false } },
+  { "el": "X01", "start": "w36", "end": "w40.end", "params": { "mode": "spec_table", "title": "Task Manager · GPU engine", "rows": [["اللعبة", "GPU 0 - 3D", "problem"]], "cam": "monitor", "state": "problem", "sfx": false } },
+
+  { "el": "E03", "start": "w41", "end": "w52.end", "params": { "index": 2, "title": "++Settings++", "desc": "System › Display › Graphics", "desc_at": "w48", "cam": "wide" } },
+  { "el": "X01", "start": "w43", "end": "w52.end", "params": { "mode": "settings_nav", "title": "Settings", "items": ["Start", "Settings", "System", "Display", "Graphics"], "times": ["w44", "w46", "w48", "w50", "w52"], "cam": "monitor", "sfx": false } },
+
+  { "el": "E03", "start": "w53", "end": "w73.end", "params": { "index": 3, "title": "++Options++", "desc": "Custom options for apps", "desc_at": "w56", "cam": "wide" } },
+  { "el": "X01", "start": "w55", "end": "w63.end", "params": { "mode": "settings_nav", "title": "Graphics", "items": ["Custom options for apps", "اللعبة", "Options"], "times": ["w56", "w61", "w63"], "cam": "monitor", "sfx": false } },
+  { "el": "X01", "start": "w64", "end": "w73.end", "params": { "mode": "input_menu", "title": "اللعبة مو في القائمة؟", "items": ["Add desktop app", "Add Microsoft Store app"], "from": 1, "to": 0, "pick_at": "w71", "cam": "monitor", "sfx": false } },
+
+  { "el": "E03", "start": "w74", "end": "w83.end", "params": { "index": 4, "title": "++High performance++", "desc": "Graphics preference", "desc_at": "w77", "fix_at": "w83", "cam": "wide" } },
+  { "el": "X01", "start": "w76", "end": "w83.end", "params": { "mode": "input_menu", "title": "Graphics preference", "items": ["Let Windows decide (Power saving)", "Power saving", "High performance"], "from": 0, "to": 2, "pick_at": "w80", "cam": "monitor", "sfx": false } },
+
+  { "el": "X01", "start": "w84", "end": "w92.end", "params": { "mode": "keep", "cam": "case", "ram_tag": "High performance", "ram_tag_color": "fix", "state": "fix", "sfx": false } },
+  { "el": "T", "start": "w84", "end": "w92.end", "params": { "main": "يعني ++الكرت الأقوى++", "desc": "مثل كرت الشاشة المنفصل", "desc_at": "w89" } },
+
+  { "el": "E03", "start": "w93", "end": "w99.end", "params": { "index": 5, "title": "++شغّلها من جديد++", "fix_at": "w99", "cam": "wide" } },
+  { "el": "X01", "start": "w95", "end": "w97.end", "params": { "mode": "game", "state": "fix", "cam": "monitor", "sfx": false } },
+  { "el": "X01", "start": "w98", "end": "w99.end", "params": { "mode": "spec_table", "title": "Task Manager · GPU engine", "rows": [["اللعبة", "GPU 1 - 3D", "fix"]], "state": "fix", "cam": "monitor", "sfx": false } },
+
+  { "el": "E08", "start": "w100", "end": "w112.end", "params": { "from": "mobo_hdmi", "to": "gpu_out", "plug_at": "w108" } },
+  { "el": "T", "start": "w100", "end": "w112.end", "params": { "chip": "المكتبي", "chip_color": "problem", "main": "الكيبل في ++كرت الشاشة++", "desc": "مو في الماذربورد", "desc_at": "w110" } },
+
+  { "el": "E16", "start": "w113", "end": "w118.end", "params": { "title": "++لابتوب++ ولا مكتبي؟", "desc": "اكتبها بالتعليقات", "text": "لابتوب ولا مكتبي؟" } },
+  { "el": "X01", "start": "w119", "end": "w125.end", "params": { "mode": "keep", "state": "fix" } },
+  { "el": "T", "start": "w119", "end": "w125.end", "params": { "main": "تابع **تيربو**", "desc": "عشان ما يفوتك الحل الجاي" } }
+ ],
+ "sfx": [
+  { "t": 0.05, "name": "gs_error5" },
+  { "t": "w6", "name": "gs_error5" },
+  { "t": "w99", "name": "gs_item_pickup4" },
+  { "t": "w113", "name": "gs_notification2" }
+ ],
+ "auto_sfx": true
+}
