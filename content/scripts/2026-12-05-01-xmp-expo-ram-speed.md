@@ -4,7 +4,7 @@ publish_date: 2026-12-05
 slot: "08:29"
 series: tech-news
 topic: "XMP و EXPO في الرام: ليش رامك يمشي أبطأ من سرعته المكتوبة"
-status: سكربت
+status: معتمد
 version: 1
 target_length_s: 41
 researched_at: 2026-12-04
@@ -102,3 +102,17 @@ XMP من Intel، وEXPO من AMD، وفيه أطقم تدعم الاثنين.
 - **الصوت:** JEDEC = "جيدِك" ككلمة وحدة. لو Whisper كتبها "JDEC" أو "جيديك" فهي نفس الكلمة (أضف مرادف لو نزل التطابق).
 - **بدون ذوات أرواح:** رام وبوردة ومعالج وأيقونات جماد فقط.
 - **الطول:** لو طلع فوق 45ث: احذف الجملة 9 (التنبيه) من النسختين. ولو طلع تحت 30ث (ما يتوقع): ما يحتاج تطويل.
+
+## التدقيق — جولة 1 — 2026-12-04 22:00
+**النتيجة: معتمد**
+| # | البند | الحالة | الملاحظة/التصحيح المطلوب (مع المصدر الصحيح) |
+|---|---|---|---|
+| 1 | كل ادعاء له سطر مرجع | ✅ | 10 أسطر تغطي كل جمل الكابشن (الجملة 9 CTA غير ادعاء). |
+| 2 | Intel XMP | ✅ | فتحت الصفحة: "will first boot with the default JEDEC settings"، "overclocks … beyond the standard settings"، "Enable Intel XMP in the BIOS"، وفي الحاشية "Altering clock frequency or voltage may void … reduce stability". |
+| 3 | Kingston KF560C36BWE2K2-32 | ✅ | حمّلت الـ PDF واستخرجت النص: "DDR5-6000 at … 36-44-44 at 1.35V"، "SPDs are programmed to JEDEC standard … DDR5-4800 … 1.1V"، "Default (JEDEC): DDR5-4800"، "EXPO Profile #0 / XMP Profile #1: DDR5-6000"، "supports AMD EXPO v1.1 and Intel XMP 3.0". 4800 و6000 مطابقة. |
+| 4 | ASUS FAQ 1042256 | ✅ | XMP = Intel Extreme Memory Profile، EXPO = AMD EXtended Profiles for Overclocking، مسار BIOS Ai Tweaker ← Ai OverClock Tuner. جملة "من memory SPD chip" في الصفحة مكتوبة تحت DOCP، لكن مدعومة بورقة Kingston (البروفايلات مبرمجة في SPD) فالجملة 4 سليمة. |
+| 5 | صفحة AMD EXPO ("لمعالجات Ryzen") | ✅ | WebFetch رجّع 503 فما فتحتها مباشرة. بديل: بحث ويب يرجّع نص صفحة AMD نفسها ("created for AMD Ryzen processors on socket AM5") + مصادر مستقلة (AnandTech: "AMD EXPO … Profiles For Ryzen 7000"، Tom's Hardware، PC Gamer، PCGH). فما فيه حاجة لحذف "لمعالجات Ryzen". |
+| 6 | التعليق الصوتي ↔ الكابشن | ✅ | 12 جملة بـ 12 نفس المعنى؛ DDR5-6000 = "DDR five ستة آلاف"، 4800 = "أربعة آلاف وثمان مية" حسب voice §٣. |
+| 7 | الطول (tech-news شرح سريع 30–45ث) | ✅ | ≈ 85–88 كلمة ≈ 41ث. |
+| 8 | السياسة والهوك | ✅ | بدون موسيقى/ذوات أرواح/شعارات (أسماء نص فقط)؛ الهوك صادق ويجاوبه الفيديو؛ ما فيه خطوات خطرة (التنبيه عن الـ overclock موجود)؛ لا إشاعات ولا أسعار. |
+| 9 | التكرار | ✅ | 2026-11-20-01 كان "فعّل XMP/EXPO" (خطوات)؛ هذا يشرح "ليش/وش الفرق" بزاوية مختلفة، والسكربت نفسه يوضح هذا. |
