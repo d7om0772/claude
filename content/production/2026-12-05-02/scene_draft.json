@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-05-02",
+ "series": "shortcuts",
+ "style": "13_mini_desk_diorama",
+ "camera": { "variant": 1 },
+ "header": { "label": "اختصارات ويندوز", "dots": 2 },
+ "hook": { "title": { "main": "شاشتك **سودا** فجأة؟", "desc": "قبل لا تطفيه", "desc_at": "w7" } },
+ "events": [
+  { "el": "X01", "start": 0, "end": "w4.end", "params": { "mode": "lock", "screen": "left", "time": " ", "dur": 9999, "cam": "wide" } },
+  { "el": "X01", "start": 0, "end": "w4.end", "params": { "mode": "text", "screen": "right", "text": "?", "size": 0.42 } },
+
+  { "el": "E04", "start": "w5", "end": "w12.end", "params": {} },
+  { "el": "X01", "start": "w9", "end": "w12.end", "params": { "mode": "text", "screen": "right", "text": "4 أزرار", "size": 0.16 } },
+
+  { "el": "E03", "start": "w13", "end": "w28.end", "params": { "index": 1, "label": "الاختصار الأول", "keys": ["Win", "Ctrl", "Shift", "B"], "key_times": ["w13", "w15", "w17", "w19"], "desc": "يعيد تشغيل درايفر كرت الشاشة", "desc_at": "w24" } },
+  { "el": "X01", "start": "w20", "end": "w23.end", "params": { "mode": "text", "screen": "right", "text": "Microsoft Support", "size": 0.09 } },
+  { "el": "X01", "start": "w24", "end": "w28.end", "params": { "mode": "text", "screen": "right", "text": "Graphics driver", "size": 0.1 } },
+
+  { "el": "T", "start": "w29", "end": "w37.end", "params": { "main": "تسمع **تنبيه**", "desc": "أو الشاشة ترمش", "desc_at": "w35", "cam": "main" } },
+  { "el": "X01", "start": "w36", "end": "w36.end", "params": { "mode": "desktop", "screen": "left" } },
+  { "el": "X01", "start": {"find": "ترمش", "shift": -0.21}, "end": "w37.end", "params": { "mode": "lock", "screen": "left", "time": " ", "dur": 9999 } },
+  { "el": "X01", "start": {"find": "ترمش", "shift": -0.06}, "end": "w37.end", "params": { "mode": "desktop", "screen": "left" } },
+  { "el": "X01", "start": {"find": "ترمش", "shift": 0.09}, "end": "w37.end", "params": { "mode": "lock", "screen": "left", "time": " ", "dur": 9999 } },
+  { "el": "X01", "start": {"find": "ترمش", "shift": 0.24}, "end": "w44.end", "params": { "mode": "desktop", "screen": "left" } },
+  { "el": "X01", "start": {"find": "ترمش", "shift": 0.24}, "end": "w39.end", "params": { "mode": "text", "screen": "right", "text": "✓", "size": 0.4 } },
+
+  { "el": "T", "start": "w38", "end": "w44.end", "params": { "main": "**Windows 11** و **Windows 10**", "cam": "screens" } },
+  { "el": "X01", "start": "w40", "end": "w44.end", "params": { "mode": "text", "screen": "right", "text": "Windows 11 · 10", "size": 0.1 } },
+
+  { "el": "T", "start": "w45", "end": "w54.end", "params": { "main": "ما رجعت **الصورة**؟", "desc": "شيك على الشاشة والكيبل", "desc_at": "w48" } },
+  { "el": "X01", "start": "w45", "end": "w54.end", "params": { "mode": "lock", "screen": "left", "time": " ", "dur": 9999 } },
+  { "el": "X01", "start": "w45", "end": "w51.end", "params": { "mode": "text", "screen": "right", "text": "?", "size": 0.42 } },
+  { "el": "E07", "start": "w50", "end": "w51.end", "params": {} },
+  { "el": "E05", "start": "w53", "end": "w53.end", "params": { "at": "w53" } },
+  { "el": "E05", "start": "w54", "end": "w54.end", "params": { "at": "w54" } },
+  { "el": "X01", "start": "w52", "end": "w54.end", "params": { "mode": "text", "screen": "right", "text": "الكيبل ✓", "size": 0.14 } },
+
+  { "el": "E03", "start": "w55", "end": "w59.end", "params": { "index": 2, "label": "الاختصار الثاني", "keys": ["Win", "P"], "key_times": ["w57", "w59"], "cam": "main" } },
+  { "el": "T", "start": "w60", "end": "w65.end", "params": { "chip": "الاختصار الثاني", "keys": ["P", "Enter"], "key_times": ["w61", "w65"], "desc": "اضغط P مرة ثانية ثم Enter", "desc_at": "w61" } },
+  { "el": "E04", "start": "w60", "end": "w65.end", "params": { "keys": ["P", "Enter"], "key_times": ["w61", "w65"], "cam": "main" } },
+  { "el": "E05", "start": "w65", "end": "w65.end", "params": { "at": {"find": "Enter", "shift": 0.12} } },
+
+  { "el": "T", "start": "w66", "end": "w71.end", "params": { "main": "تتنقل بين **أوضاع العرض**", "cam": "screens" } },
+  { "el": "X01", "start": "w66", "end": "w71.end", "params": { "mode": "text", "screen": "left", "text": "أوضاع العرض", "size": 0.12 } },
+  { "el": "T", "start": "w72", "end": "w74.end", "params": { "main": "**PC screen only**", "desc": "شاشة الكمبيوتر بس", "desc_at": "w72" } },
+  { "el": "X01", "start": "w72", "end": "w74.end", "params": { "mode": "text", "screen": "left", "text": "PC screen only", "size": 0.1 } },
+  { "el": "X01", "start": "w72", "end": "w74.end", "params": { "mode": "lock", "screen": "right", "time": " ", "dur": 9999 } },
+  { "el": "T", "start": "w75", "end": "w76.end", "params": { "main": "**Duplicate**", "desc": "نسخ", "desc_at": "w76" } },
+  { "el": "X01", "start": "w76", "end": "w76.end", "params": { "mode": "text", "screen": "left", "text": "Duplicate", "size": 0.13 } },
+  { "el": "X01", "start": "w76", "end": "w76.end", "params": { "mode": "text", "screen": "right", "text": "Duplicate", "size": 0.13 } },
+  { "el": "T", "start": "w77", "end": "w78.end", "params": { "main": "**Extend**", "desc": "توسيع", "desc_at": "w78" } },
+  { "el": "E06", "start": "w78", "end": "w78.end", "params": { "title": "Extend" } },
+
+  { "el": "E15", "start": "w79", "end": "w79.end", "params": { "title": "**احفظه**", "cam": "screens" } },
+  { "el": "T", "start": "w80", "end": "w86.end", "params": { "chip": "احفظه", "keys": ["Win", "Ctrl", "Shift", "B"], "key_times": ["w80", "w82", "w84", "w86"] } },
+  { "el": "E04", "start": "w80", "end": "w86.end", "params": { "keys": ["Win", "Ctrl", "Shift", "B"], "key_times": ["w80", "w82", "w84", "w86"], "cam": "main" } },
+  { "el": "E05", "start": "w86", "end": "w86.end", "params": { "at": {"find": "B", "nth": 2, "shift": 0.12} } },
+
+  { "el": "E16", "start": "w87", "end": "w95.end", "params": { "title": "تعرفه ولا أول مرة؟", "desc": "قول لنا بالتعليقات" } }
+ ],
+ "sfx": [
+  { "t": {"find": "سودا"}, "name": "gs_error5", "gain_db": -4 },
+  { "t": {"find": "تنبيه"}, "name": "ding", "dur": 0.28 },
+  { "t": {"find": "ترمش", "shift": -0.21}, "name": "gs_swipe2", "gain_db": -3 },
+  { "t": {"find": "ترمش", "shift": 0.24}, "name": "gs_item_pickup4" },
+  { "t": {"find": "زين"}, "name": "gs_selection12_fwd" },
+  { "t": "w72", "name": "gs_selection9_fwd" },
+  { "t": {"find": "نسخ"}, "name": "gs_selection9_fwd" },
+  { "t": {"find": "توسيع"}, "name": "gs_swipe_grass2" }
+ ],
+ "auto_sfx": true
+}
