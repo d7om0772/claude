@@ -1,0 +1,242 @@
+{
+ "id": "2026-12-05-01",
+ "series": "tech-news",
+ "style": "16_quick_explainer",
+ "hero": "ram",
+ "keywords": [
+  "أبطأ"
+ ],
+ "events": [
+  {
+   "el": "E01",
+   "start": 0,
+   "end": "w4",
+   "params": {
+    "text": "رامك **أبطأ**",
+    "big": "من المكتوب؟",
+    "big_at": "w2"
+   }
+  },
+  {
+   "el": "E02",
+   "start": "w4",
+   "end": 4.75,
+   "params": {
+    "hero": "ram",
+    "stamp": "JEDEC",
+    "stamp_at": "w7",
+    "sub": "مو المكتوبة",
+    "sub_at": "w9"
+   }
+  },
+  {
+   "el": "E03",
+   "start": 4.4,
+   "end": 4.6
+  },
+  {
+   "el": "E04",
+   "start": "w11",
+   "end": "w13",
+   "params": {
+    "text": "وليش **أبطأ**؟"
+   }
+  },
+  {
+   "el": "E09",
+   "start": "w13",
+   "end": "w23",
+   "params": {
+    "center": "السرعة المكتوبة",
+    "sub": "حسب Intel",
+    "slots_at": "w15",
+    "factors": [
+     {
+      "icon": "bolt",
+      "text": "overclock",
+      "at": "w16"
+     },
+     {
+      "icon": "check",
+      "text": "فوق JEDEC",
+      "at": "w19"
+     },
+     {
+      "icon": "motherboard",
+      "text": "من BIOS",
+      "at": "w22"
+     }
+    ]
+   }
+  },
+  {
+   "el": "E10",
+   "start": "w23",
+   "end": 15.3,
+   "params": {
+    "focus": 0,
+    "mode": "flow",
+    "from": {
+     "icon": "ram",
+     "label": "SPD"
+    },
+    "to": {
+     "icon": "motherboard",
+     "label": "BIOS"
+    }
+   }
+  },
+  {
+   "el": "E03",
+   "start": 15.05,
+   "end": 15.25
+  },
+  {
+   "el": "E05",
+   "start": 15.3,
+   "end": "w35",
+   "params": {
+    "plate": "بروفايلات الرام",
+    "slots": [
+     {
+      "icon": "chip",
+      "label": "XMP",
+      "at": 15.45
+     },
+     {
+      "icon": "chip",
+      "label": "EXPO",
+      "at": 15.68
+     },
+     {
+      "icon": "ram",
+      "label": "XMP + EXPO",
+      "light": true,
+      "at": 15.9
+     }
+    ]
+   }
+  },
+  {
+   "el": "E06",
+   "start": "w35",
+   "end": "w38",
+   "params": {
+    "slot": 0,
+    "enter": "zoom",
+    "name": "XMP",
+    "name_at": "w35",
+    "badges": [
+     {
+      "icon": "bolt",
+      "text": "overclock",
+      "at": "w36"
+     },
+     {
+      "icon": "chip",
+      "text": "من Intel",
+      "at": "w37"
+     }
+    ]
+   }
+  },
+  {
+   "el": "E06",
+   "start": "w38",
+   "end": "w44",
+   "params": {
+    "slot": 1,
+    "enter": "pan",
+    "name": "EXPO",
+    "name_at": "w39",
+    "badges": [
+     {
+      "icon": "chip",
+      "text": "من AMD",
+      "at": "w41"
+     },
+     {
+      "icon": "cpu",
+      "text": "لـ Ryzen",
+      "at": "w43"
+     }
+    ]
+   }
+  },
+  {
+   "el": "E06",
+   "start": "w44",
+   "end": "w53",
+   "params": {
+    "slot": 2,
+    "enter": "whip",
+    "name": "**XMP + EXPO**",
+    "name_at": "w45",
+    "badges": [
+     {
+      "icon": "check",
+      "text": "الاثنين",
+      "at": "w47"
+     },
+     {
+      "icon": "ram",
+      "text": "DDR5-6000",
+      "at": "w50"
+     },
+     {
+      "icon": "doc",
+      "text": "Kingston",
+      "at": "w52"
+     }
+    ]
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w53",
+   "end": "w61",
+   "params": {
+    "hero": "ram",
+    "name": "overclock",
+    "name_at": "w55",
+    "corner_icon": "warn",
+    "badges": [
+     {
+      "icon": "doc",
+      "text": "حسب Intel",
+      "at": "w56"
+     },
+     {
+      "icon": "warn",
+      "text": "الاستقرار",
+      "at": "w60"
+     }
+    ]
+   }
+  },
+  {
+   "el": "E13",
+   "start": "w61",
+   "end": "w67",
+   "params": {
+    "top": "اكتب بالتعليقات",
+    "words": [
+     "XMP",
+     "EXPO"
+    ],
+    "or": "ولا"
+   }
+  },
+  {
+   "el": "E14",
+   "start": "w67",
+   "params": {
+    "top": "حسب Kingston · بالبروفايل",
+    "big": "**6000**",
+    "bottom": "والافتراضي 4800",
+    "hero": "ram"
+   }
+  }
+ ],
+ "auto_sfx": true
+}

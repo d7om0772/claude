@@ -1,0 +1,13 @@
+{
+ "video": "/home/user/claude/work/2026-12-05-01/video.mp4",
+ "duration": 41.866667,
+ "size_mb": 18.2,
+ "lufs": -14.1,
+ "true_peak": -3.1,
+ "issues": [],
+ "sheets": [
+  "/home/user/claude/work/2026-12-05-01/sheets/sheet_01.jpg",
+  "/home/user/claude/work/2026-12-05-01/sheets/sheet_02.jpg",
+  "/home/user/claude/work/2026-12-05-01/sheets/sheet_03.jpg"
+ ]
+}
