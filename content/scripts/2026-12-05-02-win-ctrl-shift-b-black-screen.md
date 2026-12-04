@@ -4,7 +4,7 @@ publish_date: 2026-12-05
 slot: "18:01"
 series: shortcuts
 topic: "Win + Ctrl + Shift + B: الشاشة سودا فجأة؟ رجّعها بثانية"
-status: سكربت
+status: معتمد
 version: 1
 target_length_s: 50
 researched_at: 2026-12-04
@@ -89,3 +89,16 @@ Windows و Control و Shift و بي.
 - **النطق:** B و P الاثنين "بي" حسب §٣.٤، والـ keycaps على الشاشة هي اللي تفرّق بينهم (B في الاختصار الأول، P في الثاني). لو انقرأ شي غلط: استبدال في `voice-providers.json` بدل تغيير النص.
 - **ممنوع:** أي شخص أو يد تضغط (الأزرار تنضغط لحالها)، وشعارات Microsoft/Windows/NVIDIA/AMD. صوت التنبيه طنّة وحدة قصيرة، مو نغمة ولا لحن.
 - عدد كلمات التعليق 102 ← ~50ث كلام (2.05 كلمة/ث) + الختام ≈ 51–54ث (ضمن 40–60 للحزمة و35–55 للكاتب).
+
+## التدقيق — جولة 1 — 2026-12-04 21:00
+**النتيجة: معتمد**
+| # | البند | الحالة | الملاحظة/التصحيح المطلوب (مع المصدر الصحيح) |
+|---|---|---|---|
+| 1 | كل ادعاء له سطر مرجع | ✅ | 7 أسطر تغطي كل جملة في الكابشن. |
+| 2 | فتح الرابط والتأكد (Microsoft Support 14106) | ✅ | WebFetch: "Applies To Windows 11 Windows 10"؛ "Press Windows + Ctrl + Shift + B to reset the graphics driver"؛ "You should hear a beep or see a screen flicker if successful"؛ "Press Windows + P, then tap P again and press Enter to cycle through display modes"؛ "make sure the monitor is connected, plugged in, and powered on" + "Ensure all cables (HDMI, DisplayPort, VGA) are securely connected". الخطوة تحت "basic steps"، و"Force restart 20 seconds" في نفس القائمة. |
+| 3 | الاختصارات تشتغل على Windows 11 الحالي | ✅ | المقال نفسه يغطي 11 و10؛ ما فيه تغيير. |
+| 4 | التعليق الصوتي ↔ الكابشن | ✅ | 12 جملة بـ 12، نفس المعنى. B و P = "بي" حسب voice §٣.٤، 11 = احدعش، 10 = عشر. |
+| 5 | الهوك صادق | ✅ | "بثانية" انحذفت (ما لها مصدر)، والفيديو يجاوب الهوك. |
+| 6 | السياسة (لا موسيقى/ذوات أرواح/شعارات/خطوات خطيرة) | ✅ | طنّة beep قصيرة بدون لحن؛ الأزرار تنضغط لحالها؛ لا شعارات؛ مو خطر. القالب shortcuts. |
+| 7 | التكرار | ✅ | published.md/calendar/ideas: ما فيه Win+Ctrl+Shift+B قبل (2026-11-16-03 عن الكيبل في منفذ غلط، زاوية مختلفة). |
+| 8 | الطول | ✅ | 102 كلمة ≈ 50–54ث ضمن 40–60. |
