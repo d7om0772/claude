@@ -37,7 +37,11 @@
 | 2026-12-03 | 08:58 | 2026-12-03-01 (IG) | troubleshooting | إيقاف تحديثات ويندوز وقت اللعب | ac27c0f0-6e3d-4ad8-9775-9486a565a99a | منشور | https://www.instagram.com/reel/DgebpTIK3zi/ |
 | 2026-12-03 | 18:42 | 2026-12-03-02 | budget-builds | تجميعة مونتاج بـ 9000 ريال | 2e776a8e-80b0-46cf-b987-b028351b80f8 | منشور | https://www.tiktok.com/@تيربو | TORBO/video/7715103506155228417 |
 | 2026-12-03 | 18:42 | 2026-12-03-02 (IG) | budget-builds | تجميعة مونتاج بـ 9000 ريال | 5d57e92d-b32a-4da8-b9cf-8721b106825b | منشور | https://www.instagram.com/reel/DgfeelGxBlw/ |
-| 2026-12-04 | 08:01 | 2026-12-04-01 | tech-news | SSD NVMe مقابل SATA | 0663b404-bb12-4c21-b1a8-11b73b399791 | مجدول |  |
-| 2026-12-04 | 08:01 | 2026-12-04-01 (IG) | tech-news | SSD NVMe مقابل SATA | ef5aa93f-9ee0-4c3f-bf0b-bd123c528842 | مجدول |  |
-| 2026-12-04 | 17:36 | 2026-12-04-02 | troubleshooting | اللعبة على الكرت المدمج: اختيار كرت الشاشة | 4dbbc975-26f6-4833-a6c1-d0d37d49408d | مجدول |  |
-| 2026-12-04 | 17:36 | 2026-12-04-02 (IG) | troubleshooting | اللعبة على الكرت المدمج: اختيار كرت الشاشة | a038b4f9-6f7f-46f0-b448-ffd438a0409f | مجدول |  |
+| 2026-12-04 | 08:01 | 2026-12-04-01 | tech-news | SSD NVMe مقابل SATA | 0663b404-bb12-4c21-b1a8-11b73b399791 | منشور | https://www.tiktok.com/@torbo/video/7715309420527308039 |
+| 2026-12-04 | 08:01 | 2026-12-04-01 (IG) | tech-news | SSD NVMe مقابل SATA | ef5aa93f-9ee0-4c3f-bf0b-bd123c528842 | منشور | https://www.instagram.com/reel/Dgg56lKhXLc/ |
+| 2026-12-04 | 17:36 | 2026-12-04-02 | troubleshooting | اللعبة على الكرت المدمج: اختيار كرت الشاشة | 4dbbc975-26f6-4833-a6c1-d0d37d49408d | منشور | https://www.tiktok.com/@torbo/video/7715457673004633362 |
+| 2026-12-04 | 17:36 | 2026-12-04-02 (IG) | troubleshooting | اللعبة على الكرت المدمج: اختيار كرت الشاشة | a038b4f9-6f7f-46f0-b448-ffd438a0409f | منشور | https://www.instagram.com/reel/Dgh7t0Mh4lm/ |
+| 2026-12-05 | 08:29 | 2026-12-05-01 | tech-news | XMP و EXPO في الرام | 4e9fc6ac-29ce-472d-9bfb-ba08da6b4e78 | مجدول |  |
+| 2026-12-05 | 08:29 | 2026-12-05-01 (IG) | tech-news | XMP و EXPO في الرام | 57914ae2-7b81-485d-a5cc-bd16034cebe2 | مجدول |  |
+| 2026-12-05 | 18:01 | 2026-12-05-02 | shortcuts | Win + Ctrl + Shift + B: الشاشة سودا | 839732c9-c62e-4031-b13b-08990cd6a40c | مجدول |  |
+| 2026-12-05 | 18:01 | 2026-12-05-02 (IG) | shortcuts | Win + Ctrl + Shift + B: الشاشة سودا | 21177ffd-8cb3-4030-a304-9ac7d0f5677a | مجدول |  |
