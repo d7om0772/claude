@@ -2,6 +2,9 @@
 
 > كل تعديل على النظام (وكلاء، مهام، قوالب، إعدادات، تقويم) يتسجل هنا: التاريخ، وش تغيّر، وليش. الأحدث فوق.
 
+## 2026-12-05 — مقترح للمدير من صانع الفيديو (2026-12-06-02، بدون تطوير قوالب)
+- **shortcuts (مقترح):** (1) X01 `mode:"pastedoc"`: مستند بسطور موحّدة وفيه فقرة ملصوقة "خربانة" (خط أكبر، أزرق غامق، تظليل أصفر) تتحول لنظيفة بنفس تنسيق السطور عند `at` — استُخدم X01 `doc` (بطاقة "Copied text" / "Plain text") بدلها. (2) X01 `mode:"pasteopts"`: قائمة Paste Options (Keep Source Formatting (K) · Merge Formatting (M) · Keep Text Only (T)) والتحديد ينزل على `pick_at` — استُخدم T + X01 `text` "Keep Text Only (T)". (3) T `main` فيه اسمين لاتينيين ("**Edge** و **Google Docs**") ينكسر بين Google وDocs — استُخدم `main` + `desc`؛ مقترح: منع كسر السطر داخل الكلمات اللاتينية المتتالية (nowrap).
+
 ## 2026-12-05 — مقترح للمدير من صانع الفيديو (2026-12-06-01، بدون تطوير قوالب)
 - **troubleshooting (خلل):** `&` في `desc` لشارة E03 تطلع `&amp;` (escape مزدوج) — "Privacy & security" و"Voice & Video" شِلتها من الـ desc وبقت في settings_nav (Canvas سليم).
 - **troubleshooting (مقترح):** (1) أيقونة **مايك** مصمّمة (كبسولة + حامل U، أحمر بخط مائل ← أخضر ✓) — استُخدم X01 `text` بدلها. (2) فقاعة شات فوق شاشة `game` (طبقة overlay) — استُخدم X01 `text` "ما نسمعك؟" بعد اللعبة. (3) سماعة على ستاند بلمبة MUTE، شريط مستوى صوت المايك، شطب قيمة في `spec_table`، و`fix_at` لصف في `spec_table` (Off ← On) — بدائل text/settings_nav. (4) `spec_table` ما يلف النص الطويل ("Let desktop apps access your microphone") — استُخدم settings_nav.
