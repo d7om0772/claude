@@ -1,0 +1,35 @@
+{
+ "provider": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "models_skipped": [],
+ "duration": 46.617,
+ "tempo": 0.9797,
+ "pitch_ratio": 1.0,
+ "text": "تنسخ من موقع وتلصق ويجي معه الخط واللون والخلفية زيد Shift على Ctrl و V يعني Ctrl و Shift و V يلصق النص بس بدون خط ولا لون المصدر يشتغل فيه متصفح Edge وفي Google Docs وفي Word بنسخة Microsoft 365 اسمه Paste Text Only والنص ياخذ تنسيق الكلام اللي حوله بس في نسخ Word القديمة نفس الاختصار كان يلصق التنسيق مون نص هناك ألصق بـ Control و V وبعدها أبغت Control وبعدها T كذا تختار Keep Text Only من خيارات اللصق تستخدمه ولا أول مرة تعرفه؟ قولينا بالتعليقات تابع تيربو عشان ما يفوتك الجاي",
+ "match": {
+  "score": 0.935,
+  "expected_words": 92,
+  "missing": [
+   "في",
+   "مو",
+   "النص",
+   "اضغط",
+   "قول",
+   "لنا"
+  ],
+  "extra": [
+   "و",
+   "و",
+   "و",
+   "فيه",
+   "مون",
+   "NUM",
+   "و",
+   "ابغت",
+   "قولينا"
+  ],
+  "against": "caption"
+ },
+ "starts_refined": 3,
+ "words_per_s": 2.05
+}

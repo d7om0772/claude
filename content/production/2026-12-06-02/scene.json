@@ -1,0 +1,1236 @@
+{
+ "id": "2026-12-06-02",
+ "series": "shortcuts",
+ "style": "13_mini_desk_diorama",
+ "camera": {
+  "variant": 2
+ },
+ "header": {
+  "label": "اختصارات ويندوز",
+  "dots": 2
+ },
+ "hook": {
+  "title": {
+   "main": "لصقت **والتنسيق خرب؟**",
+   "desc": "زر واحد زيادة",
+   "desc_at": 5.58
+  }
+ },
+ "duration": 49.317,
+ "fps": 30,
+ "closing": {
+  "start": 46.717
+ },
+ "captions": {
+  "lines": [
+   {
+    "start": 0.0,
+    "end": 1.56,
+    "words": [
+     {
+      "w": "تنسخ",
+      "start": 0.0,
+      "end": 0.34
+     },
+     {
+      "w": "من",
+      "start": 0.34,
+      "end": 0.48
+     },
+     {
+      "w": "موقع",
+      "start": 0.48,
+      "end": 0.94
+     },
+     {
+      "w": "وتلصق",
+      "start": 0.94,
+      "end": 1.56
+     }
+    ]
+   },
+   {
+    "start": 1.56,
+    "end": 4.1,
+    "words": [
+     {
+      "w": "ويجي",
+      "start": 1.56,
+      "end": 2.12
+     },
+     {
+      "w": "معه",
+      "start": 2.12,
+      "end": 2.36
+     },
+     {
+      "w": "الخط",
+      "start": 2.36,
+      "end": 2.8
+     },
+     {
+      "w": "واللون",
+      "start": 2.8,
+      "end": 3.4
+     },
+     {
+      "w": "والخلفية؟",
+      "start": 3.4,
+      "end": 4.1
+     }
+    ]
+   },
+   {
+    "start": 4.1,
+    "end": 6.94,
+    "words": [
+     {
+      "w": "زيد",
+      "start": 4.1,
+      "end": 5.58
+     },
+     {
+      "w": "Shift",
+      "start": 5.58,
+      "end": 5.78
+     },
+     {
+      "w": "على",
+      "start": 5.78,
+      "end": 6.06
+     },
+     {
+      "w": "Ctrl",
+      "start": 6.06,
+      "end": 6.34
+     },
+     {
+      "w": "+",
+      "start": 6.34,
+      "end": 6.8
+     },
+     {
+      "w": "V",
+      "start": 6.8,
+      "end": 6.94
+     }
+    ]
+   },
+   {
+    "start": 6.94,
+    "end": 9.54,
+    "words": [
+     {
+      "w": "يعني",
+      "start": 6.94,
+      "end": 7.88
+     },
+     {
+      "w": "Ctrl",
+      "start": 7.88,
+      "end": 8.42
+     },
+     {
+      "w": "+",
+      "start": 8.42,
+      "end": 8.86
+     },
+     {
+      "w": "Shift",
+      "start": 8.86,
+      "end": 9.08
+     },
+     {
+      "w": "+",
+      "start": 9.08,
+      "end": 9.36
+     },
+     {
+      "w": "V",
+      "start": 9.36,
+      "end": 9.54
+     }
+    ]
+   },
+   {
+    "start": 9.54,
+    "end": 11.32,
+    "words": [
+     {
+      "w": "يلصق",
+      "start": 9.54,
+      "end": 10.68
+     },
+     {
+      "w": "النص",
+      "start": 10.68,
+      "end": 11.0
+     },
+     {
+      "w": "بس",
+      "start": 11.0,
+      "end": 11.32
+     }
+    ]
+   },
+   {
+    "start": 11.32,
+    "end": 13.54,
+    "words": [
+     {
+      "w": "بدون",
+      "start": 11.32,
+      "end": 12.08
+     },
+     {
+      "w": "خط",
+      "start": 12.08,
+      "end": 12.46
+     },
+     {
+      "w": "ولا",
+      "start": 12.46,
+      "end": 12.86
+     },
+     {
+      "w": "لون",
+      "start": 12.86,
+      "end": 13.1
+     },
+     {
+      "w": "المصدر",
+      "start": 13.1,
+      "end": 13.54
+     }
+    ]
+   },
+   {
+    "start": 13.54,
+    "end": 15.84,
+    "words": [
+     {
+      "w": "يشتغل",
+      "start": 13.54,
+      "end": 14.86
+     },
+     {
+      "w": "في",
+      "start": 14.86,
+      "end": 15.02
+     },
+     {
+      "w": "متصفح",
+      "start": 15.02,
+      "end": 15.56
+     },
+     {
+      "w": "Edge",
+      "start": 15.56,
+      "end": 15.84
+     }
+    ]
+   },
+   {
+    "start": 15.84,
+    "end": 17.02,
+    "words": [
+     {
+      "w": "وفي",
+      "start": 15.84,
+      "end": 16.4
+     },
+     {
+      "w": "Google",
+      "start": 16.4,
+      "end": 16.64
+     },
+     {
+      "w": "Docs",
+      "start": 16.64,
+      "end": 17.02
+     }
+    ]
+   },
+   {
+    "start": 17.924,
+    "end": 20.26,
+    "words": [
+     {
+      "w": "وفي",
+      "start": 17.924,
+      "end": 18.16
+     },
+     {
+      "w": "Word",
+      "start": 18.16,
+      "end": 18.48
+     },
+     {
+      "w": "بنسخة",
+      "start": 18.48,
+      "end": 19.12
+     },
+     {
+      "w": "Microsoft",
+      "start": 19.12,
+      "end": 19.52
+     },
+     {
+      "w": "365",
+      "start": 19.52,
+      "end": 20.26
+     }
+    ]
+   },
+   {
+    "start": 20.26,
+    "end": 22.8,
+    "words": [
+     {
+      "w": "اسمه",
+      "start": 20.26,
+      "end": 21.42
+     },
+     {
+      "w": "Paste",
+      "start": 21.42,
+      "end": 21.96
+     },
+     {
+      "w": "text",
+      "start": 21.96,
+      "end": 22.4
+     },
+     {
+      "w": "only",
+      "start": 22.4,
+      "end": 22.8
+     }
+    ]
+   },
+   {
+    "start": 22.8,
+    "end": 25.02,
+    "words": [
+     {
+      "w": "والنص",
+      "start": 22.8,
+      "end": 23.98
+     },
+     {
+      "w": "ياخذ",
+      "start": 23.98,
+      "end": 24.28
+     },
+     {
+      "w": "تنسيق",
+      "start": 24.28,
+      "end": 24.68
+     },
+     {
+      "w": "الكلام",
+      "start": 24.68,
+      "end": 25.02
+     }
+    ]
+   },
+   {
+    "start": 25.02,
+    "end": 25.44,
+    "words": [
+     {
+      "w": "اللي",
+      "start": 25.02,
+      "end": 25.12
+     },
+     {
+      "w": "حوله",
+      "start": 25.12,
+      "end": 25.44
+     }
+    ]
+   },
+   {
+    "start": 25.44,
+    "end": 27.66,
+    "words": [
+     {
+      "w": "بس",
+      "start": 25.44,
+      "end": 26.58
+     },
+     {
+      "w": "في",
+      "start": 26.58,
+      "end": 26.68
+     },
+     {
+      "w": "نسخ",
+      "start": 26.68,
+      "end": 26.96
+     },
+     {
+      "w": "Word",
+      "start": 26.96,
+      "end": 27.14
+     },
+     {
+      "w": "القديمة",
+      "start": 27.14,
+      "end": 27.66
+     }
+    ]
+   },
+   {
+    "start": 27.66,
+    "end": 30.22,
+    "words": [
+     {
+      "w": "نفس",
+      "start": 27.66,
+      "end": 28.32
+     },
+     {
+      "w": "الاختصار",
+      "start": 28.32,
+      "end": 28.82
+     },
+     {
+      "w": "كان",
+      "start": 28.82,
+      "end": 29.08
+     },
+     {
+      "w": "يلصق",
+      "start": 29.08,
+      "end": 29.6
+     },
+     {
+      "w": "التنسيق",
+      "start": 29.6,
+      "end": 30.22
+     }
+    ]
+   },
+   {
+    "start": 30.22,
+    "end": 30.78,
+    "words": [
+     {
+      "w": "مو",
+      "start": 30.22,
+      "end": 30.38
+     },
+     {
+      "w": "النص",
+      "start": 30.38,
+      "end": 30.78
+     }
+    ]
+   },
+   {
+    "start": 30.78,
+    "end": 32.98,
+    "words": [
+     {
+      "w": "هناك",
+      "start": 30.78,
+      "end": 31.9
+     },
+     {
+      "w": "الصق",
+      "start": 31.9,
+      "end": 32.22
+     },
+     {
+      "w": "بـ",
+      "start": 32.22,
+      "end": 32.44
+     },
+     {
+      "w": "Ctrl",
+      "start": 32.44,
+      "end": 32.54
+     },
+     {
+      "w": "+",
+      "start": 32.54,
+      "end": 32.8
+     },
+     {
+      "w": "V",
+      "start": 32.8,
+      "end": 32.98
+     }
+    ]
+   },
+   {
+    "start": 32.98,
+    "end": 34.4,
+    "words": [
+     {
+      "w": "وبعدها",
+      "start": 32.98,
+      "end": 33.8
+     },
+     {
+      "w": "اضغط",
+      "start": 33.8,
+      "end": 34.06
+     },
+     {
+      "w": "Ctrl",
+      "start": 34.06,
+      "end": 34.4
+     }
+    ]
+   },
+   {
+    "start": 34.4,
+    "end": 35.36,
+    "words": [
+     {
+      "w": "وبعدها",
+      "start": 34.4,
+      "end": 35.2
+     },
+     {
+      "w": "T",
+      "start": 35.2,
+      "end": 35.36
+     }
+    ]
+   },
+   {
+    "start": 35.36,
+    "end": 38.1,
+    "words": [
+     {
+      "w": "كذا",
+      "start": 35.36,
+      "end": 36.56
+     },
+     {
+      "w": "تختار",
+      "start": 36.56,
+      "end": 36.96
+     },
+     {
+      "w": "Keep",
+      "start": 36.96,
+      "end": 37.36
+     },
+     {
+      "w": "Text",
+      "start": 37.36,
+      "end": 37.74
+     },
+     {
+      "w": "Only",
+      "start": 37.74,
+      "end": 38.1
+     }
+    ]
+   },
+   {
+    "start": 38.1,
+    "end": 39.4,
+    "words": [
+     {
+      "w": "من",
+      "start": 38.1,
+      "end": 38.72
+     },
+     {
+      "w": "خيارات",
+      "start": 38.72,
+      "end": 39.08
+     },
+     {
+      "w": "اللصق",
+      "start": 39.08,
+      "end": 39.4
+     }
+    ]
+   },
+   {
+    "start": 40.446,
+    "end": 42.28,
+    "words": [
+     {
+      "w": "تستخدمه",
+      "start": 40.446,
+      "end": 41.02
+     },
+     {
+      "w": "ولا",
+      "start": 41.02,
+      "end": 41.26
+     },
+     {
+      "w": "أول",
+      "start": 41.26,
+      "end": 41.52
+     },
+     {
+      "w": "مرة",
+      "start": 41.52,
+      "end": 41.7
+     },
+     {
+      "w": "تعرفه؟",
+      "start": 41.7,
+      "end": 42.28
+     }
+    ]
+   },
+   {
+    "start": 42.28,
+    "end": 43.66,
+    "words": [
+     {
+      "w": "قول",
+      "start": 42.28,
+      "end": 42.7
+     },
+     {
+      "w": "لنا",
+      "start": 42.7,
+      "end": 43.12
+     },
+     {
+      "w": "بالتعليقات",
+      "start": 43.12,
+      "end": 43.66
+     }
+    ]
+   },
+   {
+    "start": 43.66,
+    "end": 46.32,
+    "words": [
+     {
+      "w": "تابع",
+      "start": 43.66,
+      "end": 44.86
+     },
+     {
+      "w": "تيربو",
+      "start": 44.86,
+      "end": 45.24
+     },
+     {
+      "w": "عشان",
+      "start": 45.24,
+      "end": 45.6
+     },
+     {
+      "w": "ما",
+      "start": 45.6,
+      "end": 45.72
+     },
+     {
+      "w": "يفوتك",
+      "start": 45.72,
+      "end": 46.06
+     },
+     {
+      "w": "الجاي",
+      "start": 46.06,
+      "end": 46.32
+     }
+    ]
+   }
+  ]
+ },
+ "loop": {
+  "start": 48.317,
+  "dur": 1.0
+ },
+ "events": [
+  {
+   "el": "E04",
+   "start": 0.0,
+   "end": 4.1,
+   "params": {
+    "keys": [
+     "Ctrl",
+     "V"
+    ],
+    "key_times": [
+     0.34,
+     0.94
+    ],
+    "cam": "main"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 0.0,
+   "end": 4.1,
+   "params": {
+    "mode": "doc",
+    "screen": "left",
+    "wtitle": "Document",
+    "paste": "Copied text",
+    "at": 0.94
+   }
+  },
+  {
+   "el": "X01",
+   "start": 0.0,
+   "end": 2.36,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "Aa",
+    "size": 0.42
+   }
+  },
+  {
+   "el": "X01",
+   "start": 2.36,
+   "end": 2.8,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "الخط",
+    "size": 0.2
+   }
+  },
+  {
+   "el": "X01",
+   "start": 2.8,
+   "end": 3.4,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "اللون",
+    "size": 0.2
+   }
+  },
+  {
+   "el": "X01",
+   "start": 3.4,
+   "end": 4.1,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "الخلفية",
+    "size": 0.2
+   }
+  },
+  {
+   "el": "E04",
+   "start": 4.1,
+   "end": 6.94,
+   "params": {
+    "keys": [
+     "Shift"
+    ],
+    "key_times": [
+     5.58
+    ],
+    "cam": "main"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 4.1,
+   "end": 6.94,
+   "params": {
+    "mode": "doc",
+    "screen": "left",
+    "wtitle": "Document",
+    "paste": "Copied text",
+    "at": 4.1
+   }
+  },
+  {
+   "el": "X01",
+   "start": 5.58,
+   "end": 6.94,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "+ Shift",
+    "size": 0.2
+   }
+  },
+  {
+   "el": "E03",
+   "start": 6.94,
+   "end": 13.54,
+   "params": {
+    "index": 1,
+    "label": "الاختصار",
+    "keys": [
+     "Ctrl",
+     "Shift",
+     "V"
+    ],
+    "key_times": [
+     7.88,
+     8.86,
+     9.36
+    ],
+    "desc": "يلصق النص بس",
+    "desc_at": 9.54
+   }
+  },
+  {
+   "el": "X01",
+   "start": 6.94,
+   "end": 13.54,
+   "params": {
+    "mode": "doc",
+    "screen": "left",
+    "wtitle": "Document",
+    "paste": "Plain text",
+    "at": 9.54
+   }
+  },
+  {
+   "el": "X01",
+   "start": 11.32,
+   "end": 13.54,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "بدون تنسيق",
+    "size": 0.15
+   }
+  },
+  {
+   "el": "T",
+   "start": 13.54,
+   "end": 17.02,
+   "params": {
+    "main": "يشتغل في **Edge**",
+    "desc": "و Google Docs",
+    "desc_at": 16.4,
+    "cam": "screens"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 15.02,
+   "end": 17.02,
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "Edge ✓",
+    "size": 0.16
+   }
+  },
+  {
+   "el": "X01",
+   "start": 16.4,
+   "end": 17.02,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "Google Docs ✓",
+    "size": 0.11
+   }
+  },
+  {
+   "el": "T",
+   "start": 17.924,
+   "end": 21.42,
+   "params": {
+    "main": "**Word**",
+    "desc": "بنسخة Microsoft 365",
+    "desc_at": 19.12,
+    "cam": "screens"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 17.924,
+   "end": 21.42,
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "Word",
+    "size": 0.22
+   }
+  },
+  {
+   "el": "X01",
+   "start": 19.12,
+   "end": 22.8,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "Microsoft 365",
+    "size": 0.11
+   }
+  },
+  {
+   "el": "T",
+   "start": 21.42,
+   "end": 22.8,
+   "params": {
+    "main": "**Paste text only**",
+    "cam": "screens"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 21.42,
+   "end": 22.8,
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "Paste text only",
+    "size": 0.1
+   }
+  },
+  {
+   "el": "T",
+   "start": 22.8,
+   "end": 25.44,
+   "params": {
+    "main": "ياخذ **تنسيق** اللي حوله",
+    "cam": "main"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 22.8,
+   "end": 25.44,
+   "params": {
+    "mode": "doc",
+    "screen": "left",
+    "wtitle": "Document",
+    "paste": "Plain text",
+    "at": 23.98
+   }
+  },
+  {
+   "el": "T",
+   "start": 25.44,
+   "end": 30.78,
+   "params": {
+    "main": "**Word القديم**",
+    "desc": "نفس الاختصار كان يلصق التنسيق",
+    "desc_at": 27.66
+   }
+  },
+  {
+   "el": "X01",
+   "start": 25.44,
+   "end": 28.82,
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "Word القديم",
+    "size": 0.15
+   }
+  },
+  {
+   "el": "X01",
+   "start": 25.44,
+   "end": 30.78,
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "Ctrl + Shift + V",
+    "size": 0.1
+   }
+  },
+  {
+   "el": "E13",
+   "start": 28.82,
+   "end": 30.78,
+   "params": {
+    "text": "كان يلصق التنسيق"
+   }
+  },
+  {
+   "el": "E03",
+   "start": 30.78,
+   "end": 33.8,
+   "params": {
+    "index": 2,
+    "label": "البديل",
+    "keys": [
+     "Ctrl",
+     "V"
+    ],
+    "key_times": [
+     32.44,
+     32.8
+    ]
+   }
+  },
+  {
+   "el": "X01",
+   "start": 30.78,
+   "end": 35.36,
+   "params": {
+    "mode": "doc",
+    "screen": "left",
+    "wtitle": "Document",
+    "paste": "Copied text",
+    "at": 32.8
+   }
+  },
+  {
+   "el": "T",
+   "start": 33.8,
+   "end": 35.36,
+   "params": {
+    "chip": "البديل",
+    "keys": [
+     "Ctrl",
+     "T"
+    ],
+    "key_times": [
+     34.06,
+     35.2
+    ],
+    "desc": "واحد بعد الثاني",
+    "desc_at": 34.4
+   }
+  },
+  {
+   "el": "E04",
+   "start": 33.8,
+   "end": 35.36,
+   "params": {
+    "keys": [
+     "Ctrl",
+     "T"
+    ],
+    "key_times": [
+     34.06,
+     35.2
+    ],
+    "cam": "main"
+   }
+  },
+  {
+   "el": "E05",
+   "start": 35.2,
+   "end": 35.36,
+   "params": {
+    "at": 35.36
+   }
+  },
+  {
+   "el": "T",
+   "start": 35.36,
+   "end": 39.4,
+   "params": {
+    "main": "**Keep Text Only**",
+    "desc": "من خيارات اللصق",
+    "desc_at": 38.1,
+    "cam": "screens"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 35.36,
+   "end": 39.4,
+   "params": {
+    "mode": "doc",
+    "screen": "right",
+    "wtitle": "Document",
+    "paste": "Plain text",
+    "at": 36.96
+   }
+  },
+  {
+   "el": "X01",
+   "start": 36.96,
+   "end": 39.4,
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "Keep Text Only (T)",
+    "size": 0.085
+   }
+  },
+  {
+   "el": "E16",
+   "start": 40.446,
+   "end": 43.66,
+   "params": {
+    "title": "تستخدمه ولا أول مرة؟",
+    "desc": "قول لنا بالتعليقات"
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.0,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 0.34,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 0.94,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 0.94,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 2.36,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 2.8,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 3.4,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 3.4,
+   "name": "gs_error5",
+   "gain_db": -6
+  },
+  {
+   "t": 4.1,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 5.58,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 5.58,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 6.94,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 7.88,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 8.86,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 9.36,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 9.48,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 9.54,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 11.32,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 15.02,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 16.4,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 17.924,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 19.12,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 21.42,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 22.8,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 25.44,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 29.37,
+   "name": "gs_swipe_grass5"
+  },
+  {
+   "t": 29.6,
+   "name": "gs_error5",
+   "gain_db": -4
+  },
+  {
+   "t": 30.78,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 32.44,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 32.8,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 32.92,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 34.06,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 35.2,
+   "name": "gs_soft_keyboard",
+   "dur": 0.22
+  },
+  {
+   "t": 35.2,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 35.36,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 36.96,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 40.446,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 46.417,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 46.967,
+   "name": "gs_notification2"
+  }
+ ]
+}

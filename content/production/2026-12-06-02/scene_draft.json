@@ -1,0 +1,460 @@
+{
+ "id": "2026-12-06-02",
+ "series": "shortcuts",
+ "style": "13_mini_desk_diorama",
+ "camera": {
+  "variant": 2
+ },
+ "header": {
+  "label": "اختصارات ويندوز",
+  "dots": 2
+ },
+ "hook": {
+  "title": {
+   "main": "لصقت **والتنسيق خرب؟**",
+   "desc": "زر واحد زيادة",
+   "desc_at": "w10"
+  }
+ },
+ "events": [
+  {
+   "el": "E04",
+   "start": 0,
+   "end": "w8.end",
+   "params": {
+    "keys": [
+     "Ctrl",
+     "V"
+    ],
+    "key_times": [
+     "w1",
+     "w3"
+    ],
+    "cam": "main"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 0,
+   "end": "w8.end",
+   "params": {
+    "mode": "doc",
+    "screen": "left",
+    "wtitle": "Document",
+    "paste": "Copied text",
+    "at": "w3"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 0,
+   "end": "w5.end",
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "Aa",
+    "size": 0.42
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w6",
+   "end": "w6.end",
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "الخط",
+    "size": 0.2
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w7",
+   "end": "w7.end",
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "اللون",
+    "size": 0.2
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w8",
+   "end": "w8.end",
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "الخلفية",
+    "size": 0.2
+   }
+  },
+  {
+   "el": "E04",
+   "start": "w9",
+   "end": "w14.end",
+   "params": {
+    "keys": [
+     "Shift"
+    ],
+    "key_times": [
+     "w10"
+    ],
+    "cam": "main"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w9",
+   "end": "w14.end",
+   "params": {
+    "mode": "doc",
+    "screen": "left",
+    "wtitle": "Document",
+    "paste": "Copied text",
+    "at": "w9"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w10",
+   "end": "w14.end",
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "+ Shift",
+    "size": 0.2
+   }
+  },
+  {
+   "el": "E03",
+   "start": "w15",
+   "end": "w28.end",
+   "params": {
+    "index": 1,
+    "label": "الاختصار",
+    "keys": [
+     "Ctrl",
+     "Shift",
+     "V"
+    ],
+    "key_times": [
+     "w16",
+     "w18",
+     "w20"
+    ],
+    "desc": "يلصق النص بس",
+    "desc_at": "w21"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w15",
+   "end": "w28.end",
+   "params": {
+    "mode": "doc",
+    "screen": "left",
+    "wtitle": "Document",
+    "paste": "Plain text",
+    "at": "w21"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w24",
+   "end": "w28.end",
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "بدون تنسيق",
+    "size": 0.15
+   }
+  },
+  {
+   "el": "T",
+   "start": "w29",
+   "end": "w35.end",
+   "params": {
+    "main": "يشتغل في **Edge**",
+    "desc": "و Google Docs",
+    "desc_at": "w34",
+    "cam": "screens"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w31",
+   "end": "w35.end",
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "Edge ✓",
+    "size": 0.16
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w34",
+   "end": "w35.end",
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "Google Docs ✓",
+    "size": 0.11
+   }
+  },
+  {
+   "el": "T",
+   "start": "w36",
+   "end": "w41.end",
+   "params": {
+    "main": "**Word**",
+    "desc": "بنسخة Microsoft 365",
+    "desc_at": "w39",
+    "cam": "screens"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w36",
+   "end": "w41.end",
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "Word",
+    "size": 0.22
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w39",
+   "end": "w44.end",
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "Microsoft 365",
+    "size": 0.11
+   }
+  },
+  {
+   "el": "T",
+   "start": "w42",
+   "end": "w44.end",
+   "params": {
+    "main": "**Paste text only**",
+    "cam": "screens"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w42",
+   "end": "w44.end",
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "Paste text only",
+    "size": 0.1
+   }
+  },
+  {
+   "el": "T",
+   "start": "w45",
+   "end": "w50.end",
+   "params": {
+    "main": "ياخذ **تنسيق** اللي حوله",
+    "cam": "main"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w45",
+   "end": "w50.end",
+   "params": {
+    "mode": "doc",
+    "screen": "left",
+    "wtitle": "Document",
+    "paste": "Plain text",
+    "at": "w46"
+   }
+  },
+  {
+   "el": "T",
+   "start": "w51",
+   "end": "w62.end",
+   "params": {
+    "main": "**Word القديم**",
+    "desc": "نفس الاختصار كان يلصق التنسيق",
+    "desc_at": "w56"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w51",
+   "end": "w57.end",
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "Word القديم",
+    "size": 0.15
+   }
+  },
+  {
+   "el": "E13",
+   "start": "w58",
+   "end": "w62.end",
+   "params": {
+    "text": "كان يلصق التنسيق"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w51",
+   "end": "w62.end",
+   "params": {
+    "mode": "text",
+    "screen": "right",
+    "text": "Ctrl + Shift + V",
+    "size": 0.1
+   }
+  },
+  {
+   "el": "E03",
+   "start": "w63",
+   "end": "w69.end",
+   "params": {
+    "index": 2,
+    "label": "البديل",
+    "keys": [
+     "Ctrl",
+     "V"
+    ],
+    "key_times": [
+     "w66",
+     "w68"
+    ]
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w63",
+   "end": "w73.end",
+   "params": {
+    "mode": "doc",
+    "screen": "left",
+    "wtitle": "Document",
+    "paste": "Copied text",
+    "at": "w68"
+   }
+  },
+  {
+   "el": "T",
+   "start": "w70",
+   "end": "w73.end",
+   "params": {
+    "chip": "البديل",
+    "keys": [
+     "Ctrl",
+     "T"
+    ],
+    "key_times": [
+     "w71",
+     "w73"
+    ],
+    "desc": "واحد بعد الثاني",
+    "desc_at": "w72"
+   }
+  },
+  {
+   "el": "E04",
+   "start": "w70",
+   "end": "w73.end",
+   "params": {
+    "keys": [
+     "Ctrl",
+     "T"
+    ],
+    "key_times": [
+     "w71",
+     "w73"
+    ],
+    "cam": "main"
+   }
+  },
+  {
+   "el": "E05",
+   "start": "w73",
+   "end": "w73.end",
+   "params": {
+    "at": "w73.end"
+   }
+  },
+  {
+   "el": "T",
+   "start": "w74",
+   "end": "w81.end",
+   "params": {
+    "main": "**Keep Text Only**",
+    "desc": "من خيارات اللصق",
+    "desc_at": "w79",
+    "cam": "screens"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w76",
+   "end": "w81.end",
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "Keep Text Only (T)",
+    "size": 0.085
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w74",
+   "end": "w81.end",
+   "params": {
+    "mode": "doc",
+    "screen": "right",
+    "wtitle": "Document",
+    "paste": "Plain text",
+    "at": "w76"
+   }
+  },
+  {
+   "el": "E16",
+   "start": "w82",
+   "end": "w89.end",
+   "params": {
+    "title": "تستخدمه ولا أول مرة؟",
+    "desc": "قول لنا بالتعليقات"
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "t": "w3",
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": "w8",
+   "name": "gs_error5",
+   "gain_db": -6
+  },
+  {
+   "t": "w21",
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": "w60",
+   "name": "gs_error5",
+   "gain_db": -4
+  },
+  {
+   "t": "w76",
+   "name": "gs_selection12_fwd"
+  }
+ ],
+ "auto_sfx": true
+}
