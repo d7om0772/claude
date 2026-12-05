@@ -319,3 +319,8 @@
 
 ## 2026-12-04 — مقترح للمدير (صانع الفيديو، 2026-12-05-02 Win + Ctrl + Shift + B)
 - قالب shortcuts ما فيه X01 `blank` (شاشة سودا فعلاً + لمبة طاقة منوّرة + نبضة إطار أحمر) ولا `flicker` ولا لوحة **وضع العرض** (3 بطاقات PC screen only · Duplicate · Extend بتظليل ينتقل). استخدمت بدلها: `lock` بـ `time:" "` و`dur:9999` (تدرّج كحلي غامق بدون قفل/ساعة)، والرمشة بتبديل lock/desktop كل 0.15ث، والأوضاع بـ X01 `text` + T + E06. مقترح: إضافة `blank` (أسود حقيقي + LED) و`flicker` و`projectmode` كأوضاع X01، وعلامة ✗ على زر طاقة الكيس.
+
+## 2026-12-05 — تطبيق توصيات تقرير W49 (write السبت)
+1. موعد الفيديو الواحد في steady (من 12-11): نافذة الصبح — `config.json → posting.by_count."1"` = `["morning"]` (كانت evening). تُراجع في W51.
+2. هوك troubleshooting بلحظة اللعب — `content/style-notes.md` + أولوية مشاكل اللعب في `.claude/agents/thinker.md`.
+3. حد أدنى فيديوهين/أسبوع بكرت الشرح `tech-news` بهوك تصحيح مفهوم — `brand/series.md` + `.claude/agents/thinker.md` + `content/style-notes.md`.
