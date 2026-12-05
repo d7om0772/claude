@@ -1,0 +1,1333 @@
+{
+ "id": "2026-12-06-01",
+ "series": "troubleshooting",
+ "style": "14_desk_pc_red_green",
+ "camera": {
+  "variant": 3
+ },
+ "header": {
+  "label": "المشاكل وحلولها",
+  "dots": 4
+ },
+ "initial_state": "problem",
+ "hook": {
+  "title": {
+   "main": "ما يسمعونك !!وسط القيم؟!!",
+   "desc": "الصوت ما يوصل لخويك",
+   "desc_at": 2.16
+  }
+ },
+ "duration": 62.028,
+ "fps": 30,
+ "closing": {
+  "start": 59.428
+ },
+ "captions": {
+  "lines": [
+   {
+    "start": 0.0,
+    "end": 1.18,
+    "words": [
+     {
+      "w": "وسط",
+      "start": 0.0,
+      "end": 0.24
+     },
+     {
+      "w": "القيم",
+      "start": 0.24,
+      "end": 0.54
+     },
+     {
+      "w": "تتكلم",
+      "start": 0.54,
+      "end": 1.18
+     }
+    ]
+   },
+   {
+    "start": 1.18,
+    "end": 2.16,
+    "words": [
+     {
+      "w": "وخويك",
+      "start": 1.18,
+      "end": 1.9
+     },
+     {
+      "w": "يقول",
+      "start": 1.9,
+      "end": 2.16
+     }
+    ]
+   },
+   {
+    "start": 2.16,
+    "end": 3.0,
+    "words": [
+     {
+      "w": "ما",
+      "start": 2.16,
+      "end": 2.32
+     },
+     {
+      "w": "نسمعك؟",
+      "start": 2.32,
+      "end": 3.0
+     }
+    ]
+   },
+   {
+    "start": 3.321,
+    "end": 4.56,
+    "words": [
+     {
+      "w": "قبل",
+      "start": 3.321,
+      "end": 3.6
+     },
+     {
+      "w": "لا",
+      "start": 3.6,
+      "end": 3.7
+     },
+     {
+      "w": "تغيّر",
+      "start": 3.7,
+      "end": 4.06
+     },
+     {
+      "w": "المايك",
+      "start": 4.06,
+      "end": 4.56
+     }
+    ]
+   },
+   {
+    "start": 4.56,
+    "end": 6.04,
+    "words": [
+     {
+      "w": "شيك",
+      "start": 4.56,
+      "end": 5.1
+     },
+     {
+      "w": "على",
+      "start": 5.1,
+      "end": 5.3
+     },
+     {
+      "w": "أربع",
+      "start": 5.3,
+      "end": 5.62
+     },
+     {
+      "w": "أشياء",
+      "start": 5.62,
+      "end": 6.04
+     }
+    ]
+   },
+   {
+    "start": 6.04,
+    "end": 7.28,
+    "words": [
+     {
+      "w": "الخطوة",
+      "start": 6.04,
+      "end": 6.92
+     },
+     {
+      "w": "1",
+      "start": 6.92,
+      "end": 7.28
+     }
+    ]
+   },
+   {
+    "start": 7.28,
+    "end": 9.84,
+    "words": [
+     {
+      "w": "لو",
+      "start": 7.28,
+      "end": 8.06
+     },
+     {
+      "w": "سماعتك",
+      "start": 8.06,
+      "end": 8.56
+     },
+     {
+      "w": "فيها",
+      "start": 8.56,
+      "end": 8.84
+     },
+     {
+      "w": "زر",
+      "start": 8.84,
+      "end": 9.126
+     },
+     {
+      "w": "Mute",
+      "start": 9.126,
+      "end": 9.84
+     }
+    ]
+   },
+   {
+    "start": 9.84,
+    "end": 11.34,
+    "words": [
+     {
+      "w": "تأكد",
+      "start": 9.84,
+      "end": 10.56
+     },
+     {
+      "w": "إنه",
+      "start": 10.56,
+      "end": 10.82
+     },
+     {
+      "w": "مو",
+      "start": 10.82,
+      "end": 10.95
+     },
+     {
+      "w": "مفعّل",
+      "start": 10.95,
+      "end": 11.34
+     }
+    ]
+   },
+   {
+    "start": 11.34,
+    "end": 12.76,
+    "words": [
+     {
+      "w": "الخطوة",
+      "start": 11.34,
+      "end": 12.4
+     },
+     {
+      "w": "2",
+      "start": 12.4,
+      "end": 12.76
+     }
+    ]
+   },
+   {
+    "start": 12.76,
+    "end": 14.98,
+    "words": [
+     {
+      "w": "من",
+      "start": 12.76,
+      "end": 13.34
+     },
+     {
+      "w": "Settings",
+      "start": 13.34,
+      "end": 13.9
+     },
+     {
+      "w": "روح",
+      "start": 13.9,
+      "end": 14.36
+     },
+     {
+      "w": "Privacy",
+      "start": 14.36,
+      "end": 14.902
+     },
+     {
+      "w": "&",
+      "start": 14.902,
+      "end": 14.98
+     }
+    ]
+   },
+   {
+    "start": 14.98,
+    "end": 17.22,
+    "words": [
+     {
+      "w": "security",
+      "start": 14.98,
+      "end": 15.6
+     },
+     {
+      "w": "ثم",
+      "start": 15.6,
+      "end": 16.32
+     },
+     {
+      "w": "Microphone",
+      "start": 16.32,
+      "end": 17.22
+     }
+    ]
+   },
+   {
+    "start": 17.22,
+    "end": 19.02,
+    "words": [
+     {
+      "w": "وفعّل",
+      "start": 17.22,
+      "end": 17.629
+     },
+     {
+      "w": "Microphone",
+      "start": 17.629,
+      "end": 18.447
+     },
+     {
+      "w": "access",
+      "start": 18.447,
+      "end": 19.02
+     }
+    ]
+   },
+   {
+    "start": 19.02,
+    "end": 21.005,
+    "words": [
+     {
+      "w": "وفي",
+      "start": 19.02,
+      "end": 19.88
+     },
+     {
+      "w": "نفس",
+      "start": 19.88,
+      "end": 20.08
+     },
+     {
+      "w": "الصفحة",
+      "start": 20.08,
+      "end": 20.52
+     },
+     {
+      "w": "فعّل",
+      "start": 20.52,
+      "end": 20.797
+     },
+     {
+      "w": "Let",
+      "start": 20.797,
+      "end": 21.005
+     }
+    ]
+   },
+   {
+    "start": 21.005,
+    "end": 22.458,
+    "words": [
+     {
+      "w": "desktop",
+      "start": 21.005,
+      "end": 21.489
+     },
+     {
+      "w": "apps",
+      "start": 21.489,
+      "end": 21.766
+     },
+     {
+      "w": "access",
+      "start": 21.766,
+      "end": 22.182
+     },
+     {
+      "w": "your",
+      "start": 22.182,
+      "end": 22.458
+     }
+    ]
+   },
+   {
+    "start": 22.458,
+    "end": 23.22,
+    "words": [
+     {
+      "w": "microphone",
+      "start": 22.458,
+      "end": 23.22
+     }
+    ]
+   },
+   {
+    "start": 23.22,
+    "end": 25.64,
+    "words": [
+     {
+      "w": "لأن",
+      "start": 23.22,
+      "end": 24.1
+     },
+     {
+      "w": "Discord",
+      "start": 24.1,
+      "end": 24.98
+     },
+     {
+      "w": "من",
+      "start": 24.98,
+      "end": 25.1
+     },
+     {
+      "w": "موقعه",
+      "start": 25.1,
+      "end": 25.64
+     }
+    ]
+   },
+   {
+    "start": 25.64,
+    "end": 26.61,
+    "words": [
+     {
+      "w": "والألعاب",
+      "start": 25.64,
+      "end": 26.14
+     },
+     {
+      "w": "اللي",
+      "start": 26.14,
+      "end": 26.26
+     },
+     {
+      "w": "من",
+      "start": 26.26,
+      "end": 26.42
+     },
+     {
+      "w": "برا",
+      "start": 26.42,
+      "end": 26.61
+     }
+    ]
+   },
+   {
+    "start": 26.61,
+    "end": 27.56,
+    "words": [
+     {
+      "w": "Microsoft",
+      "start": 26.61,
+      "end": 27.18
+     },
+     {
+      "w": "Store",
+      "start": 27.18,
+      "end": 27.56
+     }
+    ]
+   },
+   {
+    "start": 27.56,
+    "end": 29.22,
+    "words": [
+     {
+      "w": "يتحكم",
+      "start": 27.56,
+      "end": 28.32
+     },
+     {
+      "w": "فيها",
+      "start": 28.32,
+      "end": 28.56
+     },
+     {
+      "w": "هذا",
+      "start": 28.56,
+      "end": 28.78
+     },
+     {
+      "w": "المفتاح",
+      "start": 28.78,
+      "end": 29.22
+     }
+    ]
+   },
+   {
+    "start": 30.003,
+    "end": 30.9,
+    "words": [
+     {
+      "w": "الخطوة",
+      "start": 30.003,
+      "end": 30.3
+     },
+     {
+      "w": "3",
+      "start": 30.3,
+      "end": 30.9
+     }
+    ]
+   },
+   {
+    "start": 31.033,
+    "end": 34.08,
+    "words": [
+     {
+      "w": "من",
+      "start": 31.033,
+      "end": 31.26
+     },
+     {
+      "w": "Settings",
+      "start": 31.26,
+      "end": 31.92
+     },
+     {
+      "w": "روح",
+      "start": 32.096,
+      "end": 32.36
+     },
+     {
+      "w": "System",
+      "start": 32.36,
+      "end": 33.16
+     },
+     {
+      "w": "ثم",
+      "start": 33.174,
+      "end": 33.46
+     },
+     {
+      "w": "Sound",
+      "start": 33.46,
+      "end": 34.08
+     }
+    ]
+   },
+   {
+    "start": 34.425,
+    "end": 36.74,
+    "words": [
+     {
+      "w": "وتحت",
+      "start": 34.425,
+      "end": 34.74
+     },
+     {
+      "w": "Input",
+      "start": 34.74,
+      "end": 35.6
+     },
+     {
+      "w": "اختر",
+      "start": 35.671,
+      "end": 36.08
+     },
+     {
+      "w": "المايك",
+      "start": 36.08,
+      "end": 36.38
+     },
+     {
+      "w": "حقك",
+      "start": 36.38,
+      "end": 36.74
+     }
+    ]
+   },
+   {
+    "start": 37.481,
+    "end": 38.58,
+    "words": [
+     {
+      "w": "الخطوة",
+      "start": 37.481,
+      "end": 37.84
+     },
+     {
+      "w": "4",
+      "start": 37.84,
+      "end": 38.58
+     }
+    ]
+   },
+   {
+    "start": 38.58,
+    "end": 40.1,
+    "words": [
+     {
+      "w": "في",
+      "start": 38.58,
+      "end": 38.86
+     },
+     {
+      "w": "Discord",
+      "start": 38.86,
+      "end": 39.2
+     },
+     {
+      "w": "افتح",
+      "start": 39.2,
+      "end": 39.78
+     },
+     {
+      "w": "User",
+      "start": 39.78,
+      "end": 40.1
+     }
+    ]
+   },
+   {
+    "start": 40.1,
+    "end": 42.52,
+    "words": [
+     {
+      "w": "Settings",
+      "start": 40.1,
+      "end": 40.88
+     },
+     {
+      "w": "ثم",
+      "start": 41.009,
+      "end": 41.2
+     },
+     {
+      "w": "Voice",
+      "start": 41.2,
+      "end": 41.72
+     },
+     {
+      "w": "&",
+      "start": 41.72,
+      "end": 41.98
+     },
+     {
+      "w": "Video",
+      "start": 41.98,
+      "end": 42.52
+     }
+    ]
+   },
+   {
+    "start": 42.52,
+    "end": 45.38,
+    "words": [
+     {
+      "w": "واختر",
+      "start": 42.52,
+      "end": 43.22
+     },
+     {
+      "w": "المايك",
+      "start": 43.22,
+      "end": 43.56
+     },
+     {
+      "w": "من",
+      "start": 43.56,
+      "end": 43.76
+     },
+     {
+      "w": "Input",
+      "start": 43.76,
+      "end": 44.32
+     },
+     {
+      "w": "Device",
+      "start": 44.32,
+      "end": 45.38
+     }
+    ]
+   },
+   {
+    "start": 45.433,
+    "end": 47.42,
+    "words": [
+     {
+      "w": "واضغط",
+      "start": 45.433,
+      "end": 45.96
+     },
+     {
+      "w": "Let's",
+      "start": 45.96,
+      "end": 46.46
+     },
+     {
+      "w": "Check",
+      "start": 46.46,
+      "end": 47.06
+     },
+     {
+      "w": "عشان",
+      "start": 47.205,
+      "end": 47.42
+     }
+    ]
+   },
+   {
+    "start": 47.42,
+    "end": 48.86,
+    "words": [
+     {
+      "w": "تتأكد",
+      "start": 47.42,
+      "end": 47.86
+     },
+     {
+      "w": "إنه",
+      "start": 47.86,
+      "end": 48.02
+     },
+     {
+      "w": "شغال",
+      "start": 48.02,
+      "end": 48.86
+     }
+    ]
+   },
+   {
+    "start": 49.002,
+    "end": 51.2,
+    "words": [
+     {
+      "w": "وتأكد",
+      "start": 49.002,
+      "end": 49.5
+     },
+     {
+      "w": "إن",
+      "start": 49.5,
+      "end": 49.7
+     },
+     {
+      "w": "Input",
+      "start": 49.7,
+      "end": 50.28
+     },
+     {
+      "w": "Mode",
+      "start": 50.28,
+      "end": 50.62
+     },
+     {
+      "w": "مو",
+      "start": 50.62,
+      "end": 50.96
+     },
+     {
+      "w": "على",
+      "start": 50.96,
+      "end": 51.2
+     }
+    ]
+   },
+   {
+    "start": 51.2,
+    "end": 52.68,
+    "words": [
+     {
+      "w": "Push",
+      "start": 51.2,
+      "end": 51.66
+     },
+     {
+      "w": "to",
+      "start": 51.66,
+      "end": 51.82
+     },
+     {
+      "w": "Talk",
+      "start": 51.82,
+      "end": 52.12
+     },
+     {
+      "w": "بالغلط",
+      "start": 52.12,
+      "end": 52.68
+     }
+    ]
+   },
+   {
+    "start": 53.477,
+    "end": 54.76,
+    "words": [
+     {
+      "w": "أي",
+      "start": 53.477,
+      "end": 53.58
+     },
+     {
+      "w": "خطوة",
+      "start": 53.58,
+      "end": 53.9
+     },
+     {
+      "w": "حلّتها",
+      "start": 53.9,
+      "end": 54.24
+     },
+     {
+      "w": "معك؟",
+      "start": 54.24,
+      "end": 54.76
+     }
+    ]
+   },
+   {
+    "start": 54.76,
+    "end": 56.48,
+    "words": [
+     {
+      "w": "اكتب",
+      "start": 54.76,
+      "end": 55.34
+     },
+     {
+      "w": "رقمها",
+      "start": 55.34,
+      "end": 55.64
+     },
+     {
+      "w": "بالتعليقات",
+      "start": 55.64,
+      "end": 56.48
+     }
+    ]
+   },
+   {
+    "start": 56.48,
+    "end": 58.52,
+    "words": [
+     {
+      "w": "تابع",
+      "start": 56.48,
+      "end": 57.22
+     },
+     {
+      "w": "تيربو",
+      "start": 57.22,
+      "end": 57.56
+     },
+     {
+      "w": "عشان",
+      "start": 57.56,
+      "end": 58.12
+     },
+     {
+      "w": "ما",
+      "start": 58.12,
+      "end": 58.22
+     },
+     {
+      "w": "يفوتك",
+      "start": 58.22,
+      "end": 58.52
+     }
+    ]
+   },
+   {
+    "start": 58.52,
+    "end": 59.04,
+    "words": [
+     {
+      "w": "الحل",
+      "start": 58.52,
+      "end": 58.76
+     },
+     {
+      "w": "الجاي",
+      "start": 58.76,
+      "end": 59.04
+     }
+    ]
+   }
+  ]
+ },
+ "loop": {
+  "start": 61.028,
+  "dur": 1.0
+ },
+ "events": [
+  {
+   "el": "E01",
+   "start": 0.0,
+   "end": 3.0,
+   "params": {
+    "cam": "monitor"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 0.0,
+   "end": 2.16,
+   "params": {
+    "mode": "game",
+    "state": "problem",
+    "cam": "monitor",
+    "sfx": false
+   }
+  },
+  {
+   "el": "X01",
+   "start": 2.16,
+   "end": 3.0,
+   "params": {
+    "mode": "text",
+    "text": "ما نسمعك؟",
+    "sub": "Mic",
+    "color": "problem",
+    "pulse": true,
+    "size": 0.13,
+    "cam": "monitor",
+    "sfx": false
+   }
+  },
+  {
+   "el": "E15",
+   "start": 3.321,
+   "end": 6.04,
+   "params": {
+    "sfx": false
+   }
+  },
+  {
+   "el": "X01",
+   "start": 3.321,
+   "end": 6.04,
+   "params": {
+    "mode": "keep",
+    "cam": "desk",
+    "state": "problem",
+    "sfx": false
+   }
+  },
+  {
+   "el": "T",
+   "start": 3.321,
+   "end": 6.04,
+   "params": {
+    "main": "قبل لا تغيّر !!المايك!!",
+    "desc": "شيك على 4 أشياء",
+    "desc_at": 5.3
+   }
+  },
+  {
+   "el": "E03",
+   "start": 6.04,
+   "end": 11.34,
+   "params": {
+    "index": 1,
+    "title": "++زر Mute++",
+    "desc": "في السماعة",
+    "desc_at": 8.06,
+    "fix_at": 10.95,
+    "cam": "wide"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 7.28,
+   "end": 10.95,
+   "params": {
+    "mode": "text",
+    "text": "Mute",
+    "sub": "زر السماعة",
+    "color": "problem",
+    "pulse": true,
+    "cam": "monitor",
+    "sfx": false
+   }
+  },
+  {
+   "el": "X01",
+   "start": 10.95,
+   "end": 11.34,
+   "params": {
+    "mode": "text",
+    "text": "Mute",
+    "sub": "مو مفعّل",
+    "color": "fix",
+    "ring": true,
+    "cam": "monitor",
+    "sfx": false
+   }
+  },
+  {
+   "el": "E03",
+   "start": 11.34,
+   "end": 23.22,
+   "params": {
+    "index": 2,
+    "title": "++Microphone access++",
+    "desc": "Settings › Microphone",
+    "desc_at": 16.32,
+    "fix_at": 22.458,
+    "cam": "wide"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 12.76,
+   "end": 19.02,
+   "params": {
+    "mode": "settings_nav",
+    "title": "Settings",
+    "items": [
+     "Settings",
+     "Privacy & security",
+     "Microphone",
+     "Microphone access"
+    ],
+    "times": [
+     13.34,
+     14.36,
+     16.32,
+     17.629
+    ],
+    "cam": "monitor",
+    "sfx": false
+   }
+  },
+  {
+   "el": "X01",
+   "start": 19.02,
+   "end": 22.458,
+   "params": {
+    "mode": "settings_nav",
+    "title": "Privacy & security › Microphone",
+    "items": [
+     "Microphone access",
+     "Let desktop apps access your microphone"
+    ],
+    "times": [
+     19.02,
+     20.797
+    ],
+    "cam": "monitor",
+    "sfx": false
+   }
+  },
+  {
+   "el": "X01",
+   "start": 22.458,
+   "end": 23.22,
+   "params": {
+    "mode": "text",
+    "text": "On",
+    "sub": "Let desktop apps access your microphone",
+    "color": "fix",
+    "ring": true,
+    "cam": "monitor",
+    "sfx": false
+   }
+  },
+  {
+   "el": "X01",
+   "start": 23.22,
+   "end": 29.22,
+   "params": {
+    "mode": "spec_table",
+    "title": "Let desktop apps access your microphone",
+    "rows": [
+     [
+      "Discord",
+      "desktop app"
+     ],
+     [
+      "اللعبة",
+      "desktop app"
+     ]
+    ],
+    "cam": "monitor",
+    "state": "fix",
+    "sfx": false
+   }
+  },
+  {
+   "el": "T",
+   "start": 23.22,
+   "end": 29.22,
+   "params": {
+    "main": "++Discord++ والألعاب",
+    "desc": "من برا Microsoft Store",
+    "desc_at": 26.26
+   }
+  },
+  {
+   "el": "E03",
+   "start": 30.003,
+   "end": 36.74,
+   "params": {
+    "index": 3,
+    "title": "++Input++",
+    "desc": "System › Sound",
+    "desc_at": 32.36,
+    "fix_at": 36.38,
+    "cam": "wide"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 31.033,
+   "end": 35.6,
+   "params": {
+    "mode": "settings_nav",
+    "title": "Settings",
+    "items": [
+     "Settings",
+     "System",
+     "Sound",
+     "Input"
+    ],
+    "times": [
+     31.26,
+     32.36,
+     33.46,
+     34.74
+    ],
+    "cam": "monitor",
+    "sfx": false
+   }
+  },
+  {
+   "el": "X01",
+   "start": 35.671,
+   "end": 37.481,
+   "params": {
+    "mode": "input_menu",
+    "title": "Input",
+    "items": [
+     "Webcam Microphone",
+     "Headset Microphone"
+    ],
+    "from": 0,
+    "to": 1,
+    "pick_at": 36.38,
+    "cam": "monitor",
+    "sfx": false
+   }
+  },
+  {
+   "el": "E03",
+   "start": 37.481,
+   "end": 48.86,
+   "params": {
+    "index": 4,
+    "title": "++Input Device++",
+    "desc": "Discord › User Settings",
+    "desc_at": 39.78,
+    "fix_at": 48.02,
+    "cam": "wide"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 38.58,
+   "end": 43.76,
+   "params": {
+    "mode": "settings_nav",
+    "title": "Discord",
+    "items": [
+     "User Settings",
+     "Voice & Video",
+     "Input Device"
+    ],
+    "times": [
+     39.78,
+     41.2,
+     42.52
+    ],
+    "cam": "monitor",
+    "sfx": false
+   }
+  },
+  {
+   "el": "X01",
+   "start": 43.76,
+   "end": 45.433,
+   "params": {
+    "mode": "input_menu",
+    "title": "Input Device",
+    "items": [
+     "Webcam Microphone",
+     "Headset Microphone"
+    ],
+    "from": 0,
+    "to": 1,
+    "pick_at": 44.32,
+    "cam": "monitor",
+    "sfx": false
+   }
+  },
+  {
+   "el": "X01",
+   "start": 45.433,
+   "end": 48.02,
+   "params": {
+    "mode": "text",
+    "text": "Let's Check",
+    "sub": "Mic Test",
+    "color": "#3A7BD5",
+    "pulse": true,
+    "size": 0.12,
+    "cam": "monitor",
+    "sfx": false
+   }
+  },
+  {
+   "el": "X01",
+   "start": 48.02,
+   "end": 49.002,
+   "params": {
+    "mode": "text",
+    "text": "Let's Check",
+    "sub": "شغال",
+    "color": "fix",
+    "ring": true,
+    "size": 0.12,
+    "cam": "monitor",
+    "state": "fix",
+    "sfx": false
+   }
+  },
+  {
+   "el": "X01",
+   "start": 49.002,
+   "end": 52.68,
+   "params": {
+    "mode": "spec_table",
+    "title": "Voice & Video",
+    "rows": [
+     [
+      "Input Mode",
+      "Push to Talk",
+      "problem"
+     ]
+    ],
+    "cam": "monitor",
+    "state": "problem",
+    "sfx": false
+   }
+  },
+  {
+   "el": "T",
+   "start": 49.002,
+   "end": 52.68,
+   "params": {
+    "chip": "Input Mode",
+    "chip_color": "problem",
+    "main": "مو على !!Push to Talk!!",
+    "desc": "بالغلط",
+    "desc_at": 52.12
+   }
+  },
+  {
+   "el": "E16",
+   "start": 53.477,
+   "end": 56.48,
+   "params": {
+    "title": "أي خطوة ++حلّتها؟++",
+    "desc": "اكتب رقمها بالتعليقات",
+    "text": "اكتب رقم الخطوة"
+   }
+  },
+  {
+   "el": "X01",
+   "start": 56.48,
+   "end": 59.04,
+   "params": {
+    "mode": "keep",
+    "state": "fix"
+   }
+  },
+  {
+   "el": "T",
+   "start": 56.48,
+   "end": 59.04,
+   "params": {
+    "main": "تابع **تيربو**",
+    "desc": "عشان ما يفوتك الحل الجاي"
+   }
+  }
+ ],
+ "sfx": [
+  {
+   "t": 0.05,
+   "name": "gs_error5"
+  },
+  {
+   "t": 0.1,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 2.16,
+   "name": "gs_error5"
+  },
+  {
+   "t": 6.04,
+   "name": "gs_swipe_grass2"
+  },
+  {
+   "t": 10.95,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 11.0,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 11.34,
+   "name": "gs_swipe_grass2"
+  },
+  {
+   "t": 22.458,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 22.508,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 30.003,
+   "name": "gs_swipe_grass2"
+  },
+  {
+   "t": 36.38,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 36.43,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 37.481,
+   "name": "gs_swipe_grass2"
+  },
+  {
+   "t": 48.02,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 48.02,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 53.477,
+   "name": "gs_notification2"
+  },
+  {
+   "t": 56.48,
+   "name": "gs_selection12_fwd"
+  },
+  {
+   "t": 59.128,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 59.678,
+   "name": "gs_notification2"
+  }
+ ]
+}
