@@ -4,7 +4,7 @@ publish_date: 2026-12-06
 slot: "17:04"
 series: shortcuts
 topic: "Ctrl + Shift + V: لصق النص بدون تنسيق"
-status: سكربت
+status: معتمد
 version: 1
 target_length_s: 48
 researched_at: 2026-12-05
@@ -89,3 +89,14 @@ researched_at: 2026-12-05
 
 - خيارات القائمة في الجملة 9 بالأسماء والحروف كما في صفحة Microsoft (K، M، T). ما فيه "Picture (U)" لأنه Microsoft 365 بس.
 - ما فيه أسعار ولا أرقام أداء.
+
+## التدقيق — جولة 1 — 2026-12-05 17:20
+**النتيجة: معتمد**
+| # | البند | الحالة | الملاحظة/التصحيح المطلوب (مع المصدر الصحيح) |
+|---|---|---|---|
+| 1 | مرجع لكل ادعاء (8 ادعاءات) | ✅ | كلها لها سطر في الجدول |
+| 2 | فتح الروابط | ✅ | مدونة Microsoft 365 Insider: جملة font size/type/background color، جملة "matches the neighboring text formatting"، جدول Previous Shortcut (PasteFormat = Ctrl+Shift+V، PasteTextOnly = None) حرفية. Edge: "Paste without formatting" (Edge for Windows/Mac). Google Docs: "Paste without formatting" = Ctrl + Shift + v. Word shortcuts: "Paste text only." = Ctrl+Shift+V. Control the formatting: Press CTRL+V ثم Paste Options أو CTRL، و Keep Text Only (T)، وKeep Source Formatting (K)، وMerge Formatting (M) (Applies To: Word for Microsoft 365, 2024, 2021, 2019, 2016) |
+| 3 | الاختصارات | ✅ | تشتغل. تأكيد مستقل: Office Watch (2026) يقول Word 2021 وما قبل ما فيه التغيير (Ctrl+Shift+V = Format Painter paste)، وM365 وWord 2024 فيها. هذا يدعم جملة "نسخ Word القديمة" (اختياري: أضفه كمرجع ثاني: https://office-watch.com/2026/ctrl-shift-v-microsoft-365-paste-shortcut-changes-explained/) |
+| 4 | التعليق ↔ الكابشن | ✅ | 11 جملة بالنسختين، نفس المعنى؛ Ctrl=Control، V=في، T=تي، Microsoft three sixty-five حسب voice.md §3 |
+| 5 | القواعد العامة والسياسة | ✅ | لا موسيقى، لا ذوات أرواح (الأزرار تنضغط لحالها)، لا شعارات، لا Chrome ولا Excel (محذوفين صح)، الهوك صادق |
+| 6 | التكرار | ✅ | I-006 فقط؛ shortcuts يومين ورا بعض (12-05-02 ثم 12-06-02) ضمن الحد |

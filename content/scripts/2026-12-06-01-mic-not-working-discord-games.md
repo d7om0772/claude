@@ -4,7 +4,7 @@ publish_date: 2026-12-06
 slot: "08:16"
 series: troubleshooting
 topic: "المايك ما يشتغل في الديسكورد والألعاب"
-status: سكربت
+status: معتمد
 version: 1
 target_length_s: 62
 researched_at: 2026-12-05
@@ -98,3 +98,15 @@ researched_at: 2026-12-05
 - نصوص الواجهة بخط Inter كما هي: Mute، Settings، Privacy & security، Microphone، Microphone access، Let desktop apps access your microphone، System، Sound، Input، User Settings، Voice & Video، Input Device، Let's Check، Input Mode، Push to Talk.
 - ما فيه أسعار ولا FPS ولا أرقام أداء.
 - **الطول:** لو طلع أطول من 65ث: احذف الجملة 6 من النسختين (تبقى #4 لحالها صحيحة).
+
+## التدقيق — جولة 1 — 2026-12-05 17:20
+**النتيجة: معتمد**
+| # | البند | الحالة | الملاحظة/التصحيح المطلوب (مع المصدر الصحيح) |
+|---|---|---|---|
+| 1 | مرجع لكل ادعاء (9 ادعاءات) | ✅ | كلها لها سطر في الجدول |
+| 2 | فتح الروابط | ✅ | Microsoft "Fix microphone problems" (Applies To: Windows 11, Windows 10): Mute، Privacy & security > Microphone، Let desktop apps access your microphone، System > Sound > Input كلها حرفية، و"Desktop apps won't appear in this list" و"individual apps" في قسم Windows 11 و"non-Microsoft-Store desktop apps" في قسم Windows 10. صفحة App permissions تأكد المسار. Discord عبر واجهة `.json` الرسمية (updated_at 2026-12-05): Voice & Video، Input Device، Let's Check، Input Mode/Push to Talk، discord.com/download كلها مطابقة |
+| 3 | الأسعار / المواصفات / الأداء | ✅ | لا يوجد |
+| 4 | مسارات الإعدادات في Windows 11 | ✅ | مطابقة للمصدر حرفياً |
+| 5 | التعليق ↔ الكابشن | ✅ | 12 جملة بالنسختين، نفس المعنى؛ الأرقام 1-4 = واحد/ثنين/ثلاث/أربع صح؛ & ← and مقبول |
+| 6 | القواعد العامة والسياسة | ✅ | لا موسيقى، لا ذوات أرواح (فقاعة شات بدون أفاتار، سماعة على ستاند)، Discord/Microsoft نص فقط، لا خطوات خطيرة، الهوك صادق (4 فحوصات فعلاً) |
+| 7 | التكرار | ✅ | I-005 فقط؛ ما فيه مايك/Discord سابق في published.md؛ تنويع الفئة سليم |
