@@ -1,0 +1,215 @@
+{
+ "id": "2026-12-07-01",
+ "series": "tech-news",
+ "style": "16_quick_explainer",
+ "camera": {
+  "variant": 2
+ },
+ "hero": "ssd",
+ "keywords": [
+  "SSD"
+ ],
+ "events": [
+  {
+   "el": "E01",
+   "start": 0,
+   "end": "w4",
+   "params": {
+    "text": "الرام مو دايماً",
+    "big": "**الحل**",
+    "big_at": "w3"
+   }
+  },
+  {
+   "el": "E02",
+   "start": "w4",
+   "end": 5.85,
+   "params": {
+    "hero": "ssd",
+    "tag": "HDD؟",
+    "tag_at": "w6",
+    "stamp": "SSD",
+    "stamp_at": "w7",
+    "sub": "أوضح ترقية",
+    "sub_at": "w9"
+   }
+  },
+  {
+   "el": "E03",
+   "start": 5.65,
+   "end": 5.85
+  },
+  {
+   "el": "E04",
+   "start": "w11",
+   "end": "w13",
+   "params": {
+    "text": "وكيف تتأكد؟"
+   }
+  },
+  {
+   "el": "E09",
+   "start": "w13",
+   "end": "w24",
+   "params": {
+    "center": "Task Manager",
+    "sub": "Ctrl + Shift + Esc",
+    "sub_at": "w17",
+    "slots_at": "w19",
+    "factors": [
+     {
+      "icon": "ssd",
+      "text": "Disk",
+      "at": "w23"
+     },
+     {
+      "icon": "ram",
+      "text": "Memory",
+      "at": "w21"
+     }
+    ]
+   }
+  },
+  {
+   "el": "E10",
+   "start": "w24",
+   "end": 17.2,
+   "params": {
+    "focus": 0,
+    "mode": "flow",
+    "from": {
+     "icon": "ssd",
+     "label": "Disk"
+    },
+    "to": {
+     "icon": "doc",
+     "label": "HDD / SSD"
+    }
+   }
+  },
+  {
+   "el": "E03",
+   "start": 17.0,
+   "end": 17.2
+  },
+  {
+   "el": "E05",
+   "start": 17.2,
+   "end": "w33",
+   "params": {
+    "plate": "وش ترقّي؟",
+    "slots": [
+     {
+      "icon": "ram",
+      "label": "RAM",
+      "at": 17.3
+     },
+     {
+      "icon": "ssd",
+      "label": "SSD",
+      "light": true,
+      "at": 17.6
+     },
+     {
+      "icon": "laptop",
+      "label": "لابتوب",
+      "at": 17.9
+     }
+    ]
+   }
+  },
+  {
+   "el": "E06",
+   "start": "w33",
+   "end": "w42",
+   "params": {
+    "slot": 0,
+    "enter": "zoom",
+    "name": "Memory **100%**",
+    "name_at": "w33",
+    "badges": [
+     {
+      "icon": "chart",
+      "text": "برامج كثيرة",
+      "at": "w37"
+     },
+     {
+      "icon": "ram",
+      "text": "الرام تفرق",
+      "at": "w40"
+     }
+    ]
+   }
+  },
+  {
+   "el": "E06",
+   "start": "w42",
+   "end": "w51",
+   "params": {
+    "slot": 1,
+    "enter": "pan",
+    "name": "Disk **100%**",
+    "name_at": "w43",
+    "badges": [
+     {
+      "icon": "ssd",
+      "text": "النوع HDD",
+      "at": "w48"
+     },
+     {
+      "icon": "bolt",
+      "text": "SSD أول",
+      "at": "w50"
+     }
+    ]
+   }
+  },
+  {
+   "el": "E06",
+   "start": "w51",
+   "end": "w59",
+   "params": {
+    "slot": 2,
+    "enter": "whip",
+    "name": "لابتوب",
+    "name_at": "w52",
+    "badges": [
+     {
+      "icon": "lock",
+      "text": "رام ملحومة",
+      "at": "w54"
+     },
+     {
+      "icon": "x",
+      "text": "ما تنزاد",
+      "at": "w57"
+     }
+    ]
+   }
+  },
+  {
+   "el": "E13",
+   "start": "w59",
+   "end": "w65",
+   "params": {
+    "top": "اكتب بالتعليقات",
+    "words": [
+     "HDD",
+     "SSD"
+    ],
+    "or": "ولا"
+   }
+  },
+  {
+   "el": "E14",
+   "start": "w65",
+   "params": {
+    "top": "الخانة اللي قرب",
+    "big": "**100%**",
+    "bottom": "هي اللي ترقّيها · حسب HP",
+    "hero": "ssd"
+   }
+  }
+ ],
+ "auto_sfx": true
+}
