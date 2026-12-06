@@ -4,7 +4,7 @@ publish_date: 2026-12-07
 slot: "17:14"
 series: troubleshooting
 topic: "الجهاز يقول الهاردسك ممتلئ: تنظيف المساحة بأمان"
-status: سكربت
+status: معتمد
 version: 1
 target_length_s: 59
 researched_at: 2026-12-06
@@ -105,3 +105,15 @@ Windows يقترح ملفات، ويوريك كم بتوفّر.
 - نصوص الواجهة بخط Inter كما هي: Settings، System، Storage، Storage Sense، On، Delete files in my Downloads folder…، Cleanup recommendations، Temporary files، Large or unused files، Files synced to the cloud، Unused apps، Windows.old.
 - ما فيه أسعار ولا FPS ولا أحجام بالقيقا.
 - **الطول:** لو طلع أطول من 65ث: احذف الجملة 12 من النسختين (وخلّ الشريط يقلب أخضر في آخر الجملة 11).
+
+## التدقيق — جولة 1 — 2026-12-06 17:20
+**النتيجة: معتمد**
+| # | البند | الحالة | الملاحظة/التصحيح المطلوب (مع المصدر الصحيح) |
+|---|---|---|---|
+| 1 | الادعاءات ↔ جدول المراجع (10 ادعاءات) | ✅ | كل ادعاء له سطر |
+| 2 | فتح الروابط والمسارات حرفياً | ✅ | Storage Sense: "Start > Settings > System > Storage"، شريط السعة يصير أحمر، "Set Storage Sense to On"، سلة المحذوفات "after some time"، Downloads "will not be touched unless you set up Storage Sense to do so"، "system drive only ... C:". Free up drive space (تبويب Windows 11): "Storage > Cleanup recommendations"، "Review each of the categories"، "Windows will suggest files ... show the amount of space you'll save"، Windows.old خلال أقل من 10 أيام و"can't be undone"، تفضية سلة المحذوفات، USB/SD |
+| 3 | "حذف Downloads مطفي أصلاً" | ✅ | الصفحة تقول ما يُلمس إلا لو فعّلته؛ ما تذكر قيمة افتراضية للقائمة، والسكربت ما كتب قيمة (صح) |
+| 4 | أرقام/أسعار/أداء | ✅ | ما فيه |
+| 5 | التعليق الصوتي ↔ الكابشن | ✅ | 14 جملة في النسختين بنفس الترتيب؛ C = سي (voice.md §٣.٤)، الخطوة 1-4 = واحد/ثنين/ثلاث/أربع، Windows.old = Windows dot old |
+| 6 | القواعد العامة والسياسة | ✅ | هوك صادق (الفيديو كله عن تفضية المساحة)، بدون يد/شخص/شعار (Microsoft وWindows نص)، بدون موسيقى، لا خطوة خطيرة (تحذير Windows.old وDownloads موجود)، قالب troubleshooting |
+| 7 | التكرار | ✅ | `ideas.py dup` = "جديدة"؛ ما فيه منشور عن Storage Sense/المساحة (12-01-02 SSD ما يظهر موضوع ثاني) |
