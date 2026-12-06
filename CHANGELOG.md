@@ -332,3 +332,6 @@
 1. موعد الفيديو الواحد في steady (من 12-11): نافذة الصبح — `config.json → posting.by_count."1"` = `["morning"]` (كانت evening). تُراجع في W51.
 2. هوك troubleshooting بلحظة اللعب — `content/style-notes.md` + أولوية مشاكل اللعب في `.claude/agents/thinker.md`.
 3. حد أدنى فيديوهين/أسبوع بكرت الشرح `tech-news` بهوك تصحيح مفهوم — `brand/series.md` + `.claude/agents/thinker.md` + `content/style-notes.md`.
+
+## 2026-12-06 — مقترح للمدير (publish)
+- `publisher.md`: غلاف تيك توك (`thumbnail_timestamp_ms`) يروح على `media[]` مو داخل `platformConfiguration.media` — المحاولة الأولى رجعت 400 (12-06-01). يحتاج تحديث الملف.
