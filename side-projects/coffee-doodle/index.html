@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<title>رحلة القهوة المختصة — Doodle Motion</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #111; overflow: hidden; }
+  svg { display: block; }
+</style>
+</head>
+<body>
+<svg id="svg" width="1080" height="1920" viewBox="0 0 1080 1920" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- "غليان" الخطوط: إزاحة ضوضاء تتغير بذرتها 10 مرات بالثانية -->
+    <filter id="boil" filterUnits="userSpaceOnUse" x="-40" y="-40" width="1160" height="2000">
+      <feTurbulence id="turb" type="fractalNoise" baseFrequency="0.011" numOctaves="2" seed="0" result="n"/>
+      <feDisplacementMap in="SourceGraphic" in2="n" scale="7" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <pattern id="hatch" width="15" height="15" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+      <line x1="0" y1="-2" x2="0" y2="17" stroke="#24170F" stroke-width="3.2" stroke-linecap="round"/>
+    </pattern>
+    <pattern id="hatchL" width="13" height="13" patternUnits="userSpaceOnUse" patternTransform="rotate(-35)">
+      <line x1="0" y1="-2" x2="0" y2="15" stroke="#F4EBDC" stroke-width="3" stroke-linecap="round"/>
+    </pattern>
+    <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="4" cy="4" r="2.6" fill="#24170F"/><circle cx="13" cy="12" r="2.2" fill="#24170F"/>
+    </pattern>
+    <radialGradient id="vig" cx="50%" cy="50%" r="75%">
+      <stop offset="60%" stop-color="#3B2416" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#3B2416" stop-opacity="0.22"/>
+    </radialGradient>
+  </defs>
+  <image href="paper.jpg" x="0" y="0" width="1080" height="1920"/>
+  <g filter="url(#boil)">
+    <g id="cam"></g>
+    <g id="hud"></g>
+  </g>
+  <image href="grain.png" x="0" y="0" width="1080" height="1920" style="mix-blend-mode:multiply" opacity="0.7"/>
+  <rect width="1080" height="1920" fill="url(#vig)"/>
+</svg>
+<script src="text.js"></script>
+<script src="engine.js"></script>
+<script src="scene.js"></script>
+<script>
+  // للمعاينة في المتصفح: ?t=12.5 أو تشغيل حي
+  const q = new URLSearchParams(location.search);
+  if (q.has("t")) renderFrame(+q.get("t"));
+  else if (q.has("play")) { const t0 = performance.now(); (function loop() { renderFrame(((performance.now() - t0) / 1000) % DURATION); requestAnimationFrame(loop); })(); }
+  else renderFrame(0);
+</script>
+</body>
+</html>
