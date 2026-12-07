@@ -1,0 +1,9 @@
+{
+ "label": "mul_abdullah",
+ "dialect": "ars",
+ "gender": "male",
+ "model": "nebula",
+ "sample_rate": 24000,
+ "style_tag": "[conversational]",
+ "voice_id": "cabd361b-cb91-4eb6-8d35-c8660bf82e7a"
+}
