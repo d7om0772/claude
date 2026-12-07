@@ -4,7 +4,7 @@ publish_date: 2026-12-08
 slot: "18:51"
 series: shortcuts
 topic: "Win + Shift + الأسهم: نقل النافذة للشاشة الثانية بضغطة"
-status: سكربت
+status: معتمد
 version: 1
 target_length_s: 48
 researched_at: 2026-12-07
@@ -90,3 +90,17 @@ researched_at: 2026-12-07
 
 - أسماء أوضاع Win + P بالإنجليزي كما في Windows 11 وصفحة Microsoft (PC screen only، Duplicate، Extend، Second screen only).
 - ما فيه أسعار ولا أرقام أداء.
+
+## التدقيق — جولة 1 — 2026-12-07 17:18
+**النتيجة: معتمد**
+| # | البند | الحالة | الملاحظة/التصحيح المطلوب (مع المصدر الصحيح) |
+|---|---|---|---|
+| 1 | كل ادعاء له سطر مرجع (7 ادعاءات) | ✅ | مغطّاة كلها |
+| 2 | فتح الروابط | ✅ | Microsoft Support (Keyboard shortcuts in Windows، Applies To: Windows 11 و10): قائمة Windows 11 فيها Shift+Left/Right (نقل للشاشة اليسار/اليمين)، Shift+Up (Stretch to top and bottom)، Shift+Down (If snapped or maximized, restore it)، Win+P (presentation display mode)؛ وجملة "Restore or minimize… vertically, maintaining width" موجودة في الجدول الثاني بنفس الصفحة. صفحة multiple monitors: Win+P، Duplicate، Extend ("move items between the two screens") |
+| 3 | الأسعار/المواصفات/الأداء | ✅ | ما فيه |
+| 5 | الاختصارات على Windows 11 | ✅ | كلها موجودة في صفحة Microsoft اللي تنطبق على Windows 11 |
+| 7 | التعليق ↔ الكابشن | ✅ | 10 جمل بنفس الترتيب والمعنى؛ Win=Windows، +=و، الأسهم، P=بي حسب voice.md |
+| 8 | القواعد العامة والسياسة | ✅ | بدون يد (المؤشر فقط)، بدون شعارات (Discord/OBS نص فقط)، بدون موسيقى، الهوك صادق، قالب shortcuts |
+| 9 | التكرار | ✅ | ideas.py dup: ما فيه غير السجل نفسه؛ Win+Shift+S أبعد (0.59) وSnap 11-28 ما انجدول |
+
+ملاحظة غير مانعة: وصف Windows 11 لـ Win+Shift+↓ هو "If a window is snapped or maximized, restore it"، وعبارة "عرضها ما يتغيّر" من الجدول الثاني بنفس الصفحة؛ السلوك الفعلي مطابق (يرجّع الطول بعد ↑).
