@@ -26,7 +26,7 @@ effort: high
 لو أكثر من فيديو في نفس الطلب: سوّهم ورا بعض بنفس الطريقة، والملفات المشتركة (الحزمة، ELEMENTS.md) اقرأها مرة وحدة.
 
 1. **التجهيز والصوت:** `python3 -I studio/tools/produce.py prep <ID>` (Bash بـ `timeout: 600000`).
-   - Charon (Gemini) تلقائياً. **فهد (ElevenLabs):** لو `brand/voice.md` يقول الرصيد يكفي، ولّد بموصل ElevenLabs (`voice_pipeline.py --prepare-only` للنص، ثم `creative_generate_speech` مرة وحدة)، ونزّل الملف، ثم `produce.py prep <ID> --provider elevenlabs --audio <الملف>`. ما يكفي الرصيد: لا تحاول، Charon مباشرة.
+   - **الصوت: HUMAIN عبدالله تلقائياً** (من 2026-12-07، `brand/voice.md` §٢). لو فشل، الأداة تتحول لـ Gemini Charon لحالها، وسجّل السبب في عمود الصوت. ElevenLabs (فهد) موقوف.
    - يطبع الكلمات بأرقامها وتوقيتها (`work/<ID>/words_index.txt`) عشان تربط كل عنصر بكلمته. tech-news ياخذ `--max-gap 0.25` تلقائياً.
 2. **جدول المشاهد (إبداعي):** `content/production/<ID>/scenes.md` ثم `work/<ID>/scene_draft.json` (الصيغة في `studio/README.md`). **كل ظهور مربوط بتوقيت كلمته.** عنصر ناقص؟ أقرب عنصر موجود. **لا تطوّر القالب** إلا لو الفيديو ما ينجح بدونه، وغيره سجّله "مقترح للمدير" في `CHANGELOG.md`.
 3. **البناء:** `python3 -I studio/tools/produce.py build <ID> --cover-t <لحظة الهوك>` (Bash بـ `timeout: 600000`). يسوي: المشهد ← المكس ← الرندر (أجزاء لو > 40ث) ← الفحص ← ورقة لقطات وحدة ← الغلاف ← الحقوق ← نسخ الملفات للمستودع.

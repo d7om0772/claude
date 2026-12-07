@@ -19,7 +19,7 @@
 |---|---|---|
 | **بيئة تشغيل كود** | Linux، Python 3.11+، Node 18+، ffmpeg، Chromium + Playwright، مساحة ~3GB | رندر الفيديو (Three.js/HTML ← فريمات ← ffmpeg)، Whisper للتوقيت |
 | **مستودع Git** | GitHub (فرع `main`) | المستودع هو الذاكرة الوحيدة؛ الحاويات السحابية تنمسح |
-| **مفاتيح (متغيرات بيئة فقط، لا تنكتب في أي ملف)** | `GEMINI_API_KEY` (الصوت الاحتياطي Gemini TTS) · `PEXELS_API_KEY` (اختياري) | |
+| **مفاتيح (متغيرات بيئة فقط، لا تنكتب في أي ملف)** | `HUMAIN_VOICE_API_KEY` (الصوت الأساسي: HUMAIN عبدالله) · `GEMINI_API_KEY` (الصوت الاحتياطي Gemini TTS) · `PEXELS_API_KEY` (اختياري) | |
 | **خدمات/موصلات** | **Schedulin** (جدولة ونشر تيك توك) · **Cloudinary** (رفع الفيديو) · **ElevenLabs** (صوت فهد الأساسي) · **Apify** (`xtdata/tiktok-scraper` + `apify/instagram-scraper`: المفكر اليومي والتحليل الأسبوعي) · **Pexels** (اختياري) | |
 | **مجدول مهام** | 4 مهام (قسم ٣) تصحى وترسل برومبت ثابت | التشغيل لحاله |
 

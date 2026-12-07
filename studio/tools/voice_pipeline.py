@@ -115,6 +115,36 @@ def gemini_render(chunks, out_dir):
             tried.append(str(e)[:160]); print(f"[gemini] {e} ← اللي بعده", file=sys.stderr)
     raise SystemExit("gemini TTS failed: " + " | ".join(tried))
 
+def humain_tts(text, out_wav):
+    """HUMAIN Voice (OpenAI-compatible): POST /v1/audio/speech ← ملف WAV كامل (16-bit mono 24kHz). المفتاح من HUMAIN_VOICE_API_KEY."""
+    import urllib.request, urllib.error, uuid, time
+    h = PROV["humain"]; key = os.environ.get(h["api_key_env"])
+    if not key: raise SystemExit(f"{h['api_key_env']} غير موجود")
+    body = json.dumps({"model": h["model"], "input": text, "voice": {"id": h["voice_id"]}, "response_format": h.get("response_format", "wav")}, ensure_ascii=False).encode("utf-8")
+    idem = str(uuid.uuid4())  # نفس المفتاح لإعادة المحاولة = ما ينحسب مرتين
+    last = ""
+    for attempt in range(3):
+        req = urllib.request.Request(h["api"], data=body, method="POST",
+                                     headers={"x-api-key": key, "content-type": "application/json", "Idempotency-Key": idem,
+                                              "User-Agent": "torbo-voice/1.0 (+curl-compatible)", "Accept": "audio/wav"})  # Cloudflare 1010 يرفض User-Agent حق urllib
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                open(out_wav, "wb").write(r.read()); return
+        except urllib.error.HTTPError as e:
+            last = f"HTTP {e.code}: {e.read()[:300].decode('utf-8', 'replace')}"
+            if e.code not in (429, 500, 502, 503, 504): break
+        except Exception as e:  # شبكة
+            last = str(e)[:200]
+        time.sleep(3 * (attempt + 1))
+    raise SystemExit("humain TTS failed: " + last)
+
+def humain_render(chunks, out_dir):
+    parts = []
+    for i, c in enumerate(chunks):
+        p = os.path.join(out_dir, f"humain_part{i}.wav"); humain_tts(c, p); parts.append(p)
+    print(f"[humain] {PROV['humain']['voice_label']} · {len(chunks)} مقطع", file=sys.stderr)
+    return parts
+
 def provider_text(text, provider):
     """يطبّق استبدالات النطق الخاصة بالمزوّد (brand/voice-providers.json → <provider>.replacements)."""
     for rule in PROV.get(provider, {}).get("replacements", []):
@@ -187,7 +217,7 @@ def transcribe(wav, voice_text, caption_text, model):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--provider", choices=["elevenlabs", "gemini"], required=True)
+    ap.add_argument("--provider", choices=["humain", "elevenlabs", "gemini"], required=True)
     ap.add_argument("--audio", help="ملف الصوت المنزّل من ElevenLabs")
     ap.add_argument("--voice-text", required=True); ap.add_argument("--caption-text")
     ap.add_argument("--out", required=True); ap.add_argument("--no-tempo", action="store_true")
@@ -205,6 +235,15 @@ def main():
         print(tts_text); return
     raw = a.audio
     tts_model, tts_skipped = (PROV["elevenlabs"].get("model_id") if a.provider == "elevenlabs" else None), []
+    if a.provider == "humain":
+        h = PROV["humain"]; tts_model = f"{h['model']} / {h['voice_label']}"
+        parts = humain_render(split_chunks(tts_text, h.get("max_chars", 1400)), a.out)
+        raw = os.path.join(a.out, "voice_raw.wav")
+        if len(parts) == 1: os.replace(parts[0], raw)
+        else:
+            lst = os.path.join(a.out, "parts.txt")
+            open(lst, "w").write("".join(f"file '{os.path.abspath(p)}'\n" for p in parts))
+            run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", raw])
     if a.provider == "gemini":
         chunks = split_chunks(tts_text)
         parts, tts_model, tts_skipped = gemini_render(chunks, a.out)
@@ -223,8 +262,8 @@ def main():
     trim_and_resample(raw, out_wav)
     words, full, m = transcribe(out_wav, voice_text, caption_text, model)
     tempo = 1.0
-    if a.provider == "gemini" and not a.no_tempo and words:
-        g = PROV["gemini"]; wps = words_per_s(words)
+    if a.provider in ("gemini", "humain") and not a.no_tempo and words:
+        g = PROV[a.provider]; wps = words_per_s(words)
         tempo = max(g["tempo_clamp"][0], min(g["tempo_clamp"][1], g["target_words_per_s"] / max(0.5, wps)))
         if abs(tempo - 1.0) > 0.02:
             trim_and_resample(raw, out_wav, tempo)

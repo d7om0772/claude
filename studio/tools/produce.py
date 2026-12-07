@@ -3,7 +3,7 @@
 صانع الفيديو يسوي الجزء الإبداعي بس (جدول المشاهد + scene_draft.json + مراجعة ورقة لقطات وحدة)،
 والباقي هنا بأوامر قصيرة ومخرجات مختصرة. كل الخطوات تكمل من وين وقفت (لو ناتجها موجود وأحدث، تتخطاها).
 
-  python3 -I studio/tools/produce.py prep  <ID> [--provider gemini|elevenlabs --audio F] [--redo-voice]
+  python3 -I studio/tools/produce.py prep  <ID> [--provider humain|gemini|elevenlabs --audio F]  (الافتراضي HUMAIN عبدالله، ولو فشل ← Gemini تلقائياً) [--redo-voice]
       ← السكربت ← caption.txt/voice.txt ← الصوت (voice_pipeline) ← captions.json
       ← يطبع الكلمات بأرقامها وتوقيتها (للربط في scene_draft.json) + ملخص سطر واحد
   python3 -I studio/tools/produce.py build <ID> [--cover-t 1.0] [--max-minutes 9]
@@ -80,7 +80,13 @@ def prep(a):
                "--voice-text", os.path.join(w, "voice.txt"), "--caption-text", os.path.join(w, "caption.txt"), "--out", w]
         if a.audio: cmd += ["--audio", a.audio]
         if series == "tech-news": cmd += ["--max-gap", "0.25"]
-        rc = run("voice", rid, cmd, ok=(0, 2))
+        try:
+            rc = run("voice", rid, cmd, ok=(0, 2))
+        except SystemExit:
+            if a.provider != "humain": raise
+            print("⚠ HUMAIN فشل ← الاحتياطي Gemini (Charon). السبب في work/logs/%s-voice.log" % rid)
+            cmd[cmd.index("--provider") + 1] = "gemini"
+            rc = run("voice-fallback", rid, cmd, ok=(0, 2))
         if rc == 2: print("⚠ voice_pipeline رجّع 2 (تطابق ضعيف) — راجع work/logs/%s-voice.log قبل ما تكمل" % rid)
     cap = os.path.join(w, "captions.json")
     if not newer(cap, os.path.join(w, "words.json"), os.path.join(w, "caption.txt")):
@@ -204,7 +210,7 @@ def upload(a):
 
 def main():
     ap = argparse.ArgumentParser(); sub = ap.add_subparsers(dest="cmd", required=True)
-    x = sub.add_parser("prep"); x.add_argument("id"); x.add_argument("--provider", default="gemini", choices=["gemini", "elevenlabs"])
+    x = sub.add_parser("prep"); x.add_argument("id"); x.add_argument("--provider", default="humain", choices=["humain", "gemini", "elevenlabs"])
     x.add_argument("--audio"); x.add_argument("--redo-voice", action="store_true")
     x = sub.add_parser("build"); x.add_argument("id"); x.add_argument("--cover-t", type=float); x.add_argument("--max-minutes", type=float, default=9)
     x = sub.add_parser("upload"); x.add_argument("id"); x.add_argument("--sign", required=True); x.add_argument("--cover-sign")
