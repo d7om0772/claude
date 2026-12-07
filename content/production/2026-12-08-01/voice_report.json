@@ -1,0 +1,23 @@
+{
+ "provider": "humain",
+ "model": "nebula / mul_abdullah",
+ "models_skipped": [],
+ "duration": 38.831,
+ "tempo": 0.9618,
+ "pitch_ratio": 1.0,
+ "text": "DLSS ما قوى كرتك هو FSR يرسمون اللعبة بدقة أقل ويكبرونها لدقة شاشتك وليش تزيد الفريمات؟ لأن الكرت يرسم بكسلات أقل وDLSS يكملها من الحركة والفريمات اللي قبلها مثلاً على 4K بوضع performance يرسم 1080p بس الأول DLSS على كروت RTX بس الثاني FSR من AMD ونسخة FSR 3 تشتغل حتى على بعض كروت الشركات الثانية الثالث الأوضاع Quality أوضح وPerformance فريمات أكثر وأنت وش تشغل؟ DLSS ولا FSR؟ اكتبها بالتعليقات حسب انفيديا و AMD Performance يرسم 25% بس من البكسلات تابع تيربو للجاي",
+ "match": {
+  "score": 0.978,
+  "expected_words": 90,
+  "missing": [
+   "و",
+   "nvidia"
+  ],
+  "extra": [
+   "انفيديا"
+  ],
+  "against": "caption"
+ },
+ "starts_refined": 2,
+ "words_per_s": 2.21
+}

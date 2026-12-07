@@ -1,0 +1,38 @@
+{
+ "id": "2026-12-08-01",
+ "series": "tech-news",
+ "style": "16_quick_explainer",
+ "camera": {"variant": 3},
+ "hero": "gpu",
+ "keywords": ["DLSS"],
+ "events": [
+  {"el": "E01", "start": 0, "end": "w4", "params": {"text": "DLSS ما قوّى", "big": "**كرتك**", "big_at": "w3"}},
+  {"el": "E02", "start": "w4", "end": 5.92, "params": {"hero": "gpu", "tag": "FSR", "tag_at": "w6", "stamp": "دقة أقل", "stamp_at": "w10", "sub": "وتكبير لدقة شاشتك", "sub_at": "w11"}},
+  {"el": "E03", "start": 5.72, "end": 5.92},
+  {"el": "E04", "start": "w14", "end": "w17", "params": {"text": "وليش تزيد الفريمات؟"}},
+  {"el": "E09", "start": "w17", "end": "w30", "params": {"center": "DLSS", "sub": "حسب NVIDIA", "sub_at": "w23", "slots_at": "w19", "factors": [
+    {"icon": "monitor", "text": "بكسلات أقل", "at": "w20"},
+    {"icon": "arrow", "text": "الحركة", "at": "w26"},
+    {"icon": "clock", "text": "فريمات قبل", "at": "w27"}]}},
+  {"el": "E10", "start": "w30", "end": 16.66, "params": {"focus": 0, "mode": "bars", "bars": [
+    {"label": "4K", "value": 100, "text": "3840×2160"},
+    {"label": "1080p", "value": 25, "text": "1920×1080", "accent": true}]}},
+  {"el": "E03", "start": 16.46, "end": 16.66},
+  {"el": "E05", "start": 16.66, "end": "w39", "params": {"plate": "وش تشغّل؟", "slots": [
+    {"icon": "gpu", "label": "DLSS", "at": 16.76},
+    {"icon": "gpu", "label": "FSR", "light": true, "at": 17.0},
+    {"icon": "speed", "label": "الأوضاع", "at": 17.24}]}},
+  {"el": "E06", "start": "w39", "end": "w44", "params": {"slot": 0, "enter": "zoom", "name": "DLSS", "name_at": "w39", "badges": [
+    {"icon": "gpu", "text": "RTX بس", "at": "w42"},
+    {"icon": "x", "text": "غيرها لا", "at": "w43"}]}},
+  {"el": "E06", "start": "w44", "end": "w58", "params": {"slot": 1, "enter": "pan", "name": "FSR", "name_at": "w45", "badges": [
+    {"icon": "chip", "text": "من AMD", "at": "w47"},
+    {"icon": "plus", "text": "FSR 3 · بعض الكروت الثانية", "at": "w56"}]}},
+  {"el": "E06", "start": "w58", "end": "w66", "params": {"slot": 2, "enter": "whip", "name": "الأوضاع", "name_at": "w59", "badges": [
+    {"icon": "star", "text": "Quality أوضح", "at": "w61"},
+    {"icon": "chart", "text": "Performance أسرع", "at": "w64"}]}},
+  {"el": "E13", "start": "w66", "end": "w74", "params": {"top": "اكتب بالتعليقات", "words": ["DLSS", "FSR"], "or": "ولا"}},
+  {"el": "E14", "start": "w74", "params": {"top": "وضع Performance يرسم", "big": "**25%**", "bottom": "من البكسلات · حسب NVIDIA و AMD", "hero": "gpu"}}
+ ],
+ "auto_sfx": true
+}
