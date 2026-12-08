@@ -49,6 +49,7 @@
 | `brand/logo/` | الشعار (أصلي + شفاف) |
 | `studio/` | قوالب المشاهد والأدوات — **ابدأ بـ `studio/README.md`** |
 | `.claude/agents/` | الوكلاء: scriptwriter · fact-checker · video-producer · publisher · analyst |
+| `.claude/skills/` | مهارات Remotion الرسمية (`remotion-best-practices` يوجّه للباقي) — مرجع لو انبنى قالب بـ Remotion |
 | `schedules/` | تعليمات المهام الأربع (`write` فيها المفكر `ideas.md`، و`publish` فيها `rescue.md` و`news.md`) + `README.md` (المواعيد ومعرّفات المهام وجلسة المشغّل) + `lean.md` (التوفير وبوابة الميزانية) |
 | `content/ideas/` | سجل أفكار المفكر `ideas.md` (عبر `scripts/ideas.py`) + ملف بحث لكل يوم `research/YYYY-MM-DD.md` |
 | `scripts/` | bootstrap · install_packs · day_info · cal · git_save · news_slot (موعد الخبر) |

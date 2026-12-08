@@ -2,6 +2,12 @@
 
 > كل تعديل على النظام (وكلاء، مهام، قوالب، إعدادات، تقويم) يتسجل هنا: التاريخ، وش تغيّر، وليش. الأحدث فوق.
 
+## 2026-12-08 — تنزيل مهارات Remotion الرسمية (بطلب صاحب الحساب)
+- **جديد:** `.claude/skills/` فيها مهارات Remotion الرسمية كاملة من `github.com/remotion-dev/skills` (الإصدار 4.0.549، commit `95b307d`، 14 مهارة): `remotion-best-practices` (الموجّه لكل الباقي) · `remotion-create` · `remotion-markup` (فيها `arabic-text.md` و`sfx.md` و`3d.md`) · `remotion-captions` · `remotion-render` · `remotion-studio` · `remotion-docs` · `remotion-elements` · `remotion-interactivity` · `remotion-maps` · `remotion-multimedia` · `remotion-saas` · `remotion-upgrade` · `remotion-license`. نُسخت كما هي بدون تعديل (نفس اللي يسويه `npx skills add remotion-dev/skills`).
+- **الاستخدام:** أي جلسة على المستودع تشوفها تلقائياً وتستدعيها بأداة Skill (مثل `/remotion-best-practices`). مع موصل `remotion-docs` الموجود في `.mcp.json`.
+- **ما تغيّر خط الإنتاج:** القوالب الحالية (`studio/`، Three.js/HTML) زي ما هي. المهارة مرجع لو قررنا نبني قالب بـ Remotion.
+- **التحديث:** `git clone --depth 1 https://github.com/remotion-dev/skills` ثم انسخ `skills/*` فوق `.claude/skills/` وسجّل الإصدار هنا.
+
 ## 2026-12-08 — مقترح للمدير من صانع الفيديو (2026-12-08-02، بدون تطوير قوالب)
 - **shortcuts / E06:** نقل النافذة يتحرك من الشاشة اليسار لليمين بس. Win + Shift + ← انعرض بقص (سهم ← ثم النافذة على اليسار). مقترح: حقل `dir:"left"` في E06 (يعكس إشارة `off` في `move_out`/`move_in` ويبدّل الشاشتين) — سطرين في `studio/shortcuts/scene.js`.
 - **shortcuts:** مقترح وضع X01 `stretch` (النافذة تتمدد طولياً ↑ وترجع ↓ والعرض ثابت) بدل نص ↕/↔، وقائمة Win + P (الأوضاع الأربعة بتحديد ينزل).
