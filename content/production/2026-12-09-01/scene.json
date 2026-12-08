@@ -1,0 +1,997 @@
+{
+ "id": "2026-12-09-01",
+ "series": "tech-news",
+ "style": "16_quick_explainer",
+ "camera": {
+  "variant": 1
+ },
+ "hero": "monitor",
+ "keywords": [
+  "V-Sync"
+ ],
+ "duration": 44.357,
+ "fps": 30,
+ "closing": {
+  "start": 43.107
+ },
+ "captions": {
+  "lines": [
+   {
+    "start": 0.0,
+    "end": 1.86,
+    "words": [
+     {
+      "w": "V-Sync",
+      "start": 0.0,
+      "end": 0.66
+     },
+     {
+      "w": "مو",
+      "start": 0.66,
+      "end": 1.18
+     },
+     {
+      "w": "دايماً",
+      "start": 1.18,
+      "end": 1.5
+     },
+     {
+      "w": "الحل",
+      "start": 1.5,
+      "end": 1.86
+     }
+    ]
+   },
+   {
+    "start": 2.329,
+    "end": 3.88,
+    "words": [
+     {
+      "w": "يمنع",
+      "start": 2.329,
+      "end": 2.78
+     },
+     {
+      "w": "تمزّق",
+      "start": 2.78,
+      "end": 3.3
+     },
+     {
+      "w": "الصورة",
+      "start": 3.3,
+      "end": 3.88
+     }
+    ]
+   },
+   {
+    "start": 3.88,
+    "end": 6.06,
+    "words": [
+     {
+      "w": "بس",
+      "start": 3.88,
+      "end": 4.22
+     },
+     {
+      "w": "ممكن",
+      "start": 4.22,
+      "end": 4.5
+     },
+     {
+      "w": "يزيد",
+      "start": 4.5,
+      "end": 4.9
+     },
+     {
+      "w": "التأخير",
+      "start": 4.9,
+      "end": 5.42
+     },
+     {
+      "w": "والتقطيع",
+      "start": 5.42,
+      "end": 6.06
+     }
+    ]
+   },
+   {
+    "start": 6.553,
+    "end": 7.92,
+    "words": [
+     {
+      "w": "وليش",
+      "start": 6.553,
+      "end": 6.8
+     },
+     {
+      "w": "تتمزّق",
+      "start": 6.8,
+      "end": 7.28
+     },
+     {
+      "w": "الصورة؟",
+      "start": 7.28,
+      "end": 7.92
+     }
+    ]
+   },
+   {
+    "start": 8.175,
+    "end": 9.96,
+    "words": [
+     {
+      "w": "لأن",
+      "start": 8.175,
+      "end": 8.4
+     },
+     {
+      "w": "فريمات",
+      "start": 8.4,
+      "end": 8.92
+     },
+     {
+      "w": "الكرت",
+      "start": 8.92,
+      "end": 9.26
+     },
+     {
+      "w": "ما",
+      "start": 9.26,
+      "end": 9.48
+     },
+     {
+      "w": "تطابق",
+      "start": 9.48,
+      "end": 9.96
+     }
+    ]
+   },
+   {
+    "start": 9.96,
+    "end": 10.84,
+    "words": [
+     {
+      "w": "تحديث",
+      "start": 9.96,
+      "end": 10.34
+     },
+     {
+      "w": "الشاشة",
+      "start": 10.34,
+      "end": 10.84
+     }
+    ]
+   },
+   {
+    "start": 11.298,
+    "end": 13.04,
+    "words": [
+     {
+      "w": "فتبان",
+      "start": 11.298,
+      "end": 11.72
+     },
+     {
+      "w": "الصورة",
+      "start": 11.72,
+      "end": 12.18
+     },
+     {
+      "w": "مقسومة",
+      "start": 12.18,
+      "end": 12.6
+     },
+     {
+      "w": "بالعرض",
+      "start": 12.6,
+      "end": 13.04
+     }
+    ]
+   },
+   {
+    "start": 13.577,
+    "end": 16.12,
+    "words": [
+     {
+      "w": "V-Sync",
+      "start": 13.577,
+      "end": 14.22
+     },
+     {
+      "w": "يربط",
+      "start": 14.22,
+      "end": 14.84
+     },
+     {
+      "w": "اللعبة",
+      "start": 14.84,
+      "end": 15.26
+     },
+     {
+      "w": "بسرعة",
+      "start": 15.26,
+      "end": 15.62
+     },
+     {
+      "w": "الشاشة",
+      "start": 15.62,
+      "end": 16.12
+     }
+    ]
+   },
+   {
+    "start": 16.607,
+    "end": 18.64,
+    "words": [
+     {
+      "w": "و",
+      "start": 16.607,
+      "end": 16.86
+     },
+     {
+      "w": "G-SYNC",
+      "start": 16.607,
+      "end": 17.22
+     },
+     {
+      "w": "و",
+      "start": 17.22,
+      "end": 17.94
+     },
+     {
+      "w": "FreeSync",
+      "start": 17.22,
+      "end": 17.94
+     },
+     {
+      "w": "يخلّون",
+      "start": 17.94,
+      "end": 18.64
+     }
+    ]
+   },
+   {
+    "start": 18.64,
+    "end": 19.74,
+    "words": [
+     {
+      "w": "الشاشة",
+      "start": 18.64,
+      "end": 19.06
+     },
+     {
+      "w": "تلحق",
+      "start": 19.06,
+      "end": 19.38
+     },
+     {
+      "w": "الكرت",
+      "start": 19.38,
+      "end": 19.74
+     }
+    ]
+   },
+   {
+    "start": 20.31,
+    "end": 20.78,
+    "words": [
+     {
+      "w": "الأول",
+      "start": 20.31,
+      "end": 20.78
+     }
+    ]
+   },
+   {
+    "start": 20.78,
+    "end": 21.7,
+    "words": [
+     {
+      "w": "G-SYNC",
+      "start": 20.78,
+      "end": 21.7
+     }
+    ]
+   },
+   {
+    "start": 21.7,
+    "end": 23.8,
+    "words": [
+     {
+      "w": "لكرت",
+      "start": 21.7,
+      "end": 22.212
+     },
+     {
+      "w": "NVIDIA",
+      "start": 22.212,
+      "end": 22.98
+     },
+     {
+      "w": "وشاشة",
+      "start": 22.98,
+      "end": 23.36
+     },
+     {
+      "w": "تدعمه",
+      "start": 23.36,
+      "end": 23.8
+     }
+    ]
+   },
+   {
+    "start": 23.8,
+    "end": 25.976,
+    "words": [
+     {
+      "w": "من",
+      "start": 23.8,
+      "end": 24.36
+     },
+     {
+      "w": "NVIDIA",
+      "start": 24.36,
+      "end": 24.84
+     },
+     {
+      "w": "Control",
+      "start": 24.84,
+      "end": 25.2
+     },
+     {
+      "w": "Panel",
+      "start": 25.2,
+      "end": 25.976
+     }
+    ]
+   },
+   {
+    "start": 25.976,
+    "end": 26.54,
+    "words": [
+     {
+      "w": "الثاني",
+      "start": 25.976,
+      "end": 26.54
+     }
+    ]
+   },
+   {
+    "start": 26.54,
+    "end": 27.34,
+    "words": [
+     {
+      "w": "FreeSync",
+      "start": 26.54,
+      "end": 27.34
+     }
+    ]
+   },
+   {
+    "start": 27.34,
+    "end": 29.66,
+    "words": [
+     {
+      "w": "لكرت",
+      "start": 27.34,
+      "end": 28.02
+     },
+     {
+      "w": "AMD",
+      "start": 28.02,
+      "end": 28.38
+     },
+     {
+      "w": "وشاشة",
+      "start": 28.38,
+      "end": 29.24
+     },
+     {
+      "w": "تدعمه",
+      "start": 29.24,
+      "end": 29.66
+     }
+    ]
+   },
+   {
+    "start": 29.66,
+    "end": 31.86,
+    "words": [
+     {
+      "w": "فعّله",
+      "start": 29.66,
+      "end": 30.46
+     },
+     {
+      "w": "من",
+      "start": 30.46,
+      "end": 30.58
+     },
+     {
+      "w": "الشاشة",
+      "start": 30.58,
+      "end": 31.0
+     },
+     {
+      "w": "و",
+      "start": 31.0,
+      "end": 31.46
+     },
+     {
+      "w": "AMD",
+      "start": 31.0,
+      "end": 31.46
+     },
+     {
+      "w": "Software",
+      "start": 31.46,
+      "end": 31.86
+     }
+    ]
+   },
+   {
+    "start": 31.86,
+    "end": 32.98,
+    "words": [
+     {
+      "w": "الثالث",
+      "start": 31.86,
+      "end": 32.98
+     }
+    ]
+   },
+   {
+    "start": 32.98,
+    "end": 35.28,
+    "words": [
+     {
+      "w": "ما",
+      "start": 32.98,
+      "end": 33.52
+     },
+     {
+      "w": "عندك",
+      "start": 33.52,
+      "end": 33.8
+     },
+     {
+      "w": "ولا",
+      "start": 33.8,
+      "end": 33.96
+     },
+     {
+      "w": "واحد",
+      "start": 33.96,
+      "end": 34.32
+     },
+     {
+      "w": "والصورة",
+      "start": 34.32,
+      "end": 34.76
+     },
+     {
+      "w": "تتمزّق؟",
+      "start": 34.76,
+      "end": 35.28
+     }
+    ]
+   },
+   {
+    "start": 35.28,
+    "end": 37.64,
+    "words": [
+     {
+      "w": "شغّل",
+      "start": 35.28,
+      "end": 36.14
+     },
+     {
+      "w": "V-Sync",
+      "start": 36.14,
+      "end": 36.64
+     },
+     {
+      "w": "من",
+      "start": 36.64,
+      "end": 36.78
+     },
+     {
+      "w": "إعدادات",
+      "start": 36.78,
+      "end": 37.26
+     },
+     {
+      "w": "اللعبة",
+      "start": 37.26,
+      "end": 37.64
+     }
+    ]
+   },
+   {
+    "start": 37.64,
+    "end": 39.94,
+    "words": [
+     {
+      "w": "شاشتك",
+      "start": 37.64,
+      "end": 38.5
+     },
+     {
+      "w": "فيها",
+      "start": 38.5,
+      "end": 38.76
+     },
+     {
+      "w": "G-SYNC",
+      "start": 38.76,
+      "end": 39.24
+     },
+     {
+      "w": "ولا",
+      "start": 39.24,
+      "end": 39.4
+     },
+     {
+      "w": "FreeSync؟",
+      "start": 39.4,
+      "end": 39.94
+     }
+    ]
+   },
+   {
+    "start": 39.94,
+    "end": 41.28,
+    "words": [
+     {
+      "w": "اكتبها",
+      "start": 39.94,
+      "end": 40.6
+     },
+     {
+      "w": "بالتعليقات",
+      "start": 40.6,
+      "end": 41.28
+     }
+    ]
+   },
+   {
+    "start": 41.28,
+    "end": 42.72,
+    "words": [
+     {
+      "w": "تابع",
+      "start": 41.28,
+      "end": 42.02
+     },
+     {
+      "w": "تيربو",
+      "start": 42.02,
+      "end": 42.34
+     },
+     {
+      "w": "للجاي",
+      "start": 42.34,
+      "end": 42.72
+     }
+    ]
+   }
+  ]
+ },
+ "loop": {
+  "start": 43.507,
+  "dur": 0.85
+ },
+ "events": [
+  {
+   "el": "E01",
+   "start": 0.0,
+   "end": 2.329,
+   "params": {
+    "text": "V-Sync مو دايماً",
+    "big": "**الحل**",
+    "big_at": 1.5
+   }
+  },
+  {
+   "el": "E02",
+   "start": 2.329,
+   "end": 6.553,
+   "params": {
+    "hero": "monitor",
+    "stamp": "تمزّق",
+    "stamp_at": 2.78,
+    "tag": "Tearing",
+    "tag_at": 3.3,
+    "sub": "بس ممكن تأخير وتقطيع",
+    "sub_at": 4.9
+   }
+  },
+  {
+   "el": "E03",
+   "start": 6.35,
+   "end": 6.55
+  },
+  {
+   "el": "E04",
+   "start": 6.553,
+   "end": 8.175,
+   "params": {
+    "text": "وليش تتمزّق الصورة؟"
+   }
+  },
+  {
+   "el": "E09",
+   "start": 8.175,
+   "end": 13.577,
+   "params": {
+    "center": "Tearing",
+    "sub": "حسب Intel",
+    "sub_at": 11.72,
+    "slots_at": 8.4,
+    "factors": [
+     {
+      "icon": "gpu",
+      "text": "فريمات الكرت",
+      "at": 8.92
+     },
+     {
+      "icon": "monitor",
+      "text": "تحديث الشاشة",
+      "at": 10.34
+     },
+     {
+      "icon": "x",
+      "text": "ما تطابقوا",
+      "at": 12.18
+     }
+    ]
+   }
+  },
+  {
+   "el": "E10",
+   "start": 13.577,
+   "end": 16.607,
+   "params": {
+    "focus": 0,
+    "mode": "flow",
+    "from": {
+     "icon": "gpu",
+     "label": "اللعبة"
+    },
+    "to": {
+     "icon": "monitor",
+     "label": "الشاشة"
+    }
+   }
+  },
+  {
+   "el": "E10",
+   "start": 16.607,
+   "end": 19.95,
+   "params": {
+    "focus": 0,
+    "mode": "flow",
+    "from": {
+     "icon": "monitor",
+     "label": "الشاشة"
+    },
+    "to": {
+     "icon": "gpu",
+     "label": "الكرت"
+    }
+   }
+  },
+  {
+   "el": "E03",
+   "start": 19.75,
+   "end": 19.95
+  },
+  {
+   "el": "E05",
+   "start": 19.95,
+   "end": 20.78,
+   "params": {
+    "plate": "وش تشغّل؟",
+    "slots": [
+     {
+      "icon": "gpu",
+      "label": "G-SYNC",
+      "at": 20.05
+     },
+     {
+      "icon": "gpu",
+      "label": "FreeSync",
+      "light": true,
+      "at": 20.3
+     },
+     {
+      "icon": "monitor",
+      "label": "V-Sync",
+      "at": 20.55
+     }
+    ]
+   }
+  },
+  {
+   "el": "E06",
+   "start": 20.78,
+   "end": 25.976,
+   "params": {
+    "slot": 0,
+    "enter": "zoom",
+    "name": "G-SYNC",
+    "name_at": 20.78,
+    "badges": [
+     {
+      "icon": "gpu",
+      "text": "كرت NVIDIA",
+      "at": 22.212
+     },
+     {
+      "icon": "monitor",
+      "text": "G-SYNC أو Compatible",
+      "at": 23.36
+     },
+     {
+      "icon": "check",
+      "text": "Control Panel",
+      "at": 24.84
+     }
+    ]
+   }
+  },
+  {
+   "el": "E06",
+   "start": 25.976,
+   "end": 31.86,
+   "params": {
+    "slot": 1,
+    "enter": "pan",
+    "name": "FreeSync",
+    "name_at": 26.54,
+    "badges": [
+     {
+      "icon": "gpu",
+      "text": "كرت AMD",
+      "at": 28.02
+     },
+     {
+      "icon": "monitor",
+      "text": "شاشة FreeSync",
+      "at": 29.24
+     },
+     {
+      "icon": "check",
+      "text": "الشاشة + AMD Software",
+      "at": 29.66
+     }
+    ]
+   }
+  },
+  {
+   "el": "E06",
+   "start": 31.86,
+   "end": 37.64,
+   "params": {
+    "slot": 2,
+    "enter": "whip",
+    "name": "V-Sync",
+    "name_at": 32.98,
+    "badges": [
+     {
+      "icon": "x",
+      "text": "ولا واحد؟",
+      "at": 33.96
+     },
+     {
+      "icon": "gamepad",
+      "text": "إعدادات اللعبة",
+      "at": 36.78
+     }
+    ]
+   }
+  },
+  {
+   "el": "E13",
+   "start": 37.64,
+   "end": 41.28,
+   "params": {
+    "top": "اكتب بالتعليقات",
+    "words": [
+     "G‑SYNC",
+     "FreeSync"
+    ],
+    "or": "ولا",
+    "word_times": [
+     38.14,
+     39.4
+    ]
+   }
+  },
+  {
+   "el": "E14",
+   "start": 41.28,
+   "params": {
+    "top": "عندك G-SYNC أو FreeSync؟",
+    "big": "**ON**",
+    "bottom": "ولا واحد؟ V-Sync",
+    "hero": "monitor"
+   },
+   "end": 43.057
+  }
+ ],
+ "sfx": [
+  {
+   "t": 2.179,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 2.78,
+   "name": "gs_bump1"
+  },
+  {
+   "t": 2.86,
+   "name": "gs_reflect2"
+  },
+  {
+   "t": 6.35,
+   "name": "gs_select_option11"
+  },
+  {
+   "t": 6.553,
+   "name": "gs_punch_gut"
+  },
+  {
+   "t": 8.025,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 8.67,
+   "name": "gs_charging2"
+  },
+  {
+   "t": 8.92,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 10.09,
+   "name": "gs_charging2"
+  },
+  {
+   "t": 10.34,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 11.93,
+   "name": "gs_charging2"
+  },
+  {
+   "t": 12.18,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 13.427,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 13.727,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 14.127,
+   "name": "gs_charging2"
+  },
+  {
+   "t": 16.457,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 16.757,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 17.157,
+   "name": "gs_charging2"
+  },
+  {
+   "t": 19.75,
+   "name": "gs_select_option11"
+  },
+  {
+   "t": 19.8,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 20.05,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 20.3,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 20.55,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 20.63,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 21.36,
+   "name": "gs_dropping_item"
+  },
+  {
+   "t": 22.212,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 23.36,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 24.84,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 25.826,
+   "name": "gs_swipe_grass2"
+  },
+  {
+   "t": 26.506,
+   "name": "gs_dropping_item"
+  },
+  {
+   "t": 28.02,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 29.24,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 29.66,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 31.71,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 32.26,
+   "name": "gs_dropping_item"
+  },
+  {
+   "t": 33.96,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 36.78,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 37.49,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 38.14,
+   "name": "gs_punch_gut"
+  },
+  {
+   "t": 39.4,
+   "name": "gs_punch_gut"
+  },
+  {
+   "t": 41.23,
+   "name": "gs_swipe2"
+  },
+  {
+   "t": 41.38,
+   "name": "gs_item_pickup4"
+  },
+  {
+   "t": 41.63,
+   "name": "gs_reflect2"
+  }
+ ]
+}

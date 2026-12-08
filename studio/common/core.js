@@ -48,7 +48,7 @@ export const lastStarted = (arr, t, key = "start") => { let r = null; for (const
 // ---------- نصوص ----------
 export const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 // تسلسل لاتيني/أرقام واحد. ما ينتهي بـ + عشان علامة الربط تبقى بين الكلمتين.
-const LTR_RUN = /([A-Za-z0-9À-ɏ][A-Za-z0-9À-ɏ+.,%/:#×\-–_' ]*[A-Za-z0-9À-ɏ%#)]|[A-Za-z0-9À-ɏ])/g;
+const LTR_RUN = /([A-Za-z0-9À-ɏ][A-Za-z0-9À-ɏ+.,%/:#×\-\u2011–_' ]*[A-Za-z0-9À-ɏ%#)]|[A-Za-z0-9À-ɏ])/g;
 export function isolateLTR(s) { return esc(s).replace(LTR_RUN, (m) => `<bdi dir="ltr" class="ltr">${m}</bdi>`); }
 /** **نص** = أزرق الشعار · !!نص!! = أحمر · ++نص++ = أخضر */
 export function rich(s) {

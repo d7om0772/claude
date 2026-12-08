@@ -186,6 +186,92 @@ function tmOpen(g, w, h, s) {   // مدير المهام ينفتح مباشرة
     [[c1, v1], [c2, v2]].forEach(([x, v]) => { g.fillStyle = "#EEF3FB"; K.rr(g, x, y - 9, W * 0.13, 18, 9); g.fill(); g.fillStyle = "#9CBDF0"; K.rr(g, x, y - 9, W * 0.13 * v, 18, 9); g.fill(); });
     g.restore(); });
   g.restore(); }
+// ---- مساعدات X01 (Alt + Tab و Win + Tab، 2026-12-09): كومة النوافذ + قائمة التنقل + Task view — أسماء نص وسطور رمادية فقط، بدون شعارات ولا صور ----
+const SW_ITEMS = ["المتصفح", "Excel", "Discord", "ملف 1", "الإعدادات"];
+function swThumb(g, x, y, tw, th, k) {   // مصغّر نافذة: شريط عنوان + سطور رمادية
+  g.fillStyle = "#fff"; K.rr(g, x, y, tw, th, 10); g.fill();
+  g.fillStyle = "#F1F5FC"; K.rr(g, x, y, tw, th * 0.17, 10); g.fill(); g.fillRect(x, y + th * 0.1, tw, th * 0.07);
+  g.fillStyle = ["#DCE5F5", "#D3E3FA", "#E3EAF5"][k % 3];
+  for (let i = 0; i < 3; i++) { K.rr(g, x + tw * 0.1, y + th * (0.32 + i * 0.2), tw * 0.8 * (0.95 - ((i + k) % 3) * 0.22), th * 0.09, th * 0.045); g.fill(); }
+}
+const swPop = (T, at, d = 0.25) => (at == null ? 1 : E.outBack(clamp((T - at) / d)));
+function pileScreen(g, w, h, s) {   // كومة نوافذ تنط وحدة ورا الثانية + مؤشر يدوّر على شريط المهام + شارة رقم
+  const T = (s.start ?? 0) + (s.p ?? 1) * (s.dur ?? 1); K.screenBg(g, w, h);
+  const items = s.items || ["المتصفح", "Excel", "Discord", "ملف 1", "الإعدادات", "Notes", "ملف 2"], pre = s.pre ?? 3, times = s.times || [];
+  items.forEach((n, i) => { const at = i < pre ? null : (times[i - pre] ?? (s.start ?? 0) + 0.15 * (i - pre + 1)); const q = at == null ? 1 : (T < at ? 0 : swPop(T, at)); if (q <= 0.01) return;
+    const x = w * (0.04 + 0.075 * i), y = h * (0.05 + 0.055 * i), ww = w * 0.46, hh = h * 0.46;
+    g.save(); g.translate(x + ww / 2, y + hh / 2); g.scale(q, q); g.translate(-(x + ww / 2), -(y + hh / 2)); K.windowBox(g, x, y, ww, hh, n, { lines: 3 }); g.restore(); });
+  K.taskbar(g, w, h);
+  const cx = w * (0.5 + 0.2 * Math.sin(T * 2.6) + 0.05 * Math.sin(T * 5.3)); K.cursor(g, cx, h * 0.935, h / 560);
+  if (s.badge && s.badge_at != null && T >= s.badge_at) { const b = swPop(T, s.badge_at); g.save(); g.translate(w * 0.86, h * 0.17); g.scale(b, b);
+    g.fillStyle = PAL.brand; g.beginPath(); g.arc(0, 0, h * 0.1, 0, 7); g.fill(); g.lineWidth = h * 0.012; g.strokeStyle = "#fff"; g.stroke();
+    K.text(g, String(s.badge), 0, h * 0.005, { size: h * 0.11, color: "#fff", font: K.FONT_EN, weight: 800 }); g.restore(); }
+}
+function switcherScreen(g, w, h, s) {   // قائمة Alt + Tab: صف مصغّرات + إطار تحديد يتحرك مع كل Tab/سهم، فك Alt، والإغلاق من ✕
+  const t0 = s.start ?? 0, T = t0 + (s.p ?? 1) * (s.dur ?? 1), items = s.items || SW_ITEMS, n = items.length;
+  const showAt = s.show_at ?? t0, relAt = s.release_at, clAt = s.close_at, ci = s.close_index ?? 3;
+  let sel = s.sel ?? 1; (s.times || []).forEach((tt) => { if (T >= tt) sel++; }); (s.back_times || []).forEach((tt) => { if (T >= tt) sel--; });
+  const gone = clAt != null ? clamp((T - clAt - 0.25) / 0.3) : 0;
+  sel = ((sel % n) + n) % n; if (gone > 0 && sel === ci) sel = (ci + 1) % n;
+  // الخلفية: سطح المكتب ونافذتين
+  K.screenBg(g, w, h); K.windowBox(g, w * 0.06, h * 0.08, w * 0.48, h * 0.5, items[0], { lines: 3 }); K.windowBox(g, w * 0.44, h * 0.18, w * 0.5, h * 0.52, items[2 % n], { lines: 3 }); K.taskbar(g, w, h);
+  const rel = relAt != null ? clamp((T - relAt) / 0.35) : 0, open = T < showAt ? 0 : swPop(T, showAt), a = Math.min(1, open) * (1 - rel);
+  const cw = w * 0.15, th = cw * 0.66, gap = w * 0.022, cy = h * 0.46, nn = lerp(n, n - 1, E.inOutCubic(gone));
+  const slotX = (idx, m) => w / 2 + (idx - (m - 1) / 2) * (cw + gap) - cw / 2;
+  const xs = items.map((_, i) => (clAt == null || i < ci ? slotX(i, nn) : i === ci ? slotX(i, n) : lerp(slotX(i, n), slotX(i - 1, n - 1), E.inOutCubic(gone))));
+  if (a > 0.01) {
+    g.save(); g.globalAlpha = a; g.fillStyle = "rgba(10,20,40,.35)"; g.fillRect(0, 0, w, h);
+    g.translate(w / 2, cy); g.scale(0.85 + 0.15 * open, 0.85 + 0.15 * open); g.translate(-w / 2, -cy);
+    const pw = nn * (cw + gap) + gap * 1.4, ph = th + h * 0.2;
+    g.save(); g.shadowColor = "rgba(10,20,40,.4)"; g.shadowBlur = 30; g.fillStyle = "rgba(29,44,72,.92)"; K.rr(g, w / 2 - pw / 2, cy - ph / 2, pw, ph, 22); g.fill(); g.restore();
+    items.forEach((nm, i) => { let sc = 1, flash = 0;
+      if (clAt != null && i === ci) { flash = T >= clAt && T < clAt + 0.3 ? 1 : 0; sc = 1 - E.inOutCubic(clamp((T - clAt - 0.25) / 0.25)); if (sc <= 0.02) return; }
+      const x = xs[i], y = cy - th / 2 + h * 0.035;
+      g.save(); g.translate(x + cw / 2, y + th / 2); g.scale(sc, sc); g.translate(-(x + cw / 2), -(y + th / 2));
+      if (i === sel && rel === 0) { const lt = Math.max(-9, ...[...(s.times || []), ...(s.back_times || []), showAt].filter((tt) => tt <= T)); const b = 1 + 0.06 * (1 - E.outCubic(clamp((T - lt) / 0.2)));
+        g.save(); g.translate(x + cw / 2, y + th / 2 - h * 0.02); g.scale(b, b); g.translate(-(x + cw / 2), -(y + th / 2 - h * 0.02));
+        g.fillStyle = "rgba(143,186,240,.28)"; K.rr(g, x - 12, y - h * 0.075, cw + 24, th + h * 0.075 + 12, 16); g.fill(); g.strokeStyle = PAL.lightBlue; g.lineWidth = 7; g.stroke(); g.restore(); }
+      K.text(g, nm, x + cw / 2, y - h * 0.04, { size: h * 0.05, color: "#fff", weight: 700 });
+      swThumb(g, x, y, cw, th, i);
+      if (flash) { g.fillStyle = "rgba(255,51,71,.45)"; K.rr(g, x, y, cw, th, 10); g.fill(); }
+      if (clAt != null && i === ci) { g.fillStyle = flash ? PAL.problem : "#3B4C6B"; g.beginPath(); g.arc(x + cw - 4, y - 4, h * 0.03, 0, 7); g.fill(); K.text(g, "×", x + cw - 4, y - 3, { size: h * 0.045, color: "#fff", font: K.FONT_EN, weight: 700 }); }
+      g.restore(); });
+    if (clAt != null && T < clAt + 0.5) { const q = E.inOutCubic(clamp((T - clAt + 0.6) / 0.6)), tx = slotX(ci, n) + cw - 4, ty = cy - th / 2 + h * 0.035 - 4;
+      K.cursor(g, lerp(w * 0.62, tx, q), lerp(h * 0.82, ty, q), h / 520);
+      if (T >= clAt && T < clAt + 0.25) { g.strokeStyle = `rgba(255,255,255,${1 - (T - clAt) / 0.25})`; g.lineWidth = 5; g.beginPath(); g.arc(tx, ty, h * 0.04 + (T - clAt) * h * 0.2, 0, 7); g.stroke(); } }
+    g.restore(); }
+  if (rel > 0) { const q = E.outCubic(rel), x0 = xs[sel], y0 = cy - th / 2 + h * 0.035;
+    K.windowBox(g, lerp(x0, w * 0.08, q), lerp(y0, h * 0.07, q), lerp(cw, w * 0.84, q), lerp(th, h * 0.78, q), items[sel], { lines: 5, glow: 1 - clamp((T - relAt - 0.35) / 0.7) }); }
+}
+function taskviewScreen(g, w, h, s) {   // Task view: شبكة النوافذ + شريط سطوح المكتب + المؤشر يختار نافذة وتكبر قدامك
+  const t0 = s.start ?? 0, T = t0 + (s.p ?? 1) * (s.dur ?? 1), items = s.items || ["المتصفح", "Excel", "Discord", "الإعدادات"];
+  const showAt = s.show_at ?? t0, deskAt = s.desk_at, pickAt = s.pick_at, pi = s.pick_index ?? 1;
+  K.screenBg(g, w, h);
+  const rel = pickAt != null ? clamp((T - pickAt - 0.1) / 0.35) : 0, a = 1 - rel;
+  const cw = w * 0.3, th = h * 0.22, gx = w * 0.05, gy = h * 0.1;
+  const pos = items.map((_, i) => ({ x: w / 2 + (i % 2 === 0 ? -cw - gx / 2 : gx / 2), y: h * 0.1 + Math.floor(i / 2) * (th + gy) }));
+  g.save(); g.globalAlpha = a; g.fillStyle = "rgba(10,20,40,.5)"; g.fillRect(0, 0, w, h);
+  items.forEach((nm, i) => { const at = showAt + 0.08 * i, q = T < at ? 0 : swPop(T, at); if (q <= 0.01 || (rel > 0 && i === pi)) return; const P = pos[i];
+    g.save(); g.translate(P.x + cw / 2, P.y + th / 2); g.scale(q, q); g.translate(-(P.x + cw / 2), -(P.y + th / 2));
+    K.text(g, nm, P.x + cw / 2, P.y - h * 0.035, { size: h * 0.045, color: "#fff", weight: 700 }); swThumb(g, P.x, P.y, cw, th, i);
+    const hov = pickAt != null && i === pi && T >= pickAt - 0.25; if (hov) { g.strokeStyle = PAL.lightBlue; g.lineWidth = 7; K.rr(g, P.x - 6, P.y - 6, cw + 12, th + 12, 14); g.stroke(); }
+    g.restore(); });
+  if (deskAt != null && T >= deskAt) { const b = swPop(T, deskAt, 0.3), sy = h * 0.71, sh = h * 0.15, dw = w * 0.2;
+    g.save(); g.translate(w / 2, sy + sh / 2); g.scale(b, b); g.translate(-w / 2, -(sy + sh / 2));
+    g.fillStyle = "rgba(255,255,255,.16)"; K.rr(g, w * 0.12, sy - h * 0.02, w * 0.76, sh + h * 0.04, 18); g.fill();
+    (s.desktops || ["Desktop 1", "Desktop 2"]).forEach((dn, i) => { const x = w * 0.16 + i * (dw + w * 0.04);
+      g.save(); g.beginPath(); K.rr(g, x, sy, dw, sh * 0.7, 10); g.clip(); g.translate(x, sy); g.scale(dw / w, sh * 0.7 / h); K.screenBg(g, w, h, { petals: false }); g.restore();
+      if (i === 0) { g.strokeStyle = PAL.lightBlue; g.lineWidth = 5; K.rr(g, x - 3, sy - 3, dw + 6, sh * 0.7 + 6, 12); g.stroke(); }
+      K.text(g, dn, x + dw / 2, sy + sh * 0.88, { size: h * 0.036, color: "#fff", weight: 600 }); });
+    const nx = w * 0.16 + 2 * (dw + w * 0.04); g.strokeStyle = "rgba(255,255,255,.7)"; g.lineWidth = 3; g.setLineDash([10, 8]); K.rr(g, nx, sy, dw * 0.8, sh * 0.7, 10); g.stroke(); g.setLineDash([]);
+    K.text(g, "+", nx + dw * 0.4, sy + sh * 0.35, { size: h * 0.08, color: "#fff", font: K.FONT_EN, weight: 600 }); g.restore(); }
+  if (pickAt != null && T < pickAt + 0.2) { const P = pos[pi], q = E.inOutCubic(clamp((T - pickAt + 0.6) / 0.6)), tx = P.x + cw * 0.55, ty = P.y + th * 0.55;
+    K.cursor(g, lerp(w * 0.72, tx, q), lerp(h * 0.9, ty, q), h / 520);
+    if (T >= pickAt) { g.strokeStyle = `rgba(255,255,255,${1 - (T - pickAt) / 0.2})`; g.lineWidth = 5; g.beginPath(); g.arc(tx, ty, h * 0.03 + (T - pickAt) * h * 0.25, 0, 7); g.stroke(); } }
+  g.restore(); K.taskbar(g, w, h);
+  if (rel > 0) { const q = E.outCubic(rel), P = pos[pi];
+    K.windowBox(g, lerp(P.x, w * 0.08, q), lerp(P.y, h * 0.07, q), lerp(cw, w * 0.84, q), lerp(th, h * 0.78, q), items[pi], { lines: 5, glow: 1 - clamp((T - pickAt - 0.45) / 0.7) }); }
+}
 function demo(ctx) {
   return (g, w, h, s) => {
     const p = s.p ?? 1, m = s.mode || "desktop";
@@ -324,6 +410,9 @@ function demo(ctx) {
     if (m === "cliphist") return cliphist(g, w, h, s);
     if (m === "doc") return docScreen(g, w, h, s);
     if (m === "secscreen") return secScreen(g, w, h, s);
+    if (m === "pile") return pileScreen(g, w, h, s);
+    if (m === "switcher") return switcherScreen(g, w, h, s);
+    if (m === "taskview") return taskviewScreen(g, w, h, s);
     if (m === "secmini") return secMini(g, w, h, s);
     if (m === "steps") return stepsScreen(g, w, h, s);
     if (m === "tmopen") return tmOpen(g, w, h, s);

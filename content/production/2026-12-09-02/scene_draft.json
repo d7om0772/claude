@@ -1,0 +1,320 @@
+{
+ "id": "2026-12-09-02",
+ "series": "shortcuts",
+ "style": "13_mini_desk_diorama",
+ "camera": {
+  "variant": 0
+ },
+ "header": {
+  "label": "اختصارات ويندوز",
+  "dots": 3
+ },
+ "hook": {
+  "title": {
+   "main": "تنقّل **بزرين** بس",
+   "desc": "Alt + Tab",
+   "desc_at": "w5"
+  }
+ },
+ "events": [
+  {
+   "el": "X01",
+   "start": 0,
+   "end": "w7",
+   "params": {
+    "mode": "pile",
+    "screen": "left",
+    "cam": "main",
+    "pre": 3,
+    "times": [
+     "w1",
+     "w2",
+     "w3",
+     "w4"
+    ],
+    "badge": "10",
+    "badge_at": -1
+   }
+  },
+  {
+   "el": "E04",
+   "start": "w5",
+   "end": "w7",
+   "params": {
+    "keys": [
+     "Alt",
+     "Tab"
+    ],
+    "key_times": [
+     "w5",
+     "w6"
+    ]
+   }
+  },
+  {
+   "el": "E03",
+   "start": "w7",
+   "end": "w17",
+   "params": {
+    "index": 1,
+    "label": "الاختصار الأول",
+    "keys": [
+     "Alt",
+     "Tab"
+    ],
+    "key_times": [
+     "w8",
+     "w10"
+    ],
+    "desc": "صور كل البرامج المفتوحة",
+    "desc_at": "w13",
+    "cam": "main"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w11",
+   "end": "w17",
+   "params": {
+    "mode": "switcher",
+    "screen": "left",
+    "show_at": "w13",
+    "sel": 1,
+    "cam": "left"
+   }
+  },
+  {
+   "el": "T",
+   "start": "w17",
+   "end": "w26",
+   "params": {
+    "main": "خلّك ماسك **Alt**",
+    "desc": "وكل Tab للي بعده",
+    "desc_at": "w21",
+    "cam": "main"
+   }
+  },
+  {
+   "el": "E04",
+   "start": "w17",
+   "end": 13.5,
+   "params": {
+    "keys": [
+     "Alt"
+    ],
+    "key_times": [
+     "w18"
+    ]
+   }
+  },
+  {
+   "el": "E04",
+   "start": 10.38,
+   "end": 10.62,
+   "params": {
+    "keys": [
+     "Tab"
+    ],
+    "key_times": [
+     10.38
+    ]
+   }
+  },
+  {
+   "el": "E04",
+   "start": 11.12,
+   "end": 11.36,
+   "params": {
+    "keys": [
+     "Tab"
+    ],
+    "key_times": [
+     11.12
+    ]
+   }
+  },
+  {
+   "el": "E04",
+   "start": 12.0,
+   "end": 12.24,
+   "params": {
+    "keys": [
+     "Tab"
+    ],
+    "key_times": [
+     12.0
+    ]
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w17",
+   "end": "w26",
+   "params": {
+    "mode": "switcher",
+    "screen": "left",
+    "show_at": -1,
+    "sel": 1,
+    "times": [
+     10.38,
+     11.12,
+     12.0
+    ]
+   }
+  },
+  {
+   "el": "T",
+   "start": "w26",
+   "end": "w34",
+   "params": {
+    "main": "فكّيت **Alt**؟",
+    "desc": "البرنامج يطلع قدامك",
+    "desc_at": "w32",
+    "cam": "left"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w26",
+   "end": "w34",
+   "params": {
+    "mode": "switcher",
+    "screen": "left",
+    "show_at": -1,
+    "sel": 4,
+    "release_at": 13.54
+   }
+  },
+  {
+   "el": "T",
+   "start": "w34",
+   "end": "w45",
+   "params": {
+    "main": "تقفل من **نفس القائمة**",
+    "desc": "زر الإغلاق فوق الصورة",
+    "desc_at": "w42",
+    "cam": "left"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w34",
+   "end": "w45",
+   "params": {
+    "mode": "switcher",
+    "screen": "left",
+    "show_at": "w35",
+    "sel": 1,
+    "close_at": 19.54,
+    "close_index": 3
+   }
+  },
+  {
+   "el": "E03",
+   "start": "w45",
+   "end": "w54",
+   "params": {
+    "index": 2,
+    "label": "الاختصار الثاني",
+    "keys": [
+     "Ctrl",
+     "Alt",
+     "Tab"
+    ],
+    "key_times": [
+     "w49",
+     "w51",
+     "w53"
+    ],
+    "desc": "وتنقّل بالأسهم",
+    "desc_at": "w47",
+    "cam": "main"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w45",
+   "end": "w54",
+   "params": {
+    "mode": "switcher",
+    "screen": "left",
+    "items": [
+     "المتصفح",
+     "Excel",
+     "Discord",
+     "الإعدادات"
+    ],
+    "show_at": "w46",
+    "sel": 0,
+    "times": [
+     "w47",
+     22.55
+    ],
+    "back_times": [
+     23.05
+    ]
+   }
+  },
+  {
+   "el": "E03",
+   "start": "w54",
+   "end": "w72",
+   "params": {
+    "index": 3,
+    "label": "الاختصار الثالث",
+    "keys": [
+     "Win",
+     "Tab"
+    ],
+    "key_times": [
+     "w55",
+     "w57"
+    ],
+    "desc": "يفتح Task view",
+    "desc_at": "w59",
+    "cam": "main"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w59",
+   "end": "w61",
+   "params": {
+    "mode": "text",
+    "screen": "left",
+    "text": "Task view",
+    "size": 0.16,
+    "cam": "left"
+   }
+  },
+  {
+   "el": "X01",
+   "start": "w61",
+   "end": "w72",
+   "params": {
+    "mode": "taskview",
+    "screen": "left",
+    "items": [
+     "المتصفح",
+     "Excel",
+     "Discord",
+     "الإعدادات"
+    ],
+    "show_at": "w61",
+    "desk_at": 30.2,
+    "pick_at": "w70",
+    "pick_index": 1
+   }
+  },
+  {
+   "el": "E16",
+   "start": "w72",
+   "end": "w82.end",
+   "params": {
+    "title": "تستخدم أي واحد؟",
+    "desc": "اكتبها بالتعليقات: Alt + Tab ولا Win + Tab"
+   }
+  }
+ ],
+ "auto_sfx": true
+}

@@ -1,0 +1,247 @@
+{
+ "id": "2026-12-09-01",
+ "series": "tech-news",
+ "style": "16_quick_explainer",
+ "camera": {
+  "variant": 1
+ },
+ "hero": "monitor",
+ "keywords": [
+  "V-Sync"
+ ],
+ "events": [
+  {
+   "el": "E01",
+   "start": 0,
+   "end": "w4",
+   "params": {
+    "text": "V-Sync مو دايماً",
+    "big": "**الحل**",
+    "big_at": "w3"
+   }
+  },
+  {
+   "el": "E02",
+   "start": "w4",
+   "end": "w12",
+   "params": {
+    "hero": "monitor",
+    "stamp": "تمزّق",
+    "stamp_at": "w5",
+    "tag": "Tearing",
+    "tag_at": "w6",
+    "sub": "بس ممكن تأخير وتقطيع",
+    "sub_at": "w10"
+   }
+  },
+  {
+   "el": "E03",
+   "start": 6.35,
+   "end": 6.55
+  },
+  {
+   "el": "E04",
+   "start": "w12",
+   "end": "w15",
+   "params": {
+    "text": "وليش تتمزّق الصورة؟"
+   }
+  },
+  {
+   "el": "E09",
+   "start": "w15",
+   "end": "w26",
+   "params": {
+    "center": "Tearing",
+    "sub": "حسب Intel",
+    "sub_at": "w23",
+    "slots_at": "w16",
+    "factors": [
+     {
+      "icon": "gpu",
+      "text": "فريمات الكرت",
+      "at": "w17"
+     },
+     {
+      "icon": "monitor",
+      "text": "تحديث الشاشة",
+      "at": "w21"
+     },
+     {
+      "icon": "x",
+      "text": "ما تطابقوا",
+      "at": "w24"
+     }
+    ]
+   }
+  },
+  {
+   "el": "E10",
+   "start": "w26",
+   "end": "w32",
+   "params": {
+    "focus": 0,
+    "mode": "flow",
+    "from": {
+     "icon": "gpu",
+     "label": "اللعبة"
+    },
+    "to": {
+     "icon": "monitor",
+     "label": "الشاشة"
+    }
+   }
+  },
+  {
+   "el": "E10",
+   "start": "w32",
+   "end": 19.95,
+   "params": {
+    "focus": 0,
+    "mode": "flow",
+    "from": {
+     "icon": "monitor",
+     "label": "الشاشة"
+    },
+    "to": {
+     "icon": "gpu",
+     "label": "الكرت"
+    }
+   }
+  },
+  {
+   "el": "E03",
+   "start": 19.75,
+   "end": 19.95
+  },
+  {
+   "el": "E05",
+   "start": 19.95,
+   "end": "w40",
+   "params": {
+    "plate": "وش تشغّل؟",
+    "slots": [
+     {
+      "icon": "gpu",
+      "label": "G-SYNC",
+      "at": 20.05
+     },
+     {
+      "icon": "gpu",
+      "label": "FreeSync",
+      "light": true,
+      "at": 20.3
+     },
+     {
+      "icon": "monitor",
+      "label": "V-Sync",
+      "at": 20.55
+     }
+    ]
+   }
+  },
+  {
+   "el": "E06",
+   "start": "w40",
+   "end": "w49",
+   "params": {
+    "slot": 0,
+    "enter": "zoom",
+    "name": "G-SYNC",
+    "name_at": "w40",
+    "badges": [
+     {
+      "icon": "gpu",
+      "text": "كرت NVIDIA",
+      "at": "w42"
+     },
+     {
+      "icon": "monitor",
+      "text": "G-SYNC أو Compatible",
+      "at": "w44"
+     },
+     {
+      "icon": "check",
+      "text": "Control Panel",
+      "at": "w47"
+     }
+    ]
+   }
+  },
+  {
+   "el": "E06",
+   "start": "w49",
+   "end": "w61",
+   "params": {
+    "slot": 1,
+    "enter": "pan",
+    "name": "FreeSync",
+    "name_at": "w50",
+    "badges": [
+     {
+      "icon": "gpu",
+      "text": "كرت AMD",
+      "at": "w52"
+     },
+     {
+      "icon": "monitor",
+      "text": "شاشة FreeSync",
+      "at": "w54"
+     },
+     {
+      "icon": "check",
+      "text": "الشاشة + AMD Software",
+      "at": "w55"
+     }
+    ]
+   }
+  },
+  {
+   "el": "E06",
+   "start": "w61",
+   "end": "w73",
+   "params": {
+    "slot": 2,
+    "enter": "whip",
+    "name": "V-Sync",
+    "name_at": "w62",
+    "badges": [
+     {
+      "icon": "x",
+      "text": "ولا واحد؟",
+      "at": "w65"
+     },
+     {
+      "icon": "gamepad",
+      "text": "إعدادات اللعبة",
+      "at": "w71"
+     }
+    ]
+   }
+  },
+  {
+   "el": "E13",
+   "start": "w73",
+   "end": "w80",
+   "params": {
+    "top": "اكتب بالتعليقات",
+    "words": [
+     "G‑SYNC",
+     "FreeSync"
+    ],
+    "or": "ولا"
+   }
+  },
+  {
+   "el": "E14",
+   "start": "w80",
+   "params": {
+    "top": "عندك G-SYNC أو FreeSync؟",
+    "big": "**ON**",
+    "bottom": "ولا واحد؟ V-Sync",
+    "hero": "monitor"
+   }
+  }
+ ],
+ "auto_sfx": true
+}

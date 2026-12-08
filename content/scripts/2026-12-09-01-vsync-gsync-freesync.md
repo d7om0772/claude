@@ -26,7 +26,6 @@ V-Sync يربط اللعبة بسرعة الشاشة، و G-SYNC و FreeSync ي�
 الثاني: FreeSync، لكرت AMD وشاشة تدعمه، فعّله من الشاشة و AMD Software.
 الثالث: ما عندك ولا واحد والصورة تتمزّق؟ شغّل V-Sync من إعدادات اللعبة.
 شاشتك فيها G-SYNC ولا FreeSync؟ اكتبها بالتعليقات.
-ونصيحة AMD: فريماتك فوق تحديث شاشتك؟ شغّل V-Sync مع FreeSync، أو حدّد الفريمات.
 تابع تيربو للجاي.
 
 ## نص التعليق الصوتي
@@ -39,7 +38,6 @@ V-Sync يربط اللعبة بسرعة الشاشة، و G-Sync و FreeSync ي�
 الثاني: FreeSync، لكرت AMD وشاشة تدعمه، فعّله من الشاشة و AMD Software.
 الثالث: ما عندك ولا واحد والصورة تتمزّق؟ شغّل V-Sync من إعدادات اللعبة.
 شاشتك فيها G-Sync ولا FreeSync؟ اكتبها بالتعليقات.
-ونصيحة AMD: فريماتك فوق تحديث شاشتك؟ شغّل V-Sync مع FreeSync، أو حدّد الفريمات.
 تابع تيربو للجاي.
 
 > 11 جملة في النسختين بنفس الترتيب والترقيم. نص التعليق ≈ 96 كلمة (الواو المنفصلة كلمة) ← ≈ 43.6ث على 2.2 كلمة/ث + وقفة الجسر 0.35ث + الحلقة 0.85ث ≈ 44.8ث (ضمن 30–45، على الحد — شوف "الطول" تحت).
@@ -58,7 +56,7 @@ V-Sync يربط اللعبة بسرعة الشاشة، و G-Sync و FreeSync ي�
 | 6 | الأول: G-SYNC، لكرت NVIDIA وشاشة تدعمه، من NVIDIA Control Panel. | NVIDIA Control Panel Help: "G-SYNC requires a G-SYNC or G-SYNC Compatible display." · Requirements: "For G-SYNC capable displays: NVIDIA GeForce GTX 650 Ti BOOST or higher GPU" و"For G-SYNC Compatible displays: NVIDIA Pascal-class GPUs or later" · Steps: "Enable G-SYNC (NVIDIA Control Panel Display->Set up G-SYNC page)." · وصفحة G-SYNC Monitors: G-SYNC Compatible "Doesn't use NVIDIA processors but is validated by NVIDIA to deliver a good, basic variable refresh rate (VRR) experience for tear-free, stutter-free gaming." ("شاشة تدعمه" = G-SYNC أو G-SYNC Compatible) | رابط #5 (NVIDIA Help) · https://www.nvidia.com/en-us/geforce/products/g-sync-monitors/ | 2026-12-09 |
 | 7 | الثاني: FreeSync، لكرت AMD وشاشة تدعمه، فعّله من الشاشة و AMD Software. | AMD FreeSync (Footnotes): "AMD FreeSync/FreeSync Premium/FreeSync Premium Pro technology requires AMD Radeon graphics and a display certified by AMD." · FAQ (recommended settings): "Make sure you enable AMD FreeSync technology in your display's settings." + "You can check the status of AMD FreeSync technology and enable/disable it through your graphics software, like AMD Software: Adrenalin Edition™ under the Gaming/Display tab." | رابط #2 (FreeSync) | 2026-12-09 |
 | 8 | الثالث: ما عندك ولا واحد والصورة تتمزّق؟ شغّل V-Sync من إعدادات اللعبة. | Intel Support: "You can enable or disable the option for VSync in the game or application if the option is supported." + "When VSync is on, you get perfectly aligned frames with no glitching." | رابط #1 | 2026-12-09 |
-| 9 | ونصيحة AMD: فريماتك فوق تحديث شاشتك؟ شغّل V-Sync مع FreeSync، أو حدّد الفريمات. | AMD FreeSync FAQ — "What are the AMD FreeSync recommended settings?": "If your game FPS is regularly exceeding your display's refresh rate, you can turn on V-Sync or cap your framerate for the best tear-free visual experience." | رابط #2 (FreeSync) | 2026-12-09 |
+| 9 | (محذوف من الفيديو — خطة الطول 2026-12-09) ونصيحة AMD: فريماتك فوق تحديث شاشتك؟ شغّل V-Sync مع FreeSync، أو حدّد الفريمات. | AMD FreeSync FAQ — "What are the AMD FreeSync recommended settings?": "If your game FPS is regularly exceeding your display's refresh rate, you can turn on V-Sync or cap your framerate for the best tear-free visual experience." | رابط #2 (FreeSync) | 2026-12-09 |
 
 **ملاحظات البحث:**
 - كل الصفحات فتحتها بنفسي (curl + تحويل لنص + بحث حرفي عن كل اقتباس فوق)، إلا صفحة Intel (ترجّع 403 لـ curl) فتحتها بـ WebFetch وأخذت الاقتباسات حرفياً.
@@ -115,3 +113,6 @@ V-Sync يمنع تمزّق الصورة، بس ممكن يزيد التأخير.
 | 6 | السياسة (مجال، موسيقى، ذوات أرواح، شعارات، هوك صادق، قالب tech-news شرح سريع) | ✅ | الهوك يتجاوب عليه (G-SYNC/FreeSync أول، V-Sync بديل)؛ المرئيات جماد وبدون شعارات |
 | 7 | التكرار | ✅ | لا منشور سابق عن V-Sync/G-SYNC/FreeSync |
 ملاحظة غير مانعة: الطول المتوقع ≈ 44.8ث على حد 45؛ خطة الاختصار في قسم "الطول" جاهزة لو زاد.
+
+## الإنتاج — 2026-12-09
+- **الطول:** صوت Gemini (HUMAIN رصيده خالص، 402) طلع 49.4ث فوق حد 45ث، فطبّقت خطة الاختصار: حذف الجملة 10 (نصيحة AMD) من الكابشن والتعليق، وادعاء 9 ما عاد مستخدم. E14 صار على الجملة الأخيرة بـ `big: "**G-SYNC · FreeSync**"`.

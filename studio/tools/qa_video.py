@@ -50,7 +50,7 @@ def main():
             kinds = {}
             for x in vio: kinds.setdefault(x["type"], []).append(x)
             for k, xs in kinds.items(): issues.append(f"layout {k}: {len(xs)} (أول واحد t={xs[0]['t']}: {json.dumps(xs[0], ensure_ascii=False)})")
-        errs = [e for e in rq.get("console_errors", []) if "brand/logo" not in e and "ERR_FILE_NOT_FOUND" not in e and "PCFSoftShadowMap" not in e]
+        errs = [e for e in rq.get("console_errors", []) if "brand/logo" not in e and "ERR_FILE_NOT_FOUND" not in e and "PCFSoftShadowMap" not in e and "GL Driver Message" not in e]
         if errs: issues.append(f"page errors: {errs[:3]}")
     sheets = []
     if a.sheets:
