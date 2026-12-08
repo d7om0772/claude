@@ -2,6 +2,11 @@
 
 > كل تعديل على النظام (وكلاء، مهام، قوالب، إعدادات، تقويم) يتسجل هنا: التاريخ، وش تغيّر، وليش. الأحدث فوق.
 
+## 2026-12-08 — تجربة قالب tech-news بـ Remotion (بطلب صاحب الحساب، للمقارنة فقط)
+- **جديد:** `studio/remotion/`، قالب tech-news (حزمة 16) مبني بـ Remotion 4.0.549 على مهارات Remotion الرسمية. يقرأ نفس `scene.json` حق خط الإنتاج، ويستخدم نفس الرسومات (`icons.js`) والستايل والخطوط. فيه كل عناصر الحزمة (E01–E16 وX01). التشغيل في `studio/remotion/README.md`.
+- **الاختبار:** أعدنا فيديو اليوم 2026-12-08-01 بنفس البيانات والصوت. طلع نفسه تقريباً بالبكسل، والرندر أسرع (62ث مقابل 113ث بـ 3 عمّال)، و`qa_video.py` بدون ملاحظات، والحلقة سليمة.
+- **ما تغيّر خط الإنتاج:** `produce.py` والمهام المجدولة على `studio/tech-news` زي ما هي. **النواقص** قبل ما يصير رسمي: فحص المناطق الآمنة أثناء الرندر، والغلاف، وخيار في `produce.py`، والتثبيت في `bootstrap.sh`.
+
 ## 2026-12-08 — تنزيل مهارات Remotion الرسمية (بطلب صاحب الحساب)
 - **جديد:** `.claude/skills/` فيها مهارات Remotion الرسمية كاملة من `github.com/remotion-dev/skills` (الإصدار 4.0.549، commit `95b307d`، 14 مهارة): `remotion-best-practices` (الموجّه لكل الباقي) · `remotion-create` · `remotion-markup` (فيها `arabic-text.md` و`sfx.md` و`3d.md`) · `remotion-captions` · `remotion-render` · `remotion-studio` · `remotion-docs` · `remotion-elements` · `remotion-interactivity` · `remotion-maps` · `remotion-multimedia` · `remotion-saas` · `remotion-upgrade` · `remotion-license`. نُسخت كما هي بدون تعديل (نفس اللي يسويه `npx skills add remotion-dev/skills`).
 - **الاستخدام:** أي جلسة على المستودع تشوفها تلقائياً وتستدعيها بأداة Skill (مثل `/remotion-best-practices`). مع موصل `remotion-docs` الموجود في `.mcp.json`.

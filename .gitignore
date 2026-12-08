@@ -27,3 +27,8 @@ __pycache__/
 studio/sfx/*.src
 studio/sfx/*.tmp.wav
 studio/sfx/*.fix.wav
+
+# تجربة Remotion (studio/remotion): الأصول والـ props والرندر تتولد بـ prepare.sh
+studio/remotion/public/
+studio/remotion/props/
+studio/remotion/out/

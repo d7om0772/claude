@@ -10,6 +10,7 @@ studio/
   sfx/               مؤثرات مولّدة بالكود + manifest.json + LICENSES.md
   vendor/            three.js 0.186 (نسخة ثابتة) · fonts/ Baloo Bhaijaan 2 + Inter (OFL)
   render.cjs         الرندر: Playwright فريم فريم → ffmpeg
+  remotion/          تجربة: قالب tech-news بـ Remotion (React) على نفس scene.json. مو داخل خط الإنتاج: README.md فيه المقارنة
   tools/             voice_pipeline · transcribe · caption_align · scene_build · audio_mix · qa_video · snap · pexels · cloudinary_upload · selftest
 ```
 
