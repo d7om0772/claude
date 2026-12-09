@@ -53,7 +53,11 @@
 | 2026-12-07 | 08:31 | 2026-12-07-01 (IG) | - | الرام مو دايماً الحل | 0ddb3087-7f3f-4036-9642-aa571ae888a6 | منشور | https://www.instagram.com/reel/DgoruzwBP7r/ |
 | 2026-12-07 | 17:14 | 2026-12-07-02 | - | المساحة ما تكفي؟ | aaddaae9-ce76-4bc3-849f-d8d592705e34 | منشور | https://www.tiktok.com/@torbo/video/7716565174571797768 |
 | 2026-12-07 | 17:14 | 2026-12-07-02 (IG) | - | المساحة ما تكفي؟ | d22cba36-0a4f-4889-8a06-da265a78ef9a | منشور | https://www.instagram.com/reel/DgpnpVfB0FI/ |
-| 2026-12-08 | 08:19 | 2026-12-08-01 | - | DLSS و FSR | 795d90f7-fb0d-4ea1-a78e-53bce3dbee1c | مجدول |  |
-| 2026-12-08 | 08:19 | 2026-12-08-01 (IG) | - | DLSS و FSR | deadc384-70b2-4526-b670-ca67ed406b8f | مجدول |  |
-| 2026-12-08 | 18:51 | 2026-12-08-02 | - | Win + Shift + الأسهم | b1549ec5-3242-4baa-a525-9f44b7731366 | مجدول |  |
-| 2026-12-08 | 18:51 | 2026-12-08-02 (IG) | - | Win + Shift + الأسهم | 22c3c2e7-eb57-44d7-92d1-da96e1df22bf | مجدول |  |
+| 2026-12-08 | 08:19 | 2026-12-08-01 | - | DLSS و FSR | 795d90f7-fb0d-4ea1-a78e-53bce3dbee1c | منشور | https://www.tiktok.com/@torbo/video/7716798395305692437 |
+| 2026-12-08 | 08:19 | 2026-12-08-01 (IG) | - | DLSS و FSR | deadc384-70b2-4526-b670-ca67ed406b8f | منشور | https://www.instagram.com/reel/DgrPKtmAaKv/ |
+| 2026-12-08 | 18:51 | 2026-12-08-02 | - | Win + Shift + الأسهم | b1549ec5-3242-4baa-a525-9f44b7731366 | منشور | https://www.tiktok.com/@torbo/video/7716961257126890773 |
+| 2026-12-08 | 18:51 | 2026-12-08-02 (IG) | - | Win + Shift + الأسهم | 22c3c2e7-eb57-44d7-92d1-da96e1df22bf | منشور | https://www.instagram.com/reel/DgsXevJBYFU/ |
+| 2026-12-09 | 08:47 | 2026-12-09-01 | - | V-Sync و G-Sync و FreeSync | 05762580-78a9-4676-b207-eb9fc212a5ff | مجدول |  |
+| 2026-12-09 | 08:47 | 2026-12-09-01 (IG) | - | V-Sync و G-Sync و FreeSync | 4c9791aa-c69b-43db-bf8b-77f9e97ae24a | مجدول |  |
+| 2026-12-09 | 17:51 | 2026-12-09-02 | - | Alt + Tab و Win + Tab | 941e7fc6-6357-4470-8b2f-bdd450d71b9c | مجدول |  |
+| 2026-12-09 | 17:51 | 2026-12-09-02 (IG) | - | Alt + Tab و Win + Tab | 25e3b047-4b69-4494-b438-64bb51642c34 | مجدول |  |
