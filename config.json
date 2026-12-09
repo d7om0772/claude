@@ -229,5 +229,11 @@
     "buffer_days": 3,
     "use_apify": false,
     "use_apify_note": "2026-12-09: أداة Apify (xtdata--tiktok-scraper) وقّفت مهمة write 8/12 على طلب موافقة يدوية مع وجود الإذن الصريح. في التشغيلات المجدولة المفكر بدون Apify (WebSearch + البنك + السجل). البحث في تيك توك يسويه المدير لما يطلبه صاحب الحساب، ويحطه في content/ideas/research/."
+  },
+  "system_paused": {
+    "paused": true,
+    "since": "2026-12-09 19:33 (الرياض)",
+    "by": "صاحب الحساب",
+    "note": "أوقف النظام بالكامل، ولا يرجع إلا لما يقول صاحب الحساب. المهام الأربع معطّلة (enabled=false) في schedules/README.md."
   }
 }
