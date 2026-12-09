@@ -225,6 +225,9 @@
       "shortcuts",
       "troubleshooting",
       "tech-news"
-    ]
+    ],
+    "buffer_days": 3,
+    "use_apify": false,
+    "use_apify_note": "2026-12-09: أداة Apify (xtdata--tiktok-scraper) وقّفت مهمة write 8/12 على طلب موافقة يدوية مع وجود الإذن الصريح. في التشغيلات المجدولة المفكر بدون Apify (WebSearch + البنك + السجل). البحث في تيك توك يسويه المدير لما يطلبه صاحب الحساب، ويحطه في content/ideas/research/."
   }
 }

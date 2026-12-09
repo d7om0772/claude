@@ -7,13 +7,13 @@
 ## الخطوات
 ### ١. المفكر
 شغّل `thinker` بأداة Agent. البرومبت (كامل وقصير):
-> تاريخ اليوم <اليوم>. نفّذ ملفك `.claude/agents/thinker.md`: `python3 scripts/thinker_plan.py`، ثم البيانات (Apify تيك توك لو `refresh_research`، وإلا آخر بحث + البنك)، ثم فكرة جديدة لكل موعد بكرة تمر على `brand/policy.md` بند بند، والقالب المناسب، و`ideas.py dup`، ثم التسليم في التقويم. لا تقرأ CLAUDE.md كامل، ورجّع ملخص ≤ 5 أسطر.
+> تاريخ اليوم <اليوم>. نفّذ ملفك `.claude/agents/thinker.md`: `python3 scripts/thinker_plan.py`، ثم البيانات (البنك + آخر بحث + WebSearch؛ Apify موقوف)، ثم فكرة جديدة لكل موعد `add`/`rethink` في الأيام الثلاثة الجاية تمر على `brand/policy.md` بند بند، والقالب المناسب، و`ideas.py dup`، ثم التسليم في التقويم. لا تقرأ CLAUDE.md كامل، ورجّع ملخص ≤ 5 أسطر.
 
 - **الأسبوعي ≥ 80%:** أضف للبرومبت "وضع خفيف: بدون Apify وبدون WebSearch".
 - **أداة Agent ما اشتغلت:** نفّذ ملف الوكيل بنفسك.
 
 ### ٢. تأكد
-- `python3 scripts/thinker_plan.py | python3 -c "import json,sys;print([(s['id'],s['row_status'],s['topic']) for s in json.load(sys.stdin)['slots']])"`. كل موعد بكرة لازم له صف حالته `فكرة` (أو أبعد) وفيه موضوع.
+- `python3 scripts/thinker_plan.py | python3 -c "import json,sys;print([(s['id'],s['row_status'],s['topic']) for s in json.load(sys.stdin)['slots']])"`. كل موعد في الأيام الثلاثة الجاية لازم له صف حالته `فكرة` (أو أبعد) وفيه موضوع.
 - `python3 scripts/cal.py check | tail -1`
 - **فيه موعد ناقص:** خطوة ٣ في `schedules/write.md` (الاحتياط).
 
