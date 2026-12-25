@@ -32,9 +32,14 @@
           "stage": "approved",
           "by": "taqteera-fact-checker",
           "at": "2026-12-25T17:49:19+03:00"
+        },
+        {
+          "stage": "approved",
+          "by": "taqteera-fact-checker",
+          "at": "2026-12-25T17:51:35+03:00"
         }
       ]
     }
   ],
-  "updated_at": "2026-12-25T17:49:19+03:00"
+  "updated_at": "2026-12-25T17:51:35+03:00"
 }
