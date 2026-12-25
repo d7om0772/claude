@@ -66,9 +66,15 @@ def check_scene(p, words):
             if q["a"] <= f["t"] <= q["b"] and f["badge"]:
                 for x in f["text"]:
                     if hit(f["badge"], x[:4], 8): E.append(f"الشارة تغطي النص «{x[4]}» عند {f['t']} ث"); break
-                for k in p["keep"]:
-                    if k["a"] <= f["t"] <= k["b"] and hit(f["badge"], k["box"]): E.append(f"الشارة تغطي العنصر الرئيسي «{k.get('name','')}» عند {f['t']} ث"); break
-        if not any(k["a"] <= q["a"] + .3 and k["b"] >= q["b"] - .3 for k in p["keep"]): E.append(f"ظهور {i+1}: ما حددت KEEP (مكان العنصر الرئيسي وقتها)")
+                if f["box"] and len(f["box"]) > 4 and f["box"][4] > .04: E.append(f"الشارة تغطي {f['box'][4]:.0%} من عنصر مرسوم تحتها عند {f['t']} ث"); break
+    for x in p["shots"]:  # كل شي في المنتصف
+        d = (x.get("trans") or {}).get("dur", 0); e = min(x["b"], O["a"] if O else T)
+        C = [(f["t"], (f["box"][0] + f["box"][2]) / 2 - 540, f["box"][2] - f["box"][0]) for f in p["frames"] if f["box"] and x["a"] + d <= f["t"] < e]
+        if not C: continue
+        avg = sum(c[1] for c in C) / len(C); worst = max(C, key=lambda c: abs(c[1])); wide = max(c[2] for c in C)
+        if abs(avg) > 30: E.append(f"لقطة {x['id']}: المحتوى مو في المنتصف (منزاح {avg:+.0f} بكسل)")
+        elif abs(worst[1]) > 110: E.append(f"لقطة {x['id']}: المحتوى ينزاح {worst[1]:+.0f} بكسل عند {worst[0]} ث")
+        if wide < 420: Wn.append(f"لقطة {x['id']}: العنصر صغير (عرضه {wide:.0f} بكسل، المعتاد 560-800)")
     if len(S) > 1 and max(q["a"] for q in S) - min(q["a"] for q in S) < .3 * T: E.append("ظهورات الشارة متلاصقة، وزعها على المقطع")
     bad = {}
     for f in p["frames"]:
@@ -112,6 +118,8 @@ if __name__ == "__main__":
         if subprocess.run([*R, "stills", str(W / "video.html"), str(W / "stills"), "--scale", "0.5", *ts]).returncode: sys.exit(1)
         subprocess.run([sys.executable, str(ROOT / "scripts/sheet.py"), str(W / "stills"), str(W / "stills.jpg")], check=True)
     if cmd == "video":
+        import hashlib
+        if not (D / "voice.wav").exists() or hashlib.sha256((D / "voice.wav").read_bytes()).hexdigest()[:16] != words.get("voice_sha"): die("words.json مو من نفس voice.wav. أعد scripts/voice.py")
         if E: die("صلّح الأخطاء قبل الرندر")
         (W / "cues.json").write_text(json.dumps(p["events"]))
         subprocess.run([sys.executable, str(ROOT / "scripts/mix.py"), str(W / "cues.json"), str(D / "voice.wav"), str(W / "mix.wav"), "--len", f"{T:.3f}"], check=True)
