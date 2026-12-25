@@ -45,7 +45,7 @@ const pane=(c,x,y,w,h,r,o={})=>glass(c,c=>c.roundRect(x,y,w,h,Math.min(r,w/2,h/2
 function bg(c,dim=0){const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,mixC(C.bg0,C.bg2,.7*dim));g.addColorStop(.45,mixC(C.bg1,C.bg2,.8*dim));g.addColorStop(1,mixC(C.bg2,'#E6CFA8',.7*dim));c.fillStyle=g;c.fillRect(-W,-H,3*W,3*H);}
 const backdrop=(c,t,dim=0)=>{bg(c,dim);snap(c);};
 // المسرح: العنصر الرئيسي دايماً في المنتصف. CX مركزه، والمساحة y من 640 إلى 1380 (فوقها النص، وتحتها وفوقها أماكن الشارة)
-const CX=W/2,STAGE={y0:640,y1:1380,cy:1010};
+const CX=W/2,STAGE={y0:660,y1:1440,cy:1050};
 // خط متوهج للشي المهم بس
 function glowStroke(c,lw,fn,col=C.ember){c.save();c.strokeStyle=col;c.lineWidth=lw;c.lineJoin='round';c.lineCap='round';c.shadowColor=col;c.shadowBlur=22*SC;fn(c);c.restore();}
 function glowFill(c,fn,col=C.ember,b=26){c.save();c.fillStyle=col;c.shadowColor=col;c.shadowBlur=b*SC;c.beginPath();fn(c);c.fill();c.restore();}
@@ -53,32 +53,42 @@ function glowFill(c,fn,col=C.ember,b=26){c.save();c.fillStyle=col;c.shadowColor=
 function camera(c,{y=H/2,z=1},fn){c.save();c.translate(W/2,H/2);c.scale(z,z);c.translate(-W/2,-y);fn(c);c.restore();}
 
 // ===== النص =====
-// كبسولة زجاج + كلمات تظهر وحدة وحدة. T={s,a,b,y,size,col,hl:[كلمات برتقالية],x}
-const SIZE={hook:112,head:92,y:330}; // مقاسات النص ثابتة في كل المقاطع
+// كل اللي ينقال ينكتب على الشاشة، جملة ورا جملة ومع الصوت (قرار صاحب الحساب 2026-12-25). يطلع لحاله من words.json، والمشهد يحدد الكلمات البرتقالية بس (hl).
+// الكلمة اللي لسا ما انقالت باهتة، وتوضح لحظة نطقها. الهوك كامل وواضح من أول فريم.
+const SIZE={hook:104,head:78,y:342}; // مقاسات النص ثابتة في كل المقاطع. y = مركز الكبسولة (سطر أو سطرين)
 const FONT=(s,px)=>s?`600 ${px}px Px, Rx, sans-serif`:`700 ${px}px Rx, Px, sans-serif`;
 const TEXTBOX=[]; // صناديق النص المرسومة في آخر فريم (للفحص الآلي)
-function pillGeo(c,T){c.save();c.direction='rtl';let size=T.size||SIZE.head;const maxW=T.maxW||900;c.font=FONT(0,size);
-  const lines=T.s.split('\n');let w=Math.max(...lines.map(l=>c.measureText(l).width));
-  if(w+size*1.1>maxW){size*=maxW/(w+size*1.1);w=Math.max(...lines.map(l=>{c.font=FONT(0,size);return c.measureText(l).width;}));}
-  c.restore();const lh=size*1.38,ph=lh*lines.length+size*0.3,pw=w+size*1.1,x=T.x??W/2;return {size,lines,lh,pw,ph,x};}
-function words(c,T,t){if(t<T.a-0.25||t>T.b+0.6)return;T.y??=SIZE.y;const now=T.instant||T.a<=0; // نص الهوك كامل من أول فريم
-  const g=pillGeo(c,T),{size,lines,lh,pw,ph,x:cx}=g;
-  const ce=(now?1:oC((t-T.a+0.18)/0.45))*(1-oC((t-T.b-0.15)/0.35));
-  if(ce>0.45)TEXTBOX.push([cx-pw/2,T.y-ph/2,pw,ph,T.s]);
-  c.save();c.direction='rtl';c.textAlign='right';c.textBaseline='alphabetic';
-  if(ce>0.01){const s=lerp(0.92,1,ce),sh=P(t,T.a+0.1,T.a+1.2);c.save();c.translate(cx,T.y+(1-ce)*18);c.scale(s,s);
-    glass(c,c=>c.roundRect(-pw/2,-ph/2,pw,ph,Math.min(ph/2,size*0.85)),{a:ce,box:[-pw/2,-ph/2,pw,ph],tint:PILL,hi:0.05,edge:.3,shadow:0.5,sb:36,sy:14,
-      sheen:sh>0&&sh<1?{x:lerp(pw/2+80,-pw/2-80,ioS(sh)),w:60,a:0.16}:null});c.restore();}
-  c.font=FONT(0,size);
-  const sp=c.measureText(' ').width;let n=0;
-  lines.forEach((ln,li)=>{const ws=ln.split(' '),wd=ws.map(w=>c.measureText(w).width),tot=wd.reduce((a,b)=>a+b,0)+sp*(ws.length-1);
-    let x=cx+tot/2;const by=T.y-ph/2+size*0.15+lh*(li+1)-lh*0.30;
-    ws.forEach((w,i)=>{const ein=now?1:oC((t-T.a-n*0.08)/0.42),eout=oC((t-T.b-n*0.04)/0.32),e=ein*(1-eout);n++;
-      if(e>0.01){c.globalAlpha=e;c.filter=e<0.98?`blur(${(1-e)*12*SC}px)`:'none';
-        const bare=w.replace(/[؟?!،.:«»"]/g,'');c.fillStyle=T.col?C[T.col]||T.col:(T.hl||[]).includes(bare)?C.orange:C.cream;
-        c.fillText(w,x,by+(1-ein)*26-eout*18);}
-      x-=wd[i]+sp;});});
-  c.restore();}
+const MAXW=900,PADX=1.1; // أعرض كبسولة، والهامش الداخلي (ضرب المقاس)
+const shown=w=>w.replace(/[\u064B-\u0652\u0670\u0640]/g,''); // نشيل تشكيل النطق
+const LINK=new Set('من في على عن لو ما اللي كل بعد قبل بين مع اذا او يا لا مو عند لين عشان لما ان انه انها ولا وما فيه هذا هذي هو هي اكثر اقل حوالي ليش وش كيف لان لانه لانها يعني بس ثم اول ثاني اكسيد واحد ثلاث ثلاثه اربع اربعه خمس خمسه ست سته سبع سبعه ثمان ثمانيه تسع تسعه عشر عشره عشرين ثلاثين اربعين خمسين ستين سبعين ثمانين تسعين ميه'.split(' ')),sticky=w=>{w=nrm(w);return LINK.has(w)||(/^[وف]/.test(w)&&LINK.has(w.slice(1)));}; // ما تنتهي فيها كبسولة
+function buildCaps(hl={}){const c=ctx;c.save();c.font=FONT(0,SIZE.head);const mw=w=>c.measureText(w).width,maxIn=MAXW-SIZE.head*PADX;const caps=[];
+  const map=(CFG.screen_words||[]).map(([k,v])=>[k.split(' ').map(nrm),v]);
+  VOX.lines.forEach((ln,i)=>{const W0=VOX.words.filter(w=>w.line===i),T=[];
+    for(let j=0;j<W0.length;){const m=map.find(([k])=>k.every((x,n)=>W0[j+n]&&nrm(W0[j+n].w)===x)),n=m?m[0].length:1,last=W0[j+n-1];
+      T.push({w:m?m[1]+(last.w.match(/[؟?!،,.:]+$/)?.[0]||''):shown(W0[j].w),s:W0[j].s,e:last.e});j+=n;}
+    const want=(hl[i]||[]).map(nrm);want.forEach(x=>{if(!T.some(q=>nrm(q.w)===x))throw new Error(`hl: ما لقيت «${x}» في الجملة ${i}: ${T.map(q=>q.w).join(' ')}`);});
+    T.forEach(q=>q.hot=want.includes(nrm(q.w)));
+    const width=(a,b)=>{let x=0;for(let k=a;k<b;k++)x+=mw(T[k].w)+(k>a?mw(' '):0);return x;};
+    // أحسن مكان نكسر فيه السطر: متوازن، بعد فاصلة لو فيه، ومو بعد حرف جر. يرجع null لو ما يكفي سطرين
+    const fold=(a,b,lim)=>{if(width(a,b)<=lim)return {cut:0,pen:0};let r=null;for(let k=a+1;k<b;k++){const m=Math.max(width(a,k),width(k,b));if(m>lim)continue;const v=m+(/[،؟.]$/.test(T[k-1].w)?-150:0)+(sticky(T[k-1].w)?220:0);if(!r||v<r.v)r={cut:k,v,pen:sticky(T[k-1].w)?1:0};}return r;};
+    const N=T.length;if(i===0){c.font=FONT(0,SIZE.hook);const f=fold(0,N,MAXW-SIZE.hook*PADX)||{cut:Math.ceil(N/2)};caps.push({rows:f.cut?[T.slice(0,f.cut),T.slice(f.cut)]:[T],hook:true,line:0});c.font=FONT(0,SIZE.head);return;}
+    // أفضل تقسيم للجملة: عبارة كاملة في كل كبسولة، القطع عند الفواصل، وما نقطع عند حرف جر ولا نترك كلمة لحالها
+    const cost=Array(N+1).fill(1e9),from=[];cost[0]=0;
+    for(let b=1;b<=N;b++)for(let a=0;a<b;a++){const f=fold(a,b,maxIn),n=b-a;if(!f&&n>1)continue;const d=(T[b]?.s??ln.e)-T[a].s,end=T[b-1].w;
+      let v=2+(f?.pen||0);if(n>10)v+=6;if(n===1&&N>1)v+=5;if(d<1.1)v+=3;if(d>3.6)v+=2;if(b<N)v+=/[،,:؟?.]$/.test(end)?0:sticky(end)?7:2.5;for(let k=a;k<b-1;k++)if(/[؟?.]$/.test(T[k].w))v+=4;
+      if(cost[a]+v<cost[b]){cost[b]=cost[a]+v;from[b]=[a,f?.cut||0];}}
+    const cuts=[];for(let b=N;b>0;b=from[b][0])cuts.unshift([from[b][0],b,from[b][1]]);cuts.forEach(([a,b,m])=>caps.push({rows:m?[T.slice(a,m),T.slice(m,b)]:[T.slice(a,b)],line:i}));});
+  caps.forEach((C1,k)=>{const L=C1.rows.at(-1).at(-1);L.w=L.w.replace(/[،,.:]+$/,'');C1.size=C1.hook?SIZE.hook:SIZE.head;c.font=FONT(0,C1.size);
+    const rw=()=>Math.max(...C1.rows.map(r=>r.reduce((x,q,n)=>x+mw(q.w)+(n?mw(' '):0),0)));let w=rw();if(w+C1.size*PADX>MAXW){C1.size*=MAXW/(w+C1.size*PADX);c.font=FONT(0,C1.size);w=rw();}
+    C1.lh=C1.size*1.38;C1.h=C1.lh*C1.rows.length+C1.size*.3;C1.w=w+C1.size*PADX;C1.y=Math.max(SIZE.y,224+C1.h/2);C1.s=C1.rows.map(r=>r.map(q=>q.w).join(' ')).join(' ');C1.a=k?C1.rows[0][0].s-.1:0;});
+  caps.forEach((C1,k)=>C1.b=caps[k+1]?.a??window.END+1);c.restore();return caps;}
+function capRows(c,C1,t,a,dy){if(a<=.01)return;c.font=FONT(0,C1.size);const sp=c.measureText(' ').width;
+  C1.rows.forEach((r,li)=>{const wd=r.map(q=>c.measureText(q.w).width);let x=W/2+(wd.reduce((m,v)=>m+v,0)+sp*(r.length-1))/2;const by=C1.y-C1.h/2+C1.size*.15+C1.lh*(li+1)-C1.lh*.30+dy;
+    r.forEach((q,n)=>{const on=C1.hook?1:oC(P(t,q.s-.07,q.s+.1));c.globalAlpha=a*lerp(.55,1,on);c.fillStyle=q.hot?C.orange:C.cream;c.fillText(q.w,x,by);x-=wd[n]+sp;});});}
+function captions(c,t){if(!TEXT.length)return;let i=TEXT.length-1;while(i>0&&t<TEXT[i].a)i--;const A=TEXT[i],B=TEXT[i-1],k=B?P(t,A.a,A.a+.2):1,e=ioS(k),m=f=>B?lerp(B[f],A[f],e):A[f],w=m('w'),h=m('h'),y=m('y');
+  TEXTBOX.push([W/2-w/2,y-h/2,w,h,A.s]);c.save();
+  glass(c,c=>c.roundRect(W/2-w/2,y-h/2,w,h,Math.min(h/2,78)),{a:1,box:[W/2-w/2,y-h/2,w,h],tint:PILL,hi:0.05,edge:.3,shadow:0.5,sb:36,sy:14});
+  c.beginPath();c.roundRect(W/2-w/2,y-h/2,w,h,Math.min(h/2,78));c.clip();c.direction='rtl';c.textAlign='right';c.textBaseline='alphabetic';if(B)capRows(c,B,t,1-P(k,0,.4),-14*k);capRows(c,A,t,B?P(k,.35,1):1,B?14*(1-e):0);c.restore();}
 // ملصق صغير (اسم جزء، رقم) على كبسولة زجاج. يدخل ويطلع بـ a
 function label(c,s,x,y,o={}){const a=o.a??1;if(a<=0.01)return;const size=Math.max(38,o.size||46);c.save();c.direction='rtl';c.font=FONT(1,size);const w=c.measureText(s).width+size*1.3,h=size*1.65;
   TEXTBOX.push([x-w/2,y-h/2,w,h,s]);
@@ -120,7 +130,7 @@ function compose(t){const g=ctx;base(g);TEXTBOX.length=0;
   if(i>0&&d&&t<s.a+d){const p=SHOTS[i-1];TRANS[s.trans.type](g,(t-s.a)/d,c=>p.draw(c,t,t-p.a),c=>s.draw(c,t,t-s.a),t,s.trans);}
   else s.draw(g,t,t-s.a);
   base(g);
-  if(TEXT.some(T=>t>=T.a-0.25&&t<=T.b+0.6)){snap(g);TEXT.forEach(T=>words(g,T,t));}
+  snap(g);captions(g,t);
   if(window.drawSponsor)window.drawSponsor(g,t);
 }
 // حدود اللي مرسوم في اللقطة (بدون نص ولا شارة): يرجع [x0,y0,x1,y1] أو null. يستخدمه الفحص عشان يتأكد إن العنصر في المنتصف
@@ -131,6 +141,6 @@ function contentBox(t,badge){const s=SHOTS.find(s=>t<s.b)||SHOTS[SHOTS.length-1]
   if(badge){let n=0,m=0;const [bx,by,bw,bh]=badge.map(v=>Math.round(v*SC));for(let y=by;y<by+bh;y++)for(let x=bx;x<bx+bw;x++){const i=4*(y*w+x);m++;if(Math.abs(A[i]-B[i])+Math.abs(A[i+1]-B[i+1])+Math.abs(A[i+2]-B[i+2])>54)n++;}r.push(+(n/m).toFixed(3));}return r;}
 const IMG={};const loadImg=(k,src)=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>{IMG[k]=i;ok();};i.onerror=()=>no(new Error('image '+src));i.src=src;});
 // يستدعى مرة في آخر scene.js
-function start({shots,text,total=window.END,events}){SHOTS=shots;TEXT=text;TOTAL_=total;window.TOTAL=total;window.EVENTS=events||[];window.renderAt=t=>compose(t);
+function start({shots,hl,text,total=window.END,events}){if(text)throw new Error('النص يطلع من الصوت لحاله. شيل text واكتب hl:{رقم الجملة:[كلمات برتقالية]}');buildCaps(hl);SHOTS=shots;TOTAL_=total;window.TOTAL=total;window.EVENTS=events||[];window.renderAt=t=>compose(t);
   window.ready=Promise.all([...['700 80px Rx','600 60px Px'].map(f=>document.fonts.load(f,'ليش قهوتك ٩٣ V60 ؟')),loadImg('sponsor',CFG.sponsor.logo)])
-    .then(()=>{if(q.has('t'))compose(parseFloat(q.get('t')));else(function tick(n){compose((n/1000)%TOTAL_);requestAnimationFrame(tick);})(0);return true;});}
+    .then(()=>{TEXT=buildCaps(hl);if(q.has('t'))compose(parseFloat(q.get('t')));else(function tick(n){compose((n/1000)%TOTAL_);requestAnimationFrame(tick);})(0);return true;});}

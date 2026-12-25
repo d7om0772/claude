@@ -24,8 +24,7 @@ function finish(c,t,lt){const k=P(lt,0,3.2);backdrop(c,t);camera(c,{y:lerp(930,9
 window.SPONSOR=[{a:T1.s+.6,b:T1.s+2.8},{a:T2.s+1.45,b:T2.s+3.5}];
 start({
   shots:[{id:'hook',a:0,b:cut1,draw:hook},{id:'inside',a:cut1,b:cut2,draw:inside,trans:{type:'flood',dur:.6,x:CX,y:900}},{id:'dose',a:cut2,b:cut3,draw:dose,trans:{type:'whip',dir:'up',dur:.45}},{id:'finish',a:cut3,b:END+1,draw:finish,trans:{type:'wipe',dur:.6}}],
-  text:[{s:'ليش البُن ينتفخ؟',a:0,b:T0.e-.45,size:SIZE.hook,hl:['ينتفخ']},{s:'غاز محبوس داخل الحبة',a:T1.s+.3,b:WORD(1,'داخل')-.25,hl:['غاز']},{s:'من يوم التحميص',a:WORD(1,'داخل')+.2,b:T1.e-.1,hl:['التحميص']},
-    {s:'ضعف وزن البن',a:WORD(2,'ضعف')-.05,b:WORD(2,'وانتظر')-.45,hl:['ضعف']},{s:'انتظر ٣٠ ثانية',a:WORD(2,'وانتظر')-.05,b:T2.e-.2,hl:['٣٠']},{s:'وبعدها كمّل',a:T3.s+.1,b:END+1,hl:['كمّل']}],
+  hl:{0:['ينتفخ'],1:['غاز','التحميص'],2:['ضعف','ثلاثين'],3:['كمل']},
   events:[{at:.1,sfx:'pour',len:1.2,db:-21},{at:WORD(0,'ينتفخ'),sfx:'bubble',len:1.3,db:-22},{at:cut1+.3,sfx:'whoosh',db:-19},...[0,2,4,7,10].map((i,k)=>({at:T1.s+.12+i*.05,sfx:'pop',pitch:.8+k*.12,db:-23})),
     {at:WORD(1,'التحميص'),sfx:'hit',db:-18},{at:cut2+.22,sfx:'whip',db:-18},{at:WORD(2,'ضعف'),sfx:'pour',len:1.4,db:-20},{at:WORD(2,'وانتظر'),sfx:'glass',db:-24},...[0,.5,1,1.5].map(k=>({at:WORD(2,'وانتظر')+.3+k,sfx:'tick',db:-25})),
     {at:cut3+.3,sfx:'whoosh',db:-19},{at:cut3+.6,sfx:'pour',len:END-cut3,db:-22}]});

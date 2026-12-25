@@ -19,10 +19,10 @@ def assemble(vid):
     shutil.copy(D / "scene.js", W / "scene.js")
     (W / "words.js").write_text("window.VO=" + (D / "words.json").read_text(encoding="utf-8") + ";", encoding="utf-8")
     from PIL import Image
-    s = settings(); sp = s["sponsor"]; im = Image.open(ROOT / sp["logo"]).convert("RGBA"); b = im.getchannel("A").point(lambda v: 255 * (v > 16)).getbbox()
+    s = settings(); sp = s["sponsor"]; im = Image.open(ROOT / sp["logo"]).convert("RGBA"); y0, y1 = sp.get("logo_rows") or (0, im.height); im = im.crop((0, y0, im.width, y1)); b = im.getchannel("A").point(lambda v: 255 * (v > 16)).getbbox()
     name, text = sp["name"], sp["badge_text"]
     if not text.endswith(name): die("sponsor.badge_text لازم ينتهي باسم الراعي")
-    cfg = {"sponsor": {"l1": text[:-len(name)].strip(), "l2": name, "logo": sp["logo"], "crop": [b[0], b[1], b[2] - b[0], b[3] - b[1]], "color": sp["color"]}}
+    cfg = {"sponsor": {"l1": text[:-len(name)].strip(), "l2": name, "logo": sp["logo"], "crop": [b[0], b[1] + y0, b[2] - b[0], b[3] - b[1]], "color": sp["color"]}, "screen_words": s["screen_words"]}
     (W / "cfg.js").write_text("window.CFG=" + json.dumps(cfg, ensure_ascii=False) + ";", encoding="utf-8")
     return D, W
 
@@ -86,7 +86,7 @@ def check_scene(p, words):
     E += [f"نص «{k[0]}»: {k[1]} (عند {t} ث)" for k, t in bad.items()]
     if not any(x["a"] <= .35 for x in p["text"]): E.append("نص الهوك لازم يبان قبل 0.35 ث")
     for x in p["text"]:
-        if x["b"] - x["a"] < .9: E.append(f"نص «{x['s']}» يظهر {x['b']-x['a']:.1f} ث بس")
+        if x["b"] - x["a"] < .55: Wn.append(f"نص «{x['s']}» يظهر {x['b']-x['a']:.1f} ث بس، الكلام سريع هنا")
         if any(w in x["s"] for w in (sp["name"], "برعاية", "خصم")): E.append(f"نص «{x['s']}» فيه كلام دعائي")
     # النهاية: قطع مباشر مع آخر كلمة، بدون أي تمهيد
     if abs(T - p["end"]) > .02: E.append(f"المقطع لازم ينتهي عند END ({p['end']:.2f} ث) مو {T:.2f}. شيل total من start")

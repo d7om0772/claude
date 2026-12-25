@@ -16,6 +16,8 @@
     "name": "متجر كرزة",
     "badge_text": "هذا المقطع برعاية متجر كرزة",
     "logo": "assets/karaza-logo.png",
+    "logo_rows": [0, 567],
+    "_logo_rows": "نعرض من ملف الشعار الأصلي الرمز بس بدون كلمة كرزة اللي تحته (طلب صاحب الحساب 2026-12-25). الملف نفسه ما ينعدل. null = الشعار كامل",
     "color": "#5A0110",
     "mention": "@karaza.966",
     "caption_line": "هذا المقطع برعاية متجر كرزة @karaza.966",
@@ -30,6 +32,8 @@
     "tiktok": { "privacy_status": "PUBLIC_TO_EVERYONE", "allow_comment": true, "allow_duet": true, "allow_stitch": true, "disclose_video_content": true, "disclose_your_brand": true, "disclose_branded_content": false, "is_ai_generated": true },
     "instagram": { "placement": "reels", "share_to_feed": true, "is_ai_generated": true }
   },
+  "screen_words": [["في سكستي", "V60"], ["الفي سكستي", "الـ V60"], ["قيشا", "جيشا"], ["ارابيكا", "عربيكا"]],
+  "_screen_words": "كلمات تنكتب في voice.txt بطريقة النطق وتطلع على الشاشة بالكتابة الصحيحة",
   "ideas": { "min_bank": 15, "karaza_lookback_days": 30 },
   "schedule": { "evening": "كل يوم 20:00", "night": "كل يوم 03:00", "report": "كل أحد 10:00" },
   "agents": {
