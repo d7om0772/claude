@@ -58,7 +58,7 @@ function camera(c,{y=H/2,z=1},fn){c.save();c.translate(W/2,H/2);c.scale(z,z);c.t
 const SIZE={hook:104,head:78,y:342}; // مقاسات النص ثابتة في كل المقاطع. y = مركز الكبسولة (سطر أو سطرين)
 const FONT=(s,px)=>s?`600 ${px}px Px, Rx, sans-serif`:`700 ${px}px Rx, Px, sans-serif`;
 const TEXTBOX=[]; // صناديق النص المرسومة في آخر فريم (للفحص الآلي)
-const MAXW=900,PADX=1.1; // أعرض كبسولة، والهامش الداخلي (ضرب المقاس)
+const MAXW=950,PADX=1.1; // أعرض كبسولة، والهامش الداخلي (ضرب المقاس)
 const shown=w=>w.replace(/[\u064B-\u0652\u0670\u0640]/g,''); // نشيل تشكيل النطق
 const LINK=new Set('من في على عن لو ما اللي كل بعد قبل بين مع اذا او يا لا مو عند لين عشان لما ان انه انها ولا وما فيه هذا هذي هو هي اكثر اقل حوالي ليش وش كيف لان لانه لانها يعني بس ثم اول ثاني اكسيد واحد ثلاث ثلاثه اربع اربعه خمس خمسه ست سته سبع سبعه ثمان ثمانيه تسع تسعه عشر عشره عشرين ثلاثين اربعين خمسين ستين سبعين ثمانين تسعين ميه'.split(' ')),sticky=w=>{w=nrm(w);return LINK.has(w)||(/^[وف]/.test(w)&&LINK.has(w.slice(1)));}; // ما تنتهي فيها كبسولة
 function buildCaps(hl={}){const c=ctx;c.save();c.font=FONT(0,SIZE.head);const mw=w=>c.measureText(w).width,maxIn=MAXW-SIZE.head*PADX;const caps=[];
@@ -75,7 +75,7 @@ function buildCaps(hl={}){const c=ctx;c.save();c.font=FONT(0,SIZE.head);const mw
     // أفضل تقسيم للجملة: عبارة كاملة في كل كبسولة، القطع عند الفواصل، وما نقطع عند حرف جر ولا نترك كلمة لحالها
     const cost=Array(N+1).fill(1e9),from=[];cost[0]=0;
     for(let b=1;b<=N;b++)for(let a=0;a<b;a++){const f=fold(a,b,maxIn),n=b-a;if(!f&&n>1)continue;const d=(T[b]?.s??ln.e)-T[a].s,end=T[b-1].w;
-      let v=2+(f?.pen||0);if(n>10)v+=6;if(n===1&&N>1)v+=5;if(d<1.1)v+=3;if(d>3.6)v+=2;if(b<N)v+=/[،,:؟?.]$/.test(end)?0:sticky(end)?7:2.5;for(let k=a;k<b-1;k++)if(/[؟?.]$/.test(T[k].w))v+=4;
+      let v=2+(f?.pen||0);if(n>10)v+=6;if(n===1&&N>1)v+=5;if(d<.8)v+=3;if(d>3.6)v+=2;if(b<N)v+=/[،,:؟?.]$/.test(end)?0:sticky(end)?9:4.5;for(let k=a;k<b-1;k++)if(/[؟?.]$/.test(T[k].w))v+=4;
       if(cost[a]+v<cost[b]){cost[b]=cost[a]+v;from[b]=[a,f?.cut||0];}}
     const cuts=[];for(let b=N;b>0;b=from[b][0])cuts.unshift([from[b][0],b,from[b][1]]);cuts.forEach(([a,b,m])=>caps.push({rows:m?[T.slice(a,m),T.slice(m,b)]:[T.slice(a,b)],line:i}));});
   caps.forEach((C1,k)=>{const L=C1.rows.at(-1).at(-1);L.w=L.w.replace(/[،,.:]+$/,'');C1.size=C1.hook?SIZE.hook:SIZE.head;c.font=FONT(0,C1.size);
