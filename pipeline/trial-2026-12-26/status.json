@@ -8,8 +8,8 @@
       "id": "trial-2026-12-26-1",
       "n": 1,
       "time": "20:00",
-      "stage": "idea",
-      "title": "قهوتك كل يوم بطعم؟ شوف وجه البن بعد ما تنزل الموية",
+      "stage": "script",
+      "title": "كل يوم بطعم؟ ناظر سطح البن",
       "slug": "v60-channeling-coffee-bed",
       "qa_rounds": 0,
       "video_url": null,
@@ -21,9 +21,14 @@
           "stage": "idea",
           "by": "taqteera-idea-researcher",
           "at": "2026-12-25T16:21:06+03:00"
+        },
+        {
+          "stage": "script",
+          "by": "taqteera-script-writer",
+          "at": "2026-12-25T16:22:22+03:00"
         }
       ]
     }
   ],
-  "updated_at": "2026-12-25T16:21:06+03:00"
+  "updated_at": "2026-12-25T16:22:22+03:00"
 }
