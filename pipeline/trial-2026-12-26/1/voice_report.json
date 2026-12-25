@@ -1,0 +1,23 @@
+{
+ "voice": "Puck",
+ "model": "gemini-3.8-flash-lite-tts",
+ "requests": 1,
+ "match": 0.98,
+ "duration": 35.16,
+ "hook_seconds": 2.08,
+ "words_per_sec": 2.53,
+ "differences": [
+  {
+   "script": "",
+   "heard": "kien",
+   "at": 0.0,
+   "chars": 4
+  },
+  {
+   "script": "خلّى",
+   "heard": "خلق",
+   "at": 30.52,
+   "chars": 3
+  }
+ ]
+}

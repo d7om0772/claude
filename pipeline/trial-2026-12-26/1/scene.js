@@ -1,6 +1,6 @@
 // كل يوم بطعم؟ ناظر سطح البن — trial-2026-12-26-1
 // كل التوقيت من الصوت (LINE/WORD). «ثانيتين» و«٧ ثواني» و+٥٠ تجربة شخص واحد، والخمسين للتقطيرة كلها.
-const W_=(i,w,d=0)=>WORD(i,w)+d,K=[0,...[1,2,3,4,5,7,8,9,10,11].map(i=>LINE(i).s-({9:.34,10:.08}[i]||.2))]; // بدايات اللقطات (5 و6 لقطة وحدة)
+const W_=(i,w,d=0)=>WORD(i,w)+d,K=[0,...[1,2,3,4,5,7,8,9,10,11].map(i=>LINE(i).s-({9:.1}[i]||.02))],ON=i=>LINE(i).s+.24; // بدايات اللقطات في السكتة بين الجمل (5 و6 لقطة وحدة). ON = لحظة صوت أول كلمة فعلياً بعد السكتة
 const NEAR='#F2A63C',DARK='#2A0800',WET='#FFD7A0';
 // كاميرا + مكان كبسولة النص داخل اللقطة (عشان الصبة تنزل من تحتها مع أي زوم)
 const cam=(c,y,z,fn)=>camera(c,{y,z},c=>fn(c,y+(SIZE.y+20-H/2)/z));
@@ -98,10 +98,10 @@ function swirl(c,t,lt){const d=K[7]-K[6],a=W_(7,'تلف',-.1),k=ioS(P(t,a,K[7]+.
   cam(c,lerp(985,1000,P(lt,0,d)),zoom(lt,d+.5,1,1.07),(c,py)=>{snap(c);serverPot(c,CX,1345,.86,{fill:.24+.05*lt,t});drips(c,CX,1190,1390,t,{n:3,r:11,rate:1.5});const on=oC(P(t,a-.1,a+.35));
     orbit(c,CX,905,330,70,-1.1+ang,4.3*P(k,0,.45),'back',on,18);snap(c);spinDripper(c,CX,880,1.24,ang,{level:.62*oC(P(lt,-.2,.5)),bed:.42,t,sp});pour(c,CX,py,765,t,{on:fl,w:17,ripple:70});orbit(c,CX,905,330,70,-1.1+ang,4.3*P(k,0,.45),'front',on,18);});}
 // ٨) جوا البن مع مؤقت ثانيتين حقيقيتين: النفق يتفكك والموية تتوزع
-function spread(c,t,lt){const d=K[8]-K[7],k=P(t,LINE(8).s,LINE(8).s+2),op=1-ioS(P(t,W_(8,'بس'),W_(8,'تتوزع',.2))),sp=ioS(P(t,W_(8,'بس',.15),W_(8,'تتوزع',.5))),ta=1-P(t,K[8]-.25,K[8]-.03);backdrop(c,t);
+function spread(c,t,lt){const d=K[8]-K[7],k=P(t,ON(8),ON(8)+2),op=1-ioS(P(t,W_(8,'بس'),W_(8,'تتوزع',.2))),sp=ioS(P(t,W_(8,'بس',.15),W_(8,'تتوزع',.5))),ta=1-P(t,K[8]-.25,K[8]-.03);backdrop(c,t);
   camera(c,{y:lerp(1000,990,P(lt,0,d)),z:zoom(lt,d+.5,.98,1.03)},c=>{snap(c);macro(c,t,{open:op,spread:sp,y:720,h:680});snap(c);timer(c,CX,590,104,k,toAr(k<.5?1:2)+' ث',{fs:.5,a:ta});});}
 // ٩) كل يوم: قمعين يلفون نفس اللفّة بالضبط
-function same(c,t,lt){const d=K[9]-K[8],a=LINE(9).s,k=P(t,a-.1,a+1.9),ang=ioS(k)*TAU*1.1,sp=Math.sin(Math.PI*k);backdrop(c,t);
+function same(c,t,lt){const d=K[9]-K[8],a=ON(9)-.05,k=P(t,a,a+2),ang=ioS(k)*TAU*1.1,sp=Math.sin(Math.PI*k);backdrop(c,t);
   camera(c,{y:lerp(1000,1008,P(lt,0,d)),z:zoom(lt,d+.4,1,1.04)},c=>{[-1,1].forEach(sd=>{const x=CX+sd*212,on=oC(P(lt,.1,.5));snap(c);orbit(c,x,820,176,38,-1.1+ang,4.1*P(k,0,.42),'back',on,12);spinDripper(c,x,810,.68,ang,{level:.5,bed:.42,t,sp,grain:11});orbit(c,x,820,176,38,-1.1+ang,4.1*P(k,0,.42),'front',on,12);
     timer(c,x,1190,128,k,'٢ ث',{fs:.46});});});}
 // ١٠) من فوق: لفّة ثانيتين تخلص، ولفّة سبع ثواني لسا تدور (كل قطعة في الحلقة = ثانية)
@@ -112,7 +112,7 @@ function longer(c,t,lt){const d=K[10]-K[9],a=W_(10,'تطولها',-.25),n=7*P(t,
     snap(c);label(c,'ثانيتين',XS,1195,{a:lab,size:54});label(c,'٧ ثواني',XL,1195,{a:lab,size:54,col:'orange'});});}
 // ١١) مؤقتين للتقطيرة كلها: ٤:٢٨ و٥:١٨. الطويلة تقطّر أبطأ والناعم متجمع تحت على الورق. تنقطع والقطرات تنزل
 const mmss=s=>{s=Math.round(s);return toAr(Math.floor(s/60))+':'+toAr(String(s%60).padStart(2,'0'));};
-function slow(c,t,lt){const s0=LINE(11).s-.1,late=W_(11,'تأخر',-.05),done=LINE(11).e-.22,p=ioS(P(t,s0,late)),q=P(t,late,done),sec=lerp(0,268,p);backdrop(c,t);
+function slow(c,t,lt){const s0=ON(11)-.1,late=W_(11,'تأخر',-.05),done=LINE(11).e-.22,p=ioS(P(t,s0,late)),q=P(t,late,done),sec=lerp(0,268,p);backdrop(c,t);
   const spL=P(t,W_(11,'لفه',-.2),W_(11,'بدل')),spS=P(t,W_(11,'بدل'),W_(11,'ثانيتين',.35));
   camera(c,{y:lerp(960,985,P(lt,0,END+1-K[10])),z:zoom(lt,END+1-K[10],1,1.09)},c=>{[[XL,1],[XS,0]].forEach(([x,L])=>{snap(c);const gone=.55*p+.45*P(t,late,END+.5),lv=.62*(1-(L?gone:p)),ang=(L?spL*5.6:spS*2),fl=.2+.42*(L?gone:p),run=L?1:1-P(t,late-.2,late+.1);
       serverPot(c,x,1090,.62,{fill:fl,t});drips(c,x,957,1090+.62*lerp(170,-90,fl),t,{n:L?2:4,r:9,rate:L?1.15:2.2,a:run});spinDripper(c,x,800,.62,ang,{level:lv,bed:.44,t,sp:Math.sin(Math.PI*(L?spL:spS)),grain:11,fines:L?ioS(P(t,W_(11,'سبع'),late+.5)):0});
@@ -126,8 +126,8 @@ start({
   shots:[F('hook',0,hook),F('shortcut',1,shortcut,{type:'whip',dir:'left',dur:.45}),F('tunnel',2,tunnel,{type:'flood',dur:.55,x:CX,y:1010}),F('grains',3,grains,{type:'whip',dir:'up',dur:.45}),F('cup',4,sourBitter,{type:'flood',dur:.5,x:CX,y:1250}),F('surface',5,surface,{type:'whip',dir:'down',dur:.45}),
     F('swirl',6,swirl,{type:'wipe',dur:.55}),F('spread',7,spread,{type:'flood',dur:.5,x:CX,y:930}),F('same',8,same,{type:'whip',dir:'left',dur:.45}),F('longer',9,longer,{type:'wipe',dur:.5}),F('slow',10,slow,{type:'whip',dir:'up',dur:.45})],
   text:[{s:'نفس البن، طعم ثاني؟',a:0,b:K[1]-.15,size:SIZE.hook,hl:['ثاني']},{s:'طريق مختصر',a:W_(1,'لقت',-.1),b:K[2]-.2,hl:['مختصر']},{s:'اسمها «قناة»',a:W_(2,'نفق',-.1),b:K[3]-.2,hl:['قناة']},{s:'زيادة هنا، ناقص هناك',a:W_(3,'ينسحب',-.1),b:K[4]-.2,hl:['زيادة','ناقص']},{s:'حامض ومر سوا',a:W_(4,'يطلع',-.1),b:K[5]-.2,hl:['سوا']},
-    {s:'ناظر سطح البن',a:W_(5,'بعد'),b:LINE(5).e-.1,hl:['سطح']},{s:'حفرة = ممكن قناة',a:W_(6,'حفره',-.05),b:K[6]-.2,hl:['حفرة']},{s:'لفّة خفيفة للقمع',a:W_(7,'تلف',-.15),b:K[7]-.2,hl:['خفيفة']},{s:'حوالي ثانيتين',a:LINE(8).s+.05,b:K[8]-.2,hl:['ثانيتين']},{s:'نفس اللفّة كل يوم',a:LINE(9).s+.05,b:K[9]-.2,hl:['نفس']},
-    {s:'تجربة شخص على V60',a:W_(10,'فيه',-.05),b:K[10]-.2,hl:['V60']},{s:'تجربته: ٧ ثواني',a:LINE(11).s+.1,b:W_(11,'تأخر',-.4),hl:['٧']},{s:'تجربته: +٥٠ ثانية',a:W_(11,'تأخر',.02),b:END+1,hl:['+٥٠','٥٠']}],
+    {s:'ناظر سطح البن',a:W_(5,'بعد'),b:LINE(5).e-.1,hl:['سطح']},{s:'حفرة = ممكن قناة',a:W_(6,'حفره',-.05),b:K[6]-.2,hl:['حفرة']},{s:'لفّة خفيفة للقمع',a:W_(7,'تلف',-.15),b:K[7]-.2,hl:['خفيفة']},{s:'حوالي ثانيتين',a:ON(8)-.05,b:K[8]-.2,hl:['ثانيتين']},{s:'نفس اللفّة كل يوم',a:ON(9)-.1,b:K[9]-.2,hl:['نفس']},
+    {s:'تجربة شخص على V60',a:W_(10,'فيه',-.05),b:K[10]-.2,hl:['V60']},{s:'تجربته: ٧ ثواني',a:ON(11),b:W_(11,'تأخر',-.4),hl:['٧']},{s:'تجربته: +٥٠ ثانية',a:W_(11,'تأخر',.02),b:END+1,hl:['+٥٠','٥٠']}],
   events:[{at:.12,sfx:'pour',len:1.4,db:-22},{at:.35,sfx:'tap',db:-22},{at:.85,sfx:'tap',pitch:1.2,db:-23},{at:W_(0,'بطعم'),sfx:'pop',db:-20},
     {at:K[1]+.22,sfx:'whip',db:-18},{at:K[1]+.4,sfx:'pour',len:K[2]-K[1]-.3,db:-23},{at:W_(1,'مختصر'),sfx:'glass',db:-22},
     {at:K[2]+.27,sfx:'whoosh',db:-18},{at:W_(2,'نفق'),sfx:'pour',len:1.9,db:-20,pitch:1.2},{at:W_(2,'وباقي'),sfx:'pop',pitch:.7,db:-21},
@@ -135,7 +135,7 @@ start({
     {at:K[4]+.25,sfx:'whoosh',db:-19},{at:W_(4,'حامض',-.1),sfx:'pour',len:1.5,db:-21},{at:W_(4,'ومر'),sfx:'drip',pitch:.6,db:-19},{at:W_(4,'مع'),sfx:'bubble',len:.9,db:-22},
     {at:K[5]+.22,sfx:'whip',db:-18},{at:W_(5,'التقطير'),sfx:'bubble',len:1,db:-23},{at:W_(5,'سطح'),sfx:'pop',db:-21},{at:W_(6,'حفره'),sfx:'hit',db:-17},{at:W_(6,'المويه'),sfx:'pour',len:1.2,db:-21,pitch:.8},
     {at:K[6]+.27,sfx:'whoosh',db:-19},{at:K[6]+.2,sfx:'pour',len:.9,db:-22},{at:W_(7,'تلف',.45),sfx:'whoosh',pitch:.8,db:-20},{at:W_(7,'خفيفه'),sfx:'drip',db:-22},
-    {at:K[7]+.25,sfx:'whoosh',db:-19},{at:LINE(8).s+1,sfx:'tick',db:-19},{at:LINE(8).s+2,sfx:'tick',pitch:1.2,db:-18},{at:W_(8,'تساعد'),sfx:'grind',len:.7,db:-25},{at:W_(8,'تتوزع'),sfx:'pour',len:1,db:-21},
-    {at:K[8]+.22,sfx:'whip',db:-18},{at:LINE(9).s+.9,sfx:'tick',db:-19},{at:LINE(9).s+1.75,sfx:'tick',pitch:1.2,db:-19},
+    {at:K[7]+.25,sfx:'whoosh',db:-19},{at:ON(8)+1,sfx:'tick',db:-19},{at:ON(8)+2,sfx:'tick',pitch:1.2,db:-18},{at:W_(8,'تساعد'),sfx:'grind',len:.7,db:-25},{at:W_(8,'تتوزع'),sfx:'pour',len:1,db:-21},
+    {at:K[8]+.22,sfx:'whip',db:-18},{at:ON(9)+.95,sfx:'tick',db:-19},{at:ON(9)+1.95,sfx:'tick',pitch:1.2,db:-19},
     {at:K[9]+.25,sfx:'whoosh',db:-19},...[1,2,3,4,5,6].map(k=>({at:lerp(W_(10,'تطولها',-.25),K[10]+.25,k/7),sfx:'tick',pitch:k<3?1:1.25,db:-21})),{at:W_(10,'واحد'),sfx:'pop',db:-21},
     {at:K[10]+.22,sfx:'whip',db:-18},{at:K[10]+.5,sfx:'pour',len:END-K[10],db:-24},{at:W_(11,'سبع'),sfx:'whoosh',pitch:.8,db:-21},{at:W_(11,'تأخر'),sfx:'tap',db:-19},...[0,.3,.6,.9,1.2].map(k=>({at:W_(11,'تأخر',.2)+k,sfx:'tick',db:-20}))]});
