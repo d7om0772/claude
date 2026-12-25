@@ -3,7 +3,7 @@
 const OUTRO_LEN=2.3;
 window.drawOutro=function(c,t){const O=window.OUTRO;if(!O||t<O.a)return;const l=t-O.a;
   const drop=P(l,0,0.28),fl=ioC(P(l,0.27,0.65)),cx=W/2,cy=H*0.46;
-  if(l<0.3){const y=lerp(-120,cy,drop*drop);c.save();c.fillStyle=C.cream;c.shadowColor=C.cream;c.shadowBlur=30*SC;c.beginPath();dropPath(c,cx,y,46);c.fill();c.restore();}
+  if(l<0.3){const y=lerp(-120,cy,drop*drop);c.save();c.fillStyle=C.brown;c.beginPath();dropPath(c,cx,y,46);c.fill();c.restore();}
   if(fl<=0)return;
   const R=Math.hypot(W,H)*0.62*fl;c.save();c.beginPath();c.arc(cx,cy,R,0,TAU);c.clip();c.fillStyle=C.cream;c.fillRect(0,0,W,H);
   const e=oC(P(l,0.45,0.95)),s=lerp(0.90,1,oB(P(l,0.45,1.1)))*(1+0.012*P(l,1.1,2.3));

@@ -49,7 +49,8 @@ exp = [(norm(w["w"]), w["s"]) for w in words["words"]]; import difflib
 mt = [m for m in difflib.SequenceMatcher(None, [x[0] for x in exp], [x[0] for x in H], autojunk=False).get_matching_blocks()]
 off = [H[m.b + k][1] - exp[m.a + k][1] for m in mt for k in range(m.size)]; clear = len(off) / max(1, len(exp)); sync = float(np.median(np.abs(off))) if off else 9
 if clear < .7: E.append(f"الكلام مو واضح في المكس: انسمع {clear:.0%} من الكلمات")
-if sync > .15: E.append(f"الصوت متأخر عن التوقيت {sync:.2f} ث")
+late = float(np.percentile(np.abs(off), 90)) if off else 9
+if sync > .07 or late > .3: E.append(f"الصوت مو متزامن مع التوقيت (الوسيط {sync:.2f} ث، وأسوأ 10% {late:.2f} ث)")
 rep = json.loads((D / "voice_report.json").read_text(encoding="utf-8"))
 if rep["voice"] != "Puck": E.append("المؤدي مو Puck")
 if rep["match"] < .9: Wn.append(f"مطابقة النطق {rep['match']:.0%}، راجع differences في voice_report.json")

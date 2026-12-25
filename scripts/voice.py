@@ -6,7 +6,7 @@
 يقرأ  pipeline/D/N/voice.txt   (سطر لكل جملة، بالتشكيل اللازم للنطق فقط، والأرقام بالحروف)
 يكتب voice.wav (بعد تقصير السكتات) + voice.m4a (للحفظ) + words.json (كل كلمة وتوقيتها، وكل جملة) + voice_report.json
 المفتاح من GEMINI_API_KEY أو GOOGLE_API_KEY فقط، وما ينطبع أبداً."""
-import argparse, base64, difflib, json, os, re, subprocess, sys, time, urllib.error, urllib.request
+import argparse, base64, difflib, hashlib, json, os, re, subprocess, sys, time, urllib.error, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 from common import *
@@ -119,7 +119,7 @@ sc, x, w, miss, dur = best
 pcm = (np.clip(x / max(1e-6, np.abs(x).max()) * 0.89, -1, 1) * 32767).astype("<i2").tobytes()
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-", str(D / "voice.wav"), "-c:a", "aac", "-b:a", "96k", str(D / "voice.m4a")], input=pcm, check=True)
 L = [{"line": i, "text": l, "s": min(q["s"] for q in w if q["line"] == i), "e": max(q["e"] for q in w if q["line"] == i)} for i, l in enumerate(lines)]
-(D / "words.json").write_text(json.dumps({"duration": round(dur, 3), "lines": L, "words": w}, ensure_ascii=False, indent=1), encoding="utf-8")
+(D / "words.json").write_text(json.dumps({"voice_sha": hashlib.sha256((D / "voice.wav").read_bytes()).hexdigest()[:16], "duration": round(dur, 3), "lines": L, "words": w}, ensure_ascii=False, indent=1), encoding="utf-8")
 rep = {"voice": "Puck", "match": sc, "duration": round(dur, 2), "hook_seconds": round(L[0]["e"], 2), "words_per_sec": round(len(w) / dur, 2), "differences": miss}
 (D / "voice_report.json").write_text(json.dumps(rep, ensure_ascii=False, indent=1), encoding="utf-8")
 print(json.dumps(rep, ensure_ascii=False, indent=1)); print("\n".join(f"{l['s']:6.2f}–{l['e']:5.2f}  {l['text']}" for l in L))
