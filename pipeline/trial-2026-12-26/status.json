@@ -1,0 +1,29 @@
+{
+  "publish_date": "trial-2026-12-26",
+  "trial": true,
+  "day_number": 1,
+  "required": 1,
+  "videos": [
+    {
+      "id": "trial-2026-12-26-1",
+      "n": 1,
+      "time": "20:00",
+      "stage": "idea",
+      "title": "قهوتك كل يوم بطعم؟ شوف وجه البن بعد ما تنزل الموية",
+      "slug": "v60-channeling-coffee-bed",
+      "qa_rounds": 0,
+      "video_url": null,
+      "cover_ms": null,
+      "seconds": null,
+      "posts": {},
+      "history": [
+        {
+          "stage": "idea",
+          "by": "taqteera-idea-researcher",
+          "at": "2026-12-25T16:21:06+03:00"
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-25T16:21:06+03:00"
+}
