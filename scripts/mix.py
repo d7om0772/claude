@@ -5,6 +5,7 @@ cues: [{"at":5.3,"sfx":"pour","db":-20,"pitch":1,"len":2.5}]  ← من window.EV
 pop نقرة ناعمة · tick عداد · tap خشب/سيراميك · drip قطرة · pour صب موية (len) · bubble فقاعات (len) · grind طحن (len)
 whoosh حركة · whip انتقال سريع · hit ارتطام ناعم · steam بخار (len) · glass رنة زجاج قصيرة · riser تصاعد"""
 import argparse, json, subprocess
+from pathlib import Path
 import numpy as np
 SR = 48000
 
@@ -50,14 +51,18 @@ ap = argparse.ArgumentParser(); ap.add_argument("cues"); ap.add_argument("voice"
 raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", a.voice, "-af", "highpass=f=70,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120:makeup=2", "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"], capture_output=True, check=True).stdout
 v = np.frombuffer(raw, "<f4").astype(float); v *= .8 / max(1e-6, np.abs(v).max()); N = int(a.len * SR); voice = np.zeros(N); voice[:min(N, len(v))] = v[:N]
 fx = np.zeros((N, 2)); cues = json.load(open(a.cues))
+G = json.loads((Path(__file__).resolve().parent.parent / "config/settings.json").read_text(encoding="utf-8"))["audio"]
+def rms(x):
+    h = int(.05 * SR); n = max(1, len(x) // h); return np.sqrt(np.mean(np.resize(x, n * h).reshape(n, h) ** 2, 1) + 1e-12)
+vl = np.percentile(rms(voice), 75); cap = vl * 10 ** (-G["sfx_below_voice_db"] / 20)  # مستوى الكلام، وأعلى مستوى مسموح لأي مؤثر
 for i, c in enumerate(cues):
-    x, pk = make(c["sfx"], c.get("pitch", 1), c.get("len"), np.random.default_rng(i + 1)); x = x / (np.abs(x).max() + 1e-9) * 10 ** (min(-12, c.get("db", -20)) / 20)
+    x, pk = make(c["sfx"], c.get("pitch", 1), c.get("len"), np.random.default_rng(i + 1)); x = x / (np.abs(x).max() + 1e-9) * 10 ** ((min(-15, c.get("db", -20)) + G["sfx_gain_db"]) / 20); x *= min(1, cap / rms(x).max())
     s = int((c["at"] - pk) * SR); k = max(0, -s); s = max(0, s); m = min(len(x) - k, N - s); pan = .5 + .18 * np.sin(i * 2.4)
     if m > 0: fx[s:s + m, 0] += x[k:k + m] * np.sqrt(2 * (1 - pan)); fx[s:s + m, 1] += x[k:k + m] * np.sqrt(2 * pan)
-w = int(.05 * SR); env = np.sqrt(np.convolve(voice ** 2, np.ones(w) / w, "same")); duck = 1 - .45 * np.clip(env / .12, 0, 1)  # الكلام فوق المؤثرات دايماً
+w = int(.05 * SR); env = np.sqrt(np.convolve(voice ** 2, np.ones(w) / w, "same")); duck = 1 - .6 * np.clip(env / .12, 0, 1)  # الكلام فوق المؤثرات دايماً
 mix = voice[:, None] + fx * duck[:, None]
 k = int(.012 * SR); mix[-k:] *= np.linspace(1, 0, k)[:, None]  # قطع مباشر بدون طقّة، مو تلاشي
 ff = lambda af, out: subprocess.run(["ffmpeg", "-y", "-hide_banner", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", "-af", af, *out], input=mix.astype("<f4").tobytes(), capture_output=True, check=True).stderr.decode()
 j = json.loads("{" + ff("loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", ["-f", "null", "-"]).rsplit("{", 1)[1].split("}")[0] + "}")
 ff("loudnorm=I=-14:TP=-1.5:LRA=11:linear=true:" + ":".join(f"measured_{k}={j[q]}" for k, q in (("I", "input_i"), ("TP", "input_tp"), ("LRA", "input_lra"), ("thresh", "input_thresh"))) + f":offset={j['target_offset']}", ["-ar", str(SR), a.out])
-print(f"مكس: {len(cues)} مؤثر، {a.len:.2f} ث")
+f = rms((fx * duck[:, None]).mean(1)); print(f"مكس: {len(cues)} مؤثر، {a.len:.2f} ث | أعلى مؤثر تحت الكلام بـ {20*np.log10(vl/f.max()):.0f} dB، والمتوسط بـ {20*np.log10(vl/np.sqrt(np.mean(f**2))):.0f} dB")

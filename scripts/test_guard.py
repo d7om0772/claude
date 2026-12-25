@@ -18,7 +18,7 @@ def t(name, want, inp, tool="mcp__Schedulin_MCP__create_post"):
     o = json.loads(r.stdout)["hookSpecificOutput"]; ok = o["permissionDecision"] == want; fail += not ok; print("✓" if ok else "✗✗", name, "→", o["permissionDecision"], "|", o["permissionDecisionReason"][:110])
 B("init", "--date", D); t("رابط غير مسجل", "deny", post())
 B("media", ID, "--url", url, "--cover-ms", "900", "--seconds", "35"); t("بدون اعتماد التحقق", "deny", post())
-B("set", ID, "produced", "--by", "taqteera-producer", ok=False); B("set", ID, "script", "--by", "taqteera-script-writer", "--title", "x"); B("set", ID, "approved", "--by", "taqteera-producer", ok=False)
+B("set", ID, "produced", "--by", "taqteera-producer", ok=False); vt = tmp / "pipeline" / D / "1/voice.txt"; vt.write_text("كلمة " * 100, encoding="utf-8"); B("set", ID, "script", "--by", "taqteera-script-writer", ok=False); print("✓ سكربت طويل → مرفوض"); vt.write_text("كلمة " * 72, encoding="utf-8"); B("set", ID, "script", "--by", "taqteera-script-writer", "--title", "x"); B("set", ID, "approved", "--by", "taqteera-producer", ok=False)
 B("set", ID, "approved", "--by", "taqteera-fact-checker"); t("بدون فحص", "deny", post()); B("set", ID, "produced", "--by", "taqteera-producer"); B("set", ID, "qa_passed", "--by", "taqteera-qa-publisher")
 t("سليم تيك توك", "allow", post()); t("سليم إنستقرام", "allow", post("instagram"))
 for n, i in {".torbo": "90b9cfda-a33e-41d9-ae57-60ca73a8f0db", "torbo_2026": "295b2580-150e-46cf-8931-ca5f754f06f8", "karaza IG": "8d5b03ca-7c75-4495-9ee9-21a2643642bb", "karaza TT": "7a7712e3-11c5-478a-9962-1246104cc85d"}.items(): t("حساب " + n, "deny", post(socialAccountId=i)); t("مسودة " + n, "deny", post(socialAccountId=i, action="draft", scheduledAt=None))

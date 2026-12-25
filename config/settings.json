@@ -11,7 +11,10 @@
   "max_per_day": 3,
   "colors": { "orange": "#FE6801", "brown": "#5A1500", "cream": "#FDF8EB" },
   "voice": { "provider": "gemini", "model": "gemini-3.8-flash-lite-tts", "fallback_model": "gemini-3.8-flash-tts", "name": "Puck" },
-  "video": { "width": 1080, "height": 1920, "fps": 30, "target_seconds": [30, 45], "max_seconds": 60, "hook_max_seconds": 3.0, "loudness_lufs": -14 },
+  "video": { "width": 1080, "height": 1920, "fps": 30, "target_seconds": [25, 35], "min_seconds": 22, "max_seconds": 38, "words": [60, 85], "hook_max_seconds": 3.0, "loudness_lufs": -14 },
+  "_video": "المدة 25 إلى 35 ثانية (طلب صاحب الحساب 2026-12-25)، ومسموح يزيد أو ينقص 3 ثواني بالكثير. words = عدد كلمات voice.txt اللي يجيب هالمدة بسرعة كلام طبيعية. الصوت ما يتسرّع أبداً",
+  "audio": { "sfx_gain_db": -7, "sfx_below_voice_db": 20 },
+  "_audio": "المؤثرات خفيفة ورا الكلام (طلب صاحب الحساب 2026-12-25). sfx_gain_db ينزّل كل المؤثرات، وsfx_below_voice_db = أعلى مؤثر لازم يكون تحت الكلام بهالقد. تبيها أخفض؟ زِد 20 أو نزّل -7",
   "sponsor": {
     "name": "متجر كرزة",
     "badge_text": "هذا المقطع برعاية متجر كرزة",

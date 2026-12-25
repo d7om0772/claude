@@ -59,7 +59,7 @@ start({shots:[{id,a,b,draw(c,t,lt),trans:{type,dur,..}}], hl:{0:['كلمة'],1:[
 6. **الشارة** مكانها ثابت فوق على اليمين (x من 554 إلى 1024، y من 484 إلى 620) وتدخل من اليمين. وقت ظهورها خل العنصر داخل المسرح (من 660 وتحت). الفحص يقيس بالبكسل إذا غطت شي.
 
 ## المؤثرات (events)
-`{at,sfx,db,pitch,len}`: `pop tick tap drip pour bubble grind whoosh whip hit steam glass riser`. بين -15 و-26 db، حدث كل 1–2 ثانية، وكلها مربوطة بحركة تنشاف. `pour bubble grind steam` لها `len`. **ممنوع أي لحن.**
+`{at,sfx,db,pitch,len}`: `pop tick tap drip pour bubble grind whoosh whip hit steam glass riser`. بين -18 و-26 db، حدث كل 1–2 ثانية، وكلها مربوطة بحركة تنشاف. `pour bubble grind steam` لها `len`. **ممنوع أي لحن.**
 
 ## الأوامر
 ```bash

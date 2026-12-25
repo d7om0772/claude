@@ -81,6 +81,9 @@ elif a.cmd == "set":
     st, v = get_video(a.id)
     if a.stage in NEXT and a.stage != v["stage"] and v["stage"] not in NEXT[a.stage]:
         die(f"{a.id}: ما يصير من {v['stage']} إلى {a.stage}")
+    if a.stage in ("script", "approved"):
+        vt = batch_dir(st["publish_date"]) / str(v["n"]) / "voice.txt"; n = len(vt.read_text(encoding="utf-8").split()) if vt.exists() else 0; lo, hi = settings()["video"]["words"]
+        if not lo <= n <= hi: die(f"{a.id}: voice.txt فيه {n} كلمة، والمسموح {lo} إلى {hi} (مدة 25 إلى 35 ثانية). اختصر الفكرة أو وضّحها، ولا تقطّع الكلام")
     if a.stage == "approved" and a.by != "taqteera-fact-checker": die("الاعتماد من موظف التحقق بس")
     if a.stage in ("qa_passed", "qa_failed"):
         if a.by != "taqteera-qa-publisher": die("نتيجة الفحص من موظف الفحص بس")

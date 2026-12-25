@@ -44,13 +44,13 @@ def tts(text, model):
 
 def tempo(x, k):
     if abs(k - 1) < .01: return x
-    k = min(1.15, max(.95, k))
+    k = min(1.0, max(.92, k))  # يهدّي بس. التسريع ممنوع (طلب صاحب الحساب 2026-12-25)
     r = subprocess.run(["ffmpeg", "-loglevel", "error", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", "-af", f"atempo={k}", "-f", "f32le", "-"], input=x.astype("<f4").tobytes(), capture_output=True, check=True).stdout
     return np.frombuffer(r, "<f4")
 
 
-def cap_gaps(x, keep=0.30, limit=0.42, thr_db=-42):
-    """يقص الصمت في الأول والأخير، ويقصر أي سكتة أطول من limit إلى keep."""
+def cap_gaps(x, keep=0.45, limit=0.60, thr_db=-42):
+    """يقص الصمت في الأول والأخير، ويقصر السكتات الطويلة بس (أطول من limit) إلى keep. السكتة الطبيعية تبقى عشان الكلام ما يبان مستعجل."""
     h = SR // 100; n = len(x) // h
     rms = np.sqrt(np.mean(x[:n * h].reshape(n, h) ** 2, 1) + 1e-12); on = 20 * np.log10(rms / (np.percentile(rms, 95) + 1e-9)) > thr_db + 12
     idx = np.flatnonzero(on)
@@ -101,7 +101,7 @@ def align(lines, hw, dur):
 
 
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-ap.add_argument("id"); ap.add_argument("--takes", type=int, default=2); ap.add_argument("--speed", type=float, default=1.0, help="0.95-1.15 تسريع بدون تغيير الطبقة"); a = ap.parse_args()
+ap.add_argument("id"); ap.add_argument("--takes", type=int, default=2); ap.add_argument("--speed", type=float, default=1.0, help="0.92-1.0 تهدية بدون تغيير الطبقة. ما فيه تسريع"); a = ap.parse_args()
 s = settings()
 if s["voice"]["name"] != "Puck": die("المؤدي دايماً Puck")
 D = video_dir(a.id); lines = [l.strip() for l in (D / "voice.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
@@ -138,5 +138,7 @@ print(json.dumps(rep, ensure_ascii=False, indent=1)); print("\n".join(f"{l['s']:
 warn = []
 if sc < 0.93: warn.append("المطابقة أقل من 93%: اسمع الفروقات فوق وعدّل كتابة الكلمة في voice.txt وأعد")
 if L[0]["e"] > s["video"]["hook_max_seconds"]: warn.append("الهوك أطول من 3 ثواني")
-if dur > s["video"]["max_seconds"] - .3: warn.append("المقطع طويل")
+vd = s["video"]
+if not vd["min_seconds"] <= dur <= vd["max_seconds"]: warn.append(f"المدة {dur:.1f} ث برّا المسموح ({vd['min_seconds']} إلى {vd['max_seconds']}). الحل في عدد الكلمات مو في السرعة: رجّعه للمنسق يعدّل السكربت")
+if len(w) / dur > 2.9: warn.append(f"الكلام سريع ({len(w)/dur:.1f} كلمة/ث). هدّه: --speed 0.95")
 print("\n".join("⚠ " + q for q in warn) or "✓ الصوت سليم")

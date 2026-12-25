@@ -97,7 +97,8 @@ def check_scene(p, words):
         if x["at"] > T - .6 and x["sfx"] in ("hit", "glass", "riser"): E.append(f"مؤثر ختام ({x['sfx']}) في آخر المقطع، شيله")
     if (c := closing(words["lines"][-1]["text"])): E.append(c)
     if T > vd["max_seconds"]: E.append(f"المدة {T:.1f} ث أطول من {vd['max_seconds']}")
-    if not vd["target_seconds"][0] - 5 <= T <= vd["target_seconds"][1] + 5: Wn.append(f"المدة {T:.1f} ث برّا الهدف {vd['target_seconds']}")
+    if T < vd["min_seconds"]: E.append(f"المدة {T:.1f} ث أقصر من {vd['min_seconds']}")
+    if not vd["target_seconds"][0] <= T <= vd["target_seconds"][1]: Wn.append(f"المدة {T:.1f} ث برّا الهدف {vd['target_seconds']}")
     if hook > vd["hook_max_seconds"]: E.append(f"الهوك {hook:.1f} ث أطول من {vd['hook_max_seconds']}")
     for x in p["shots"]:
         if x["b"] - x["a"] > 9: Wn.append(f"لقطة {x['id']} طولها {x['b']-x['a']:.1f} ث، تأكد إن فيها أحداث كافية")
