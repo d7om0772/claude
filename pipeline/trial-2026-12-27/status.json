@@ -8,14 +8,25 @@
       "id": "trial-2026-12-27-1",
       "n": 1,
       "time": "20:00",
-      "stage": "qa_passed",
+      "stage": "scheduled",
       "title": "كل يوم بطعم؟ ناظر سطح البن",
       "slug": "v60-channeling-coffee-bed",
       "qa_rounds": 1,
-      "video_url": null,
-      "cover_ms": null,
-      "seconds": null,
-      "posts": {},
+      "video_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798211733/taqteera/trial-2026-12-27-1-r1.mp4",
+      "cover_ms": 900,
+      "seconds": 46.47,
+      "posts": {
+        "tiktok": {
+          "id": "50695eae-8bdb-4c4c-8a79-6f8d256b3c4a",
+          "at": null,
+          "url": null
+        },
+        "instagram": {
+          "id": "9f84f47a-9b26-43a2-a18f-4a4399e70d5a",
+          "at": null,
+          "url": null
+        }
+      },
       "history": [
         {
           "stage": "idea",
@@ -47,9 +58,21 @@
           "stage": "qa_passed",
           "by": "taqteera-qa-publisher",
           "at": "2026-12-25T18:14:48+03:00"
+        },
+        {
+          "stage": "scheduled:tiktok",
+          "by": "taqteera-qa-publisher",
+          "at": "2026-12-25T18:15:46+03:00",
+          "note": "50695eae-8bdb-4c4c-8a79-6f8d256b3c4a"
+        },
+        {
+          "stage": "scheduled:instagram",
+          "by": "taqteera-qa-publisher",
+          "at": "2026-12-25T18:15:46+03:00",
+          "note": "9f84f47a-9b26-43a2-a18f-4a4399e70d5a"
         }
       ]
     }
   ],
-  "updated_at": "2026-12-25T18:14:48+03:00"
+  "updated_at": "2026-12-25T18:15:46+03:00"
 }
