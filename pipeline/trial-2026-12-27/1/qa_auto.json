@@ -1,0 +1,31 @@
+{
+  "id": "trial-2026-12-27-1",
+  "at": "2026-12-25T18:13:32+03:00",
+  "pass_auto": true,
+  "errors": [],
+  "warnings": [],
+  "seconds": 46.47,
+  "size_mb": 20.3,
+  "lufs": -14.1,
+  "peak_db": -1.4,
+  "words_clear": 0.78,
+  "sync_error_s": 0.0,
+  "end": {
+    "motion": 0.0284,
+    "quiet_s": 0.02
+  },
+  "sponsor": [
+    {
+      "from": 6.25,
+      "to": 8.85
+    },
+    {
+      "from": 18.95,
+      "to": 21.5
+    },
+    {
+      "from": 32.13,
+      "to": 34.73
+    }
+  ]
+}
