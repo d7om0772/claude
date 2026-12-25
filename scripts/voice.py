@@ -105,6 +105,7 @@ D = video_dir(a.id); lines = [l.strip() for l in (D / "voice.txt").read_text(enc
 text = "\n".join(lines)
 if re.search(r"[0-9٠-٩]", text): die("اكتب الأرقام بالحروف في voice.txt")
 if any(w in re.sub(r"[\u064B-\u0652]", "", text) for w in ("برعاية", s["sponsor"]["name"], "karaza")): die("الرعاية ما تنقال صوتياً")
+if (c := closing(lines[-1])): die(c)
 with ThreadPoolExecutor(3) as ex: takes = list(ex.map(lambda _: cap_gaps(tempo(tts(text, s), a.speed)), range(max(1, min(3, a.takes)))))
 best = None
 for i, x in enumerate(takes):
@@ -126,5 +127,5 @@ print(json.dumps(rep, ensure_ascii=False, indent=1)); print("\n".join(f"{l['s']:
 warn = []
 if sc < 0.93: warn.append("المطابقة أقل من 93%: اسمع الفروقات فوق وعدّل كتابة الكلمة في voice.txt وأعد")
 if L[0]["e"] > s["video"]["hook_max_seconds"]: warn.append("الهوك أطول من 3 ثواني")
-if dur > s["video"]["max_seconds"] - 2.3: warn.append("المقطع طويل")
+if dur > s["video"]["max_seconds"] - .3: warn.append("المقطع طويل")
 print("\n".join("⚠ " + q for q in warn) or "✓ الصوت سليم")

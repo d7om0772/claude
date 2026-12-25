@@ -22,7 +22,6 @@
     "appearances": [2, 3],
     "seconds": [2.0, 3.0]
   },
-  "logo": "assets/taqteera-logo.png",
   "accounts": {
     "tiktok": { "id": "041a088d-8d1a-4855-ab13-45fb1a8ffd4e", "username": "taqteera" },
     "instagram": { "id": "e57e175d-dbc1-43a5-9e20-226b5af6af37", "username": "taqteera" }

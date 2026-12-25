@@ -1,14 +1,12 @@
-// قالب شارة الرعاية (واحد لكل المقاطع). الشكل ثابت، والمكان والتوقيت من SPONSOR في scene.js.
-//   window.SPONSOR=[{a:9.2,b:11.8,slot:'left-low'},{a:22,b:24.6,x:60,y:560}]
-// القيود يفحصها scripts/check_scene.mjs: 2-3 ظهورات، 2-3 ثواني، بعد الهوك، أماكن مختلفة، داخل المنطقة الآمنة، ما تتقاطع مع النص.
+// قالب شارة الرعاية (واحد لكل المقاطع). الشكل والمكان ثابتين: فوق على اليمين، تحت شريط النص مباشرة، وتدخل من جهة اليمين (قرار صاحب الحساب 2026-12-25).
+//   window.SPONSOR=[{a:9.2,b:11.8},{a:22,b:24.6}]   ← التوقيت بس
+// القيود يفحصها scripts/build.py: 2-3 ظهورات، 2-3 ثواني، بعد الهوك، في لقطات مختلفة، وما تغطي نص ولا عنصر.
 // الاسم والنص والشعار ولونه من config/settings.json → sponsor (عن طريق cfg.js)
-const BADGE={w:470,h:148,...CFG.sponsor};
-const SLOTS={'left-top':[56,462],'right-top':[554,462],'left-low':[56,1400],'right-low':[454,1400]}; // فوق المسرح أو تحته
-const badgeXY=s=>s.slot?SLOTS[s.slot]:[s.x,s.y];
-window.badgeRect=t=>{const s=(window.SPONSOR||[]).find(s=>t>=s.a&&t<=s.b);if(!s)return null;const [x,y]=badgeXY(s);return [x,y,BADGE.w,BADGE.h];};
+const BADGE={x:554,y:436,w:470,h:148,...CFG.sponsor};
+window.badgeRect=t=>{const s=(window.SPONSOR||[]).find(s=>t>=s.a&&t<=s.b);return s?[BADGE.x,BADGE.y,BADGE.w,BADGE.h]:null;};
 window.drawSponsor=function(c,t){(window.SPONSOR||[]).forEach(s=>{
   const e=ioS(P(t,s.a,s.a+0.45))*(1-ioS(P(t,s.b-0.4,s.b)));if(e<=0.005)return;
-  const [x0,y]=badgeXY(s),{w,h}=BADGE,left=x0+w/2<W/2,x=x0+(left?-1:1)*(1-e)*70;
+  const {y,w,h}=BADGE,x=BADGE.x+(1-e)*160;
   const sh=P(t,s.a+0.35,s.a+1.3);
   c.save();c.globalAlpha=e;snap(c);
   // لوح زجاجي كريمي فاتح: يبان على البيج بالحافة والظل

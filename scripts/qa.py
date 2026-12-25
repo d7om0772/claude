@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """الفحص النهائي على ملف الفيديو نفسه: qa.py ID
-يكتب work/ID/qa/ (sheet.jpg لكل المقطع، badge_N.jpg لكل ظهور للشارة، hook.jpg، outro.jpg بالحجم الكامل) و pipeline/D/N/qa_auto.json"""
+يكتب work/ID/qa/ (sheet.jpg لكل المقطع، badge_N.jpg لكل ظهور للشارة، hook.jpg، end.jpg آخر فريم، بالحجم الكامل) و pipeline/D/N/qa_auto.json"""
 import json, re, shutil, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
@@ -27,8 +27,8 @@ def heard():
 
 
 sp = sorted(p["sponsor"], key=lambda q: q["a"]); jobs = [((q["a"] + q["b"]) / 2, Q / f"badge_{i+1}.jpg", 1080) for i, q in enumerate(sp)]
-jobs += [(.8, Q / "hook.jpg", 1080), (T - .4, Q / "outro.jpg", 1080)]
-ts = {.3, 1.0} | {round(x["a"] + k * (x["b"] - x["a"]), 2) for x in p["shots"] for k in (.08, .35, .65, .92)} | {round(q["a"] + .2, 2) for q in sp} | {round((q["a"] + q["b"]) / 2, 2) for q in sp} | {round(T - 2, 2), round(T - .5, 2)}
+jobs += [(.8, Q / "hook.jpg", 1080), (T - .07, Q / "end.jpg", 1080)]
+ts = {.3, 1.0} | {round(x["a"] + k * (x["b"] - x["a"]), 2) for x in p["shots"] for k in (.08, .35, .65, .92)} | {round(q["a"] + .2, 2) for q in sp} | {round((q["a"] + q["b"]) / 2, 2) for q in sp} | {round(T - .6, 2), round(T - .07, 2)}
 jobs += [(t, Q / "all" / f"{t:05.2f}.jpg", 405) for t in sorted(ts) if t < T]
 with ThreadPoolExecutor(6) as ex:
     h = ex.submit(heard); ld = ex.submit(run, "ffmpeg", "-hide_banner", "-i", str(mp4), "-af", "ebur128=peak=true", "-vf", "scale=270:-2,freezedetect=n=0.0004:d=1.4,blackdetect=d=0.3:pix_th=0.04", "-f", "null", "-")
@@ -43,7 +43,14 @@ I = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", L)[-1]); pk = float(re.findall(r"P
 if not -16 <= I <= -12.5: E.append(f"مستوى الصوت {I} LUFS")
 if pk > -.3: E.append(f"الصوت يقص {pk} dB")
 for a in re.findall(r"freeze_start: ([\d.]+)", L):
-    if float(a) < T - 3: Wn.append(f"الصورة واقفة من {float(a):.1f} ث")
+    Wn.append(f"الصورة واقفة من {float(a):.1f} ث")
+# النهاية: الصورة تتحرك والصوت شغال لين القطع
+g = [np.frombuffer(subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", f"{T-k:.2f}", "-i", str(mp4), "-frames:v", "1", "-vf", "scale=270:480,format=gray", "-f", "rawvideo", "-"], capture_output=True).stdout, "u1").astype(int) for k in (.5, .07)]
+move = float((np.abs(g[0] - g[1]) > 10).mean()) if g[0].size and g[0].size == g[1].size else 0
+if move < .001: E.append("الصورة واقفة في آخر نص ثانية. خل الحركة مستمرة لين القطع")
+pcm = np.frombuffer(subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(mp4), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"], capture_output=True).stdout, "<f4"); pcm = pcm[:int(T * 16000)]
+lv = np.sqrt(np.mean(pcm[:len(pcm) // 320 * 320].reshape(-1, 320) ** 2, 1)); quiet = round((len(lv) - 1 - np.flatnonzero(lv > lv.max() * .03)[-1]) * .02, 2)
+if quiet > .35: E.append(f"سكوت {quiet} ث في آخر المقطع، لازم يقطع مع آخر كلمة")
 if "black_start" in L: E.append("فيه فريمات سودا")
 exp = [(norm(w["w"]), w["s"]) for w in words["words"]]; import difflib
 mt = [m for m in difflib.SequenceMatcher(None, [x[0] for x in exp], [x[0] for x in H], autojunk=False).get_matching_blocks()]
@@ -56,5 +63,5 @@ if rep["voice"] != "Puck": E.append("المؤدي مو Puck")
 if rep["match"] < .9: Wn.append(f"مطابقة النطق {rep['match']:.0%}، راجع differences في voice_report.json")
 subprocess.run([sys.executable, str(ROOT / "scripts/sheet.py"), str(Q / "all"), str(Q / "sheet.jpg")])
 R = {"id": vid, "at": now().isoformat(timespec="seconds"), "pass_auto": not E, "errors": E, "warnings": Wn, "seconds": round(dur, 2), "size_mb": round(int(v["format"]["size"]) / 1e6, 1), "lufs": I, "peak_db": pk, "words_clear": round(clear, 2), "sync_error_s": round(sync, 3),
-     "sponsor": [{"from": q["a"], "to": q["b"], "where": q.get("slot") or [q.get("x"), q.get("y")]} for q in sp]}
+     "end": {"motion": round(move, 4), "quiet_s": quiet}, "sponsor": [{"from": round(q["a"], 2), "to": round(q["b"], 2)} for q in sp]}
 (D / "qa_auto.json").write_text(json.dumps(R, ensure_ascii=False, indent=2), encoding="utf-8"); print(json.dumps(R, ensure_ascii=False, indent=2)); print("شوف:", Q); sys.exit(bool(E))

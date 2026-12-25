@@ -22,7 +22,7 @@ def assemble(vid):
     s = settings(); sp = s["sponsor"]; im = Image.open(ROOT / sp["logo"]).convert("RGBA"); b = im.getchannel("A").point(lambda v: 255 * (v > 16)).getbbox()
     name, text = sp["name"], sp["badge_text"]
     if not text.endswith(name): die("sponsor.badge_text لازم ينتهي باسم الراعي")
-    cfg = {"sponsor": {"l1": text[:-len(name)].strip(), "l2": name, "logo": sp["logo"], "crop": [b[0], b[1], b[2] - b[0], b[3] - b[1]], "color": sp["color"]}, "logo": s["logo"]}
+    cfg = {"sponsor": {"l1": text[:-len(name)].strip(), "l2": name, "logo": sp["logo"], "crop": [b[0], b[1], b[2] - b[0], b[3] - b[1]], "color": sp["color"]}}
     (W / "cfg.js").write_text("window.CFG=" + json.dumps(cfg, ensure_ascii=False) + ";", encoding="utf-8")
     return D, W
 
@@ -46,29 +46,28 @@ def unsafe(x, y, w, h):
 def check_scene(p, words):
     """يرجع (أخطاء، تنبيهات)"""
     s = settings(); sp, vd = s["sponsor"], s["video"]; E, Wn = [], []
-    S, O, T = p["sponsor"], p["outro"], p["total"]; hook = words["lines"][0]["e"]; last = words["lines"][-1]["e"]
+    S, T = p["sponsor"], p["total"]; hook = words["lines"][0]["e"]
     lo, hi = sp["appearances"]; a, b = sp["seconds"]
     if not lo <= len(S) <= hi: E.append(f"الشارة تظهر {len(S)} مرات، المطلوب {lo}-{hi}")
     rect = lambda t: next((f["badge"] for f in p["frames"] if abs(f["t"] - t) < .06), None)
-    shot = lambda t: next((x["id"] for x in p["shots"] if x["a"] <= t < x["b"]), "?"); pos, seen = [], []
+    shot = lambda t: next((x["id"] for x in p["shots"] if x["a"] <= t < x["b"]), "?"); seen = []
     for i, q in enumerate(sorted(S, key=lambda q: q["a"])):
         d, m = q["b"] - q["a"], (q["a"] + q["b"]) / 2; r = rect(round(m, 1))
         if not a - .01 <= d <= b + .01: E.append(f"ظهور {i+1} مدته {d:.1f} ث (المطلوب {a}-{b})")
         if q["a"] < hook: E.append(f"ظهور {i+1} قبل نهاية الهوك ({hook:.1f} ث)")
-        if O and q["b"] > O["a"]: E.append(f"ظهور {i+1} داخل على النهاية")
+        if q["b"] > T - .3: E.append(f"ظهور {i+1} لازم يختفي قبل نهاية المقطع ({T:.1f} ث)")
         if not r: E.append(f"ظهور {i+1} ما انرسم"); continue
         if (u := unsafe(*r)): E.append(f"ظهور {i+1}: {u}")
-        if abs(r[0] + r[2] / 2 - 540) < 130: E.append(f"ظهور {i+1} في وسط الشاشة، لازم جانبية")
-        if pos and pos[-1] == r[:2]: E.append(f"ظهور {i+1} في نفس مكان اللي قبله")
+        if r[0] < 540 or r[1] + r[3] > 640: E.append(f"ظهور {i+1} لازم فوق على اليمين (القالب يحطها لحاله)")
         if shot(m) in seen: E.append(f"ظهور {i+1} في نفس لقطة ظهور ثاني ({shot(m)})")
-        pos.append(r[:2]); seen.append(shot(m))
+        seen.append(shot(m))
         for f in p["frames"]:
             if q["a"] <= f["t"] <= q["b"] and f["badge"]:
                 for x in f["text"]:
                     if hit(f["badge"], x[:4], 8): E.append(f"الشارة تغطي النص «{x[4]}» عند {f['t']} ث"); break
                 if f["box"] and len(f["box"]) > 4 and f["box"][4] > .04: E.append(f"الشارة تغطي {f['box'][4]:.0%} من عنصر مرسوم تحتها عند {f['t']} ث"); break
     for x in p["shots"]:  # كل شي في المنتصف
-        d = (x.get("trans") or {}).get("dur", 0); e = min(x["b"], O["a"] if O else T)
+        d = (x.get("trans") or {}).get("dur", 0); e = min(x["b"], T)
         C = [(f["t"], (f["box"][0] + f["box"][2]) / 2 - 540, f["box"][2] - f["box"][0]) for f in p["frames"] if f["box"] and x["a"] + d <= f["t"] < e]
         if not C: continue
         avg = sum(c[1] for c in C) / len(C); worst = max(C, key=lambda c: abs(c[1])); wide = max(c[2] for c in C)
@@ -78,7 +77,6 @@ def check_scene(p, words):
     if len(S) > 1 and max(q["a"] for q in S) - min(q["a"] for q in S) < .3 * T: E.append("ظهورات الشارة متلاصقة، وزعها على المقطع")
     bad = {}
     for f in p["frames"]:
-        if O and f["t"] >= O["a"]: continue
         for x in f["text"]:
             if (u := unsafe(*x[:4])): bad.setdefault((x[4], u), f["t"])
         L = [x for x in f["text"]]
@@ -90,11 +88,14 @@ def check_scene(p, words):
     for x in p["text"]:
         if x["b"] - x["a"] < .9: E.append(f"نص «{x['s']}» يظهر {x['b']-x['a']:.1f} ث بس")
         if any(w in x["s"] for w in (sp["name"], "برعاية", "خصم")): E.append(f"نص «{x['s']}» فيه كلام دعائي")
-    if not O: E.append("ناقص window.OUTRO")
-    else:
-        if O["a"] < last - .05: E.append(f"النهاية تبدأ {O['a']:.2f} قبل ما يخلص الكلام {last:.2f}")
-        if O["a"] > last + 1.2: E.append("فراغ طويل بين آخر كلمة والنهاية")
-        if not 2.2 <= T - O["a"] <= 2.6: E.append(f"مدة النهاية {T-O['a']:.2f} ث، لازم 2.3")
+    # النهاية: قطع مباشر مع آخر كلمة، بدون أي تمهيد
+    if abs(T - p["end"]) > .02: E.append(f"المقطع لازم ينتهي عند END ({p['end']:.2f} ث) مو {T:.2f}. شيل total من start")
+    for x in p["text"]:
+        if T - .8 < x["b"] < T: E.append(f"نص «{x['s']}» يختفي قبل القطع. خله b:END+1 عشان يبقى على الشاشة")
+    if len(p["shots"]) > 1 and T - p["shots"][-1]["a"] < 1.5: E.append("آخر لقطة أقصر من 1.5 ث، تبان كأنها ختام")
+    for x in p["events"]:
+        if x["at"] > T - .6 and x["sfx"] in ("hit", "glass", "riser"): E.append(f"مؤثر ختام ({x['sfx']}) في آخر المقطع، شيله")
+    if (c := closing(words["lines"][-1]["text"])): E.append(c)
     if T > vd["max_seconds"]: E.append(f"المدة {T:.1f} ث أطول من {vd['max_seconds']}")
     if not vd["target_seconds"][0] - 5 <= T <= vd["target_seconds"][1] + 5: Wn.append(f"المدة {T:.1f} ث برّا الهدف {vd['target_seconds']}")
     if hook > vd["hook_max_seconds"]: E.append(f"الهوك {hook:.1f} ث أطول من {vd['hook_max_seconds']}")

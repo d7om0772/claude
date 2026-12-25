@@ -56,6 +56,7 @@ for i, c in enumerate(cues):
     if m > 0: fx[s:s + m, 0] += x[k:k + m] * np.sqrt(2 * (1 - pan)); fx[s:s + m, 1] += x[k:k + m] * np.sqrt(2 * pan)
 w = int(.05 * SR); env = np.sqrt(np.convolve(voice ** 2, np.ones(w) / w, "same")); duck = 1 - .45 * np.clip(env / .12, 0, 1)  # الكلام فوق المؤثرات دايماً
 mix = voice[:, None] + fx * duck[:, None]
+k = int(.012 * SR); mix[-k:] *= np.linspace(1, 0, k)[:, None]  # قطع مباشر بدون طقّة، مو تلاشي
 ff = lambda af, out: subprocess.run(["ffmpeg", "-y", "-hide_banner", "-f", "f32le", "-ar", str(SR), "-ac", "2", "-i", "-", "-af", af, *out], input=mix.astype("<f4").tobytes(), capture_output=True, check=True).stderr.decode()
 j = json.loads("{" + ff("loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", ["-f", "null", "-"]).rsplit("{", 1)[1].split("}")[0] + "}")
 ff("loudnorm=I=-14:TP=-1.5:LRA=11:linear=true:" + ":".join(f"measured_{k}={j[q]}" for k, q in (("I", "input_i"), ("TP", "input_tp"), ("LRA", "input_lra"), ("thresh", "input_thresh"))) + f":offset={j['target_offset']}", ["-ar", str(SR), a.out])

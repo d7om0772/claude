@@ -8,6 +8,6 @@ need "ffmpeg" "command -v ffmpeg"
 need "node + playwright" "node -e \"const m=require('module');m.createRequire('/opt/node22/lib/node_modules/')('playwright')\" || node -e \"require('playwright')\""
 need "مكتبات بايثون" "python3 -c 'import faster_whisper,numpy,PIL,requests'"
 need "مفتاح Gemini (موجود، بدون طباعته)" '[ -n "${GEMINI_API_KEY:-$GOOGLE_API_KEY}" ]'
-need "الشعارات" "[ -s assets/taqteera-logo.png ] && [ -s assets/karaza-logo.png ]"
+need "شعار الراعي" "[ -s assets/karaza-logo.png ]"
 [ -f PAUSE ] && echo "⏸ ملف PAUSE موجود: لا نشر"
 [ $ok = 1 ] && echo "جاهز" || exit 1

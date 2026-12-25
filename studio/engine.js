@@ -109,6 +109,8 @@ const VOX=window.VO||{lines:[],words:[],duration:10};
 const nrm=w=>w.replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[^\u0621-\u064A\w]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه');
 const LINE=i=>{const l=VOX.lines[i];if(!l)throw new Error('ما فيه جملة رقم '+i);return l;};
 const WORD=(i,w,n=0)=>{const m=VOX.words.filter(x=>x.line===i&&nrm(x.w).includes(nrm(w)))[n];if(!m)throw new Error(`ما لقيت كلمة "${w}" في الجملة ${i}`);return m.s;};
+// نهاية المقطع: قطع مباشر أول ما يخلص صوت آخر كلمة. بدون شاشة ختام ولا تلاشي (قرار صاحب الحساب 2026-12-25)
+window.END=Math.ceil((Math.max(VOX.duration||0,VOX.lines.at(-1)?.e||0)+.04)*30)/30;
 // ===== المؤلّف =====
 // SHOTS=[{id,a,b,draw(c,t,lt), trans:{type,dur,...}}] — trans = كيف تدخل هاللقطة (يبدأ عند a وياخذ dur)
 let SHOTS=[],TEXT=[],TOTAL_=10;
@@ -119,8 +121,7 @@ function compose(t){const g=ctx;base(g);TEXTBOX.length=0;
   base(g);
   if(TEXT.some(T=>t>=T.a-0.25&&t<=T.b+0.6)){snap(g);TEXT.forEach(T=>words(g,T,t));}
   if(window.drawSponsor)window.drawSponsor(g,t);
-  base(g);
-  if(window.drawOutro)window.drawOutro(g,t);}
+}
 // حدود اللي مرسوم في اللقطة (بدون نص ولا شارة): يرجع [x0,y0,x1,y1] أو null. يستخدمه الفحص عشان يتأكد إن العنصر في المنتصف
 function contentBox(t,badge){const s=SHOTS.find(s=>t<s.b)||SHOTS[SHOTS.length-1];const px=fn=>{layer(L1,fn);return L1.getContext('2d').getImageData(0,0,cv.width,cv.height).data;};
   const A=px(c=>s.draw(c,t,t-s.a)),B=px(c=>bg(c)),w=cv.width,h=cv.height,cols=new Array(w).fill(0),rows=new Array(h).fill(0);
@@ -129,6 +130,6 @@ function contentBox(t,badge){const s=SHOTS.find(s=>t<s.b)||SHOTS[SHOTS.length-1]
   if(badge){let n=0,m=0;const [bx,by,bw,bh]=badge.map(v=>Math.round(v*SC));for(let y=by;y<by+bh;y++)for(let x=bx;x<bx+bw;x++){const i=4*(y*w+x);m++;if(Math.abs(A[i]-B[i])+Math.abs(A[i+1]-B[i+1])+Math.abs(A[i+2]-B[i+2])>54)n++;}r.push(+(n/m).toFixed(3));}return r;}
 const IMG={};const loadImg=(k,src)=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>{IMG[k]=i;ok();};i.onerror=()=>no(new Error('image '+src));i.src=src;});
 // يستدعى مرة في آخر scene.js
-function start({shots,text,total,events}){SHOTS=shots;TEXT=text;TOTAL_=total;window.TOTAL=total;window.EVENTS=events||[];window.renderAt=t=>compose(t);
-  window.ready=Promise.all([...['700 80px Rx','600 60px Px'].map(f=>document.fonts.load(f,'ليش قهوتك ٩٣ V60 ؟')),loadImg('brand',CFG.logo),loadImg('sponsor',CFG.sponsor.logo)])
+function start({shots,text,total=window.END,events}){SHOTS=shots;TEXT=text;TOTAL_=total;window.TOTAL=total;window.EVENTS=events||[];window.renderAt=t=>compose(t);
+  window.ready=Promise.all([...['700 80px Rx','600 60px Px'].map(f=>document.fonts.load(f,'ليش قهوتك ٩٣ V60 ؟')),loadImg('sponsor',CFG.sponsor.logo)])
     .then(()=>{if(q.has('t'))compose(parseFloat(q.get('t')));else(function tick(n){compose((n/1000)%TOTAL_);requestAnimationFrame(tick);})(0);return true;});}

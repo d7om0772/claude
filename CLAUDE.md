@@ -33,7 +33,7 @@
 | `pipeline/D/` | دفعة كل يوم نشر: `status.json` + مجلد لكل مقطع (idea, script, voice.txt, sources, voice.m4a, words.json, scene.js, caption-*, qa) |
 | `content/ideas.md` · `content/published.md` | بنك الأفكار · سجل المنشورات |
 | `docs/` | brand · strategy · scene-guide (دليل المنتج) · pronunciation |
-| `studio/` | الثيم والمحرك وأدوات القهوة وقالب الشارة والنهاية + `examples/` |
+| `studio/` | الثيم والمحرك وأدوات القهوة وقالب الشارة + `examples/` |
 | `scripts/` | `batch.py` الحالة · `voice.py` · `build.py` · `qa.py` · `upload.py` · `caption_check.py` · `git_save.sh` |
 | `logs/` · `reports/` | runs.md و issues.md · التقارير الأسبوعية |
 
