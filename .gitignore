@@ -1,0 +1,7 @@
+work/
+*.mp4
+*.wav
+__pycache__/
+*.tmp
+.env*
+.claude/settings.local.json
