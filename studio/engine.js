@@ -61,8 +61,9 @@ function pillGeo(c,T){c.save();c.direction='rtl';let size=T.size||SIZE.head;cons
   const lines=T.s.split('\n');let w=Math.max(...lines.map(l=>c.measureText(l).width));
   if(w+size*1.1>maxW){size*=maxW/(w+size*1.1);w=Math.max(...lines.map(l=>{c.font=FONT(0,size);return c.measureText(l).width;}));}
   c.restore();const lh=size*1.38,ph=lh*lines.length+size*0.3,pw=w+size*1.1,x=T.x??W/2;return {size,lines,lh,pw,ph,x};}
-function words(c,T,t){if(t<T.a-0.25||t>T.b+0.6)return;T.y??=SIZE.y;const g=pillGeo(c,T),{size,lines,lh,pw,ph,x:cx}=g;
-  const ce=(T.instant?1:oC((t-T.a+0.18)/0.45))*(1-oC((t-T.b-0.15)/0.35));
+function words(c,T,t){if(t<T.a-0.25||t>T.b+0.6)return;T.y??=SIZE.y;const now=T.instant||T.a<=0; // نص الهوك كامل من أول فريم
+  const g=pillGeo(c,T),{size,lines,lh,pw,ph,x:cx}=g;
+  const ce=(now?1:oC((t-T.a+0.18)/0.45))*(1-oC((t-T.b-0.15)/0.35));
   if(ce>0.45)TEXTBOX.push([cx-pw/2,T.y-ph/2,pw,ph,T.s]);
   c.save();c.direction='rtl';c.textAlign='right';c.textBaseline='alphabetic';
   if(ce>0.01){const s=lerp(0.92,1,ce),sh=P(t,T.a+0.1,T.a+1.2);c.save();c.translate(cx,T.y+(1-ce)*18);c.scale(s,s);
@@ -72,7 +73,7 @@ function words(c,T,t){if(t<T.a-0.25||t>T.b+0.6)return;T.y??=SIZE.y;const g=pillG
   const sp=c.measureText(' ').width;let n=0;
   lines.forEach((ln,li)=>{const ws=ln.split(' '),wd=ws.map(w=>c.measureText(w).width),tot=wd.reduce((a,b)=>a+b,0)+sp*(ws.length-1);
     let x=cx+tot/2;const by=T.y-ph/2+size*0.15+lh*(li+1)-lh*0.30;
-    ws.forEach((w,i)=>{const ein=T.instant?1:oC((t-T.a-n*0.08)/0.42),eout=oC((t-T.b-n*0.04)/0.32),e=ein*(1-eout);n++;
+    ws.forEach((w,i)=>{const ein=now?1:oC((t-T.a-n*0.08)/0.42),eout=oC((t-T.b-n*0.04)/0.32),e=ein*(1-eout);n++;
       if(e>0.01){c.globalAlpha=e;c.filter=e<0.98?`blur(${(1-e)*12*SC}px)`:'none';
         const bare=w.replace(/[؟?!،.:«»"]/g,'');c.fillStyle=T.col?C[T.col]||T.col:(T.hl||[]).includes(bare)?C.orange:C.cream;
         c.fillText(w,x,by+(1-ein)*26-eout*18);}

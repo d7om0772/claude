@@ -13,7 +13,7 @@ if v["stage"] != "qa_passed": die("الرفع بعد نجاح الفحص بس")
 g = json.load(sys.stdin); g = g[0] if isinstance(g, list) else g; g = (g.get("uploads") or [g])[0] if "uploads" in g else g
 if g["upload_params"].get("public_id") != pid: die(f"public_id لازم يكون {pid}")
 f = video_dir(a.id) / "video.mp4"
-r = requests.post(f"https://{g['host']}/v1_1/{g['cloud_name']}/video/upload", data={**{k: str(x) for k, x in g["upload_params"].items()}, "api_key": g["api_key"], "signature": g["signature"]}, files={"file": (f.name, open(f, "rb"), "video/mp4")}, timeout=280)
+r = requests.post(f"https://{g['host']}/v1_1/{g['cloud_name']}/video/upload", data={**{k: str(x).lower() if isinstance(x, bool) else str(x) for k, x in g["upload_params"].items()}, "api_key": g["api_key"], "signature": g["signature"]}, files={"file": (f.name, open(f, "rb"), "video/mp4")}, timeout=280)
 if not r.ok: die(f"Cloudinary {r.status_code}: {r.text[:300]}")
 u = r.json()["secure_url"]
 h = requests.head(u, timeout=60, allow_redirects=True)
