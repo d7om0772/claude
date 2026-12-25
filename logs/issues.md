@@ -6,3 +6,4 @@
 - 2026-12-25 | موظف التحقق | trial-2026-12-26-1 | baristahustle.com: curl يرجّع 403 وWebFetch يرجّع 402 (Payment Required) لكل الصفحات المجربة. ما استندنا عليه، والبديل كتاب راو وقانييه وPerfect Daily Grind.
 - 2026-12-25 | موظف التحقق | trial-2026-12-26-1 | روابط ما فتحت: escholarship.org وblog.bluebottlecoffee.com رجّعوا 403، وsca.coffee/sca-news/25/issue-13/towards-a-new-brewing-chart رجّع 404. ورقة UC Davis انقرت من نسخة جامعة أوريغن.
 - 2026-12-25 | موظف التحقق | trial-2026-12-26-1 | completehomebarista.com في الفكرة صفحة بدون مراجع، فانرفض كمصدر وانبدل. الأفضل موظف الأفكار يتفاداه.
+- 2026-12-25 | المنتج | trial-2026-12-26-1 | الصوت ما تولّد: `voice.py` وقف بـ `Gemini TTS فشل: HTTP 429` (RESOURCE_EXHAUSTED). الحد `GenerateRequestsPerDayPerProjectPerModel-FreeTier` = 10 طلبات في اليوم لنموذج `gemini-3.8-flash-tts` على الخطة المجانية. يرجع 2026-12-26 الساعة 11:00 ص بتوقيت الرياض (08:00 UTC). ما انغيّر النموذج ولا المزوّد.
