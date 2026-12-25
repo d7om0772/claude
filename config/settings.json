@@ -10,7 +10,7 @@
   ],
   "max_per_day": 3,
   "colors": { "orange": "#FE6801", "brown": "#5A1500", "cream": "#FDF8EB" },
-  "voice": { "provider": "gemini", "model": "gemini-3.8-flash-tts", "name": "Puck" },
+  "voice": { "provider": "gemini", "model": "gemini-3.8-flash-lite-tts", "fallback_model": "gemini-3.8-flash-tts", "name": "Puck" },
   "video": { "width": 1080, "height": 1920, "fps": 30, "target_seconds": [30, 45], "max_seconds": 60, "hook_max_seconds": 3.0, "loudness_lufs": -14 },
   "sponsor": {
     "name": "متجر كرزة",

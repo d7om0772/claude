@@ -7,7 +7,6 @@
 يكتب voice.wav (بعد تقصير السكتات) + voice.m4a (للحفظ) + words.json (كل كلمة وتوقيتها، وكل جملة) + voice_report.json
 المفتاح من GEMINI_API_KEY أو GOOGLE_API_KEY فقط، وما ينطبع أبداً."""
 import argparse, base64, difflib, hashlib, json, os, re, subprocess, sys, time, urllib.error, urllib.request
-from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 from common import *
 
@@ -16,14 +15,17 @@ SR = 24000
 # الأسلوب يجي من كتابة النص نفسه: ترقيم، جمل قصيرة، علامة استفهام.
 
 
-def tts(text, s):
+class DailyQuota(Exception): pass
+
+
+def tts(text, model):
     key = os.environ.get("GEMINI_API_KEY") or os.environ.get("GOOGLE_API_KEY") or die("مفتاح Gemini مو موجود في متغيرات البيئة")
     body = {"contents": [{"parts": [{"text": text}]}], "generationConfig": {"responseModalities": ["AUDIO"],
             "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": "Puck"}}}}}
     err = ""
     for k in range(4):
         try:
-            r = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{s['voice']['model']}:generateContent",
+            r = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                                        data=json.dumps(body).encode(), headers={"Content-Type": "application/json", "x-goog-api-key": key})
             d = json.load(urllib.request.urlopen(r, timeout=180))
             raw = base64.b64decode(d["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
@@ -31,7 +33,8 @@ def tts(text, s):
             pcm = subprocess.run(["ffmpeg", "-loglevel", "error", *fmt, "-i", "-", "-f", "s16le", "-ac", "1", "-ar", str(SR), "-"], input=raw, capture_output=True, check=True).stdout
             return np.frombuffer(pcm, "<i2").astype("float32") / 32768
         except urllib.error.HTTPError as e:
-            err = f"HTTP {e.code} " + re.sub(r"\s+", " ", e.read()[:200].decode("utf-8", "ignore"))
+            full = e.read().decode("utf-8", "ignore"); err = f"HTTP {e.code} " + re.sub(r"\s+", " ", full[:200])
+            if e.code == 429 and "PerDay" in full: raise DailyQuota(model)  # الإعادة ما تنفع لين ترجع الحصة
             if e.code in (400, 401, 403, 404): break
         except Exception as e:
             err = f"{type(e).__name__}: {e}"
@@ -106,22 +109,30 @@ text = "\n".join(lines)
 if re.search(r"[0-9٠-٩]", text): die("اكتب الأرقام بالحروف في voice.txt")
 if any(w in re.sub(r"[\u064B-\u0652]", "", text) for w in ("برعاية", s["sponsor"]["name"], "karaza")): die("الرعاية ما تنقال صوتياً")
 if (c := closing(lines[-1])): die(c)
-with ThreadPoolExecutor(3) as ex: takes = list(ex.map(lambda _: cap_gaps(tempo(tts(text, s), a.speed)), range(max(1, min(3, a.takes)))))
-best = None
-for i, x in enumerate(takes):
-    dur = len(x) / SR; w, miss, sc = align(lines, heard(x, re.sub(r"[\u064B-\u0652]", "", text)), dur)
+# الحصة المجانية محدودة في اليوم لكل موديل، والمفتاح مشترك مع نظام ثاني يستخدم الموديل الاحتياطي حقنا: تسجيل واحد، والثاني بس لو الأول ما نجح
+models = [m for m in (s["voice"]["model"], s["voice"].get("fallback_model")) if m]; best = None; used = 0
+for i in range(max(1, min(3, a.takes))):
+    while True:
+        try: raw = tts(text, models[0]); used += 1; break
+        except DailyQuota as q:
+            print(f"⚠ حصة اليوم خلصت لموديل {q}"); models.pop(0)
+            if not models:
+                if best: break
+                die("حصة Gemini اليومية خلصت لكل الموديلات. ترجع نص الليل بتوقيت المحيط الهادي (10 أو 11 الصبح بالرياض)")
+    if not models: break
+    x = cap_gaps(tempo(raw, a.speed)); dur = len(x) / SR; w, miss, sc = align(lines, heard(x, re.sub(r"[\u064B-\u0652]", "", text)), dur)
     lead, tail = w[0]["s"], dur - w[-1]["e"]; extra = lead > .7 or tail > 1.0  # كلام مو من السكربت، حتى لو التفريغ ما كتبه
     print(f"تسجيل {i+1}: {dur:.1f} ث | مطابقة {sc:.0%} | {len(w)/dur:.1f} كلمة/ث" + (f" | مرفوض: صوت زايد (بداية {lead:.1f} ث، نهاية {tail:.1f} ث)" if extra else ""))
     if extra: continue
-    if best is None or sc > best[0] + 0.005: best = (sc, x, w, miss, dur)
+    if best is None or sc > best[0] + 0.005: best = (sc, x, w, miss, dur, models[0])
     if sc >= .97: break
 if best is None: die("كل التسجيلات فيها كلام زايد. أعد التشغيل")
-sc, x, w, miss, dur = best
+sc, x, w, miss, dur, model = best
 pcm = (np.clip(x / max(1e-6, np.abs(x).max()) * 0.89, -1, 1) * 32767).astype("<i2").tobytes()
 subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le", "-ar", str(SR), "-ac", "1", "-i", "-", str(D / "voice.wav"), "-c:a", "aac", "-b:a", "96k", str(D / "voice.m4a")], input=pcm, check=True)
 L = [{"line": i, "text": l, "s": min(q["s"] for q in w if q["line"] == i), "e": max(q["e"] for q in w if q["line"] == i)} for i, l in enumerate(lines)]
 (D / "words.json").write_text(json.dumps({"voice_sha": hashlib.sha256((D / "voice.wav").read_bytes()).hexdigest()[:16], "duration": round(dur, 3), "lines": L, "words": w}, ensure_ascii=False, indent=1), encoding="utf-8")
-rep = {"voice": "Puck", "match": sc, "duration": round(dur, 2), "hook_seconds": round(L[0]["e"], 2), "words_per_sec": round(len(w) / dur, 2), "differences": miss}
+rep = {"voice": "Puck", "model": model, "requests": used, "match": sc, "duration": round(dur, 2), "hook_seconds": round(L[0]["e"], 2), "words_per_sec": round(len(w) / dur, 2), "differences": miss}
 (D / "voice_report.json").write_text(json.dumps(rep, ensure_ascii=False, indent=1), encoding="utf-8")
 print(json.dumps(rep, ensure_ascii=False, indent=1)); print("\n".join(f"{l['s']:6.2f}–{l['e']:5.2f}  {l['text']}" for l in L))
 warn = []
