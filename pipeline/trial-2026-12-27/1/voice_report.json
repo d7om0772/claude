@@ -1,0 +1,17 @@
+{
+ "voice": "Puck",
+ "model": "gemini-3.8-flash-lite-tts",
+ "requests": 1,
+ "match": 0.994,
+ "duration": 46.4,
+ "hook_seconds": 2.38,
+ "words_per_sec": 2.59,
+ "differences": [
+  {
+   "script": "قبل",
+   "heard": "كبل",
+   "at": 19.26,
+   "chars": 3
+  }
+ ]
+}

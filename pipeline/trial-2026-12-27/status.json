@@ -8,7 +8,7 @@
       "id": "trial-2026-12-27-1",
       "n": 1,
       "time": "20:00",
-      "stage": "approved",
+      "stage": "produced",
       "title": "كل يوم بطعم؟ ناظر سطح البن",
       "slug": "v60-channeling-coffee-bed",
       "qa_rounds": 0,
@@ -37,9 +37,14 @@
           "stage": "approved",
           "by": "taqteera-fact-checker",
           "at": "2026-12-25T17:51:35+03:00"
+        },
+        {
+          "stage": "produced",
+          "by": "taqteera-producer",
+          "at": "2026-12-25T18:12:32+03:00"
         }
       ]
     }
   ],
-  "updated_at": "2026-12-25T17:51:35+03:00"
+  "updated_at": "2026-12-25T18:12:32+03:00"
 }
