@@ -72,6 +72,26 @@ def check_update(i):
     return None
 
 
+
+def check_crew(op, i):
+    """التصفير اليومي: مواعيد وجلسات تقطيرة بس. الحساب فيه أنظمة ثانية ممنوع نلمسها."""
+    C = [json.loads(p.read_text(encoding="utf-8")) for p in (ROOT / "config/crew.json", ROOT / "config/crew.test.json") if p.exists()]
+    if op == "create_trigger":
+        if not any(i.get("name") == t["name"] and i.get("prompt") == t["prompt"] and (i.get("cron_expression") or None) == t["cron"] for c in C for t in c["triggers"].values()): return "الاسم والبرومبت والموعد لازم يطابقون config/crew.json."
+        if i.get("create_new_session_on_fire") or i.get("persistent_session_id") or i.get("run_once_at"): return "الموعد يرتبط بهالجلسة نفسها بس."
+    elif op in ("update_trigger", "delete_trigger", "fire_trigger"):
+        old = {x for c in C for x in c["retired"]}; ours = old | {t["id"] for c in C for t in c["triggers"].values() if t["id"]}
+        if i.get("trigger_id") not in ours: return "هذا الموعد مو لتقطيرة."
+        if op == "delete_trigger" and i["trigger_id"] not in old: return "ما ينحذف إلا الموعد اللي انسجل بداله واحد جديد (crew.py trigger)."
+    elif op == "create_session":
+        if not any(i.get("source_url") == c["repo"] and i.get("source_revision") == c["branch"] == i.get("outcome_branch") for c in C): return "الجلسة لازم تكون على مستودع وفرع تقطيرة."
+    elif op == "archive_session":
+        if i.get("session_id") not in {c["previous_session_id"] for c in C if c["previous_session_id"] and c["previous_session_id"] != c["session_id"]}: return "ما تتأرشف إلا جلسة المشغّل السابقة."
+    return None
+
+
+CREW = {"create_trigger", "update_trigger", "delete_trigger", "fire_trigger", "create_session", "archive_session"}
+
 try:
     ev = json.load(sys.stdin)
     op = ev.get("tool_name", "").rsplit("__", 1)[-1]; i = ev.get("tool_input") or {}
@@ -79,6 +99,7 @@ try:
     if op.startswith(READ_OK) or op in DRAFT_OK: out("allow", "قراءة/رفع")
     if op == "create_post": why = check_create(i)
     elif op == "update_post": why = check_update(i)
+    elif op in CREW: why = check_crew(op, i)
     else: why = f"{op} ممنوع في مشروع تقطيرة (لا حذف ولا نشر فوري ولا تعديل حسابات أو تعليقات)."
     out("deny", "حارس تقطيرة: " + why) if why else out("allow", "حارس تقطيرة: مطابق للقواعد")
 except SystemExit: raise

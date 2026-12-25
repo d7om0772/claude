@@ -1,0 +1,17 @@
+{
+  "_": "جلسة المشغّل ومواعيدها. يعدّله scripts/crew.py بس. active يصير true لما صاحب الحساب يعتمد التشغيل.",
+  "active": false,
+  "title": "تقطيرة · المشغّل",
+  "model": "sonnet",
+  "repo": "https://github.com/d7om0772/claude",
+  "branch": "taqteera",
+  "session_id": "session_01HkQMRQr5B4Emha4po8dqzr",
+  "previous_session_id": null,
+  "reset_at": null,
+  "triggers": {
+    "evening": { "id": null, "name": "تقطيرة · المسا", "cron": "CRON_TZ=Asia/Riyadh 52 19 * * *", "prompt": "تشغيل مجدول لتقطيرة: نفّذ .claude/commands/taqteera-evening.md كاملاً." },
+    "night": { "id": null, "name": "تقطيرة · الفجر", "cron": "CRON_TZ=Asia/Riyadh 53 2 * * *", "prompt": "تشغيل مجدول لتقطيرة: نفّذ .claude/commands/taqteera-night.md كاملاً." },
+    "report": { "id": null, "name": "تقطيرة · التقرير", "cron": "CRON_TZ=Asia/Riyadh 48 9 * * 0", "prompt": "تشغيل مجدول لتقطيرة: نفّذ .claude/commands/taqteera-report.md كاملاً." }
+  },
+  "retired": []
+}

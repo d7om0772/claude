@@ -33,4 +33,16 @@ for op in ("delete_post", "publish_post", "delete_comment", "reply_to_comment"):
 t("قراءة", "allow", {}, "mcp__Schedulin_MCP__list_posts")
 r = subprocess.run([sys.executable, str(tmp / "scripts/batch.py"), "plan", "--date", str(now().date() + timedelta(days=4))], capture_output=True, text=True); assert json.loads(r.stdout)["count"] == 2
 r = subprocess.run([sys.executable, str(tmp / "scripts/batch.py"), "plan", "--date", str(now().date() + timedelta(days=7))], capture_output=True, text=True); p = json.loads(r.stdout); assert (p["day_number"], p["count"], p["times"]) == (7, 3, ["17:00", "20:00", "23:00"]); print("✓ التدرّج: يوم 4 = 2، يوم 7 = 3")
+# التصفير اليومي: مواعيد وجلسات تقطيرة بس
+R = "mcp__claude-code-remote__"; C = lambda: json.loads((tmp / "config/crew.json").read_text(encoding="utf-8")); (tmp / "config/crew.test.json").unlink(missing_ok=True)
+def crew(*a, ok=True): r = subprocess.run([sys.executable, str(tmp / "scripts/crew.py"), *a], capture_output=True, text=True); assert (r.returncode == 0) == ok, (a, r.stdout, r.stderr); return r.stdout
+c0 = {**C(), "active": True, "session_id": "session_OLD", "previous_session_id": None, "retired": [], "reset_at": None}
+for k in c0["triggers"]: c0["triggers"][k]["id"] = "trig_old" + k
+(tmp / "config/crew.json").write_text(json.dumps(c0, ensure_ascii=False)); e = c0["triggers"]["evening"]; new = {"name": e["name"], "prompt": e["prompt"], "cron_expression": e["cron"], "initiation": "human_schedule"}
+t("موعد مطابق", "allow", new, R + "create_trigger"); t("موعد ببرومبت ثاني", "deny", {**new, "prompt": "x"}, R + "create_trigger"); t("موعد على جلسة ثانية", "deny", {**new, "persistent_session_id": "session_X"}, R + "create_trigger")
+t("حذف موعد لنظام ثاني", "deny", {"trigger_id": "trig_other"}, R + "delete_trigger"); t("حذف موعد شغال ما له بديل", "deny", {"trigger_id": "trig_oldevening"}, R + "delete_trigger"); t("تعديل موعد لنظام ثاني", "deny", {"trigger_id": "trig_other", "enabled": False}, R + "update_trigger")
+crew("trigger", "evening", "trig_new"); t("حذف القديم بعد البديل", "allow", {"trigger_id": "trig_oldevening"}, R + "delete_trigger"); t("حذف البديل نفسه", "deny", {"trigger_id": "trig_new"}, R + "delete_trigger"); crew("dropped", "trig_oldevening"); crew("dropped", "trig_new", ok=False)
+g = {"source_url": c0["repo"], "source_revision": c0["branch"], "outcome_branch": c0["branch"], "prompt": "x"}; t("جلسة على فرع تقطيرة", "allow", g, R + "create_session"); t("جلسة على فرع ثاني", "deny", {**g, "source_revision": "main"}, R + "create_session")
+t("أرشفة الحالية", "deny", {"session_id": "session_OLD"}, R + "archive_session"); assert crew("due", "evening").startswith("نعم"); crew("session", "session_NEW"); t("أرشفة السابقة", "allow", {"session_id": "session_OLD"}, R + "archive_session"); t("أرشفة جلسة نظام ثاني", "deny", {"session_id": "session_X"}, R + "archive_session"); t("أرشفة الجديدة", "deny", {"session_id": "session_NEW"}, R + "archive_session")
+assert crew("due", "evening").startswith("لا") and crew("due", "night").startswith("نعم"); (tmp / "config/crew.json").write_text(json.dumps({**C(), "active": False})); assert crew("due", "night").startswith("لا"); print("✓ مواعيد التصفير")
 shutil.rmtree(tmp.parent); print("كلها سليمة" if not fail else f"فشل {fail}"); sys.exit(bool(fail))

@@ -16,5 +16,6 @@ argument-hint: "[trial]"
    5. تأكد من `status.json` ثم `bash scripts/git_save.sh "الفجر D: ID <الحالة>"`.
 6. موظف فشل أو انقطع؟ أعده مرة وحدة، ثم سجّل في `logs/issues.md` وكمّل. قبل ما تعيد مهمة نشر: `list_posts` عشان ما يتكرر منشور.
 7. سطر في `logs/runs.md`: `- <التاريخ والوقت بالرياض> | night | D | المطلوب X | انجدول Y | موقوف Z | ملاحظات`، واحفظ.
+8. **نهاية اليوم:** `python3 scripts/crew.py due night`. نعم؟ نفّذ `.claude/commands/taqteera-reset.md`.
 
 آخر رسالة: لكل مقطع سطر (العنوان، الموعد، نتيجة الفحص، انجدول أو ليش لا).

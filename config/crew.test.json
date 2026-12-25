@@ -1,0 +1,26 @@
+{
+  "_": "ملف اختبار مؤقت للتصفير",
+  "active": false,
+  "title": "تقطيرة · اختبار المشغّل",
+  "model": "sonnet",
+  "repo": "https://github.com/d7om0772/claude",
+  "branch": "taqteera",
+  "session_id": "session_01HkQMRPgUS396UPkeqybFAU",
+  "previous_session_id": null,
+  "reset_at": null,
+  "triggers": {
+    "evening": {
+      "id": "trig_013r587SCoCTaGtwE1Xe2Gkr",
+      "name": "تقطيرة · اختبار المسا",
+      "cron": null,
+      "prompt": "اختبار: رد بكلمة وصل ولا تسوي شي."
+    },
+    "night": {
+      "id": "trig_0137GJQ9sme735GMfq886kob",
+      "name": "تقطيرة · اختبار الفجر",
+      "cron": null,
+      "prompt": "اختبار: رد بكلمة وصل ولا تسوي شي."
+    }
+  },
+  "retired": []
+}

@@ -12,5 +12,6 @@ argument-hint: "[trial]"
 6. **`taqteera-fact-checker`** لكل مقطع حالته `script`. أكثر من مقطع؟ مع بعض.
 7. بعد كل مرحلة: `python3 scripts/batch.py show --date D` وتأكد إن الحالة والملفات فعلاً تغيرت، ثم `bash scripts/git_save.sh "المسا D: <المرحلة>"`. موظف فشل؟ أعده مرة وحدة، ثم سجّل في `logs/issues.md` وكمّل بالباقي.
 8. سطر في `logs/runs.md`: `- <التاريخ والوقت بالرياض> | evening | D | المطلوب X | معتمد Y | مرفوض Z | ملاحظات`، واحفظ.
+9. `python3 scripts/crew.py due evening`. نعم؟ نفّذ `.claude/commands/taqteera-reset.md`.
 
 آخر رسالة: 3 أسطر بالعربي (العناوين المعتمدة، المرفوض وسببه، أي عطل).

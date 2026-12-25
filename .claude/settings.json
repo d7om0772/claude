@@ -125,7 +125,7 @@
   "hooks": {
     "PreToolUse": [
       {
-        "matcher": "mcp__.*__(create_post|update_post|publish_post|delete_post|update_post_tags|create_idea|update_idea|create_ugc_video|.*_comment|.*_tag)",
+        "matcher": "mcp__.*__(create_post|update_post|publish_post|delete_post|update_post_tags|create_idea|update_idea|create_ugc_video|.*_comment|.*_tag|create_trigger|update_trigger|delete_trigger|fire_trigger|create_session|archive_session)",
         "hooks": [
           {
             "type": "command",
