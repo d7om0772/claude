@@ -1,0 +1,29 @@
+{
+  "publish_date": "2026-12-27",
+  "trial": false,
+  "day_number": 2,
+  "required": 1,
+  "videos": [
+    {
+      "id": "2026-12-27-1",
+      "n": 1,
+      "time": "20:00",
+      "stage": "idea",
+      "title": "ليش تصب شوي وتنتظر؟ أول 40 ثانية في V60",
+      "slug": "v60-bloom-why-wait",
+      "qa_rounds": 0,
+      "video_url": null,
+      "cover_ms": null,
+      "seconds": null,
+      "posts": {},
+      "history": [
+        {
+          "stage": "idea",
+          "by": "taqteera-idea-researcher",
+          "at": "2026-12-26T19:56:34+03:00"
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-26T19:56:34+03:00"
+}
