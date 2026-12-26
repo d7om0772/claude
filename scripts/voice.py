@@ -78,9 +78,21 @@ def heard(x, prompt):
     return [(w.word.strip(), float(w.start), float(w.end)) for s in seg for w in s.words]
 
 
+# التفريغ يكتب الأرقام مرة بالحروف ومرة «5» أو «10%»: نساويها قبل المقارنة
+_NUM = {}
+for n, ws in {1: "واحد وحده", 2: "اثنين ثنتين", 3: "ثلاث ثلاثه", 4: "اربع اربعه", 5: "خمس خمسه", 6: "ست سته", 7: "سبع سبعه", 8: "ثمان ثماني ثمانيه", 9: "تسع تسعه", 10: "عشر عشره",
+              11: "احدعشر", 12: "اثنعشر", 15: "خمستعشر", 16: "ستعشر", 20: "عشرين", 30: "ثلاثين", 40: "اربعين", 50: "خمسين", 60: "ستين", 70: "سبعين", 80: "ثمانين", 90: "تسعين", 100: "ميه"}.items():
+    for q in ws.split(): _NUM[q] = str(n)
+_AR = str.maketrans("٠١٢٣٤٥٦٧٨٩", "0123456789")
+def key(w):
+    if w.strip() in ("%", "٪"): return norm("بالمية")
+    w = norm(w).translate(_AR); return _NUM.get(w, w)
+
+
 def align(lines, hw, dur):
     W = [(li, w) for li, l in enumerate(lines) for w in l.split() if norm(w)]
-    A, B = [norm(w) for _, w in W], [norm(h[0]) for h in hw]
+    hw = [q for h in hw for q in ([(h[0].replace("%", ""), h[1], (h[1] + h[2]) / 2), ("بالمية", (h[1] + h[2]) / 2, h[2])] if re.search(r"\d\s*%", h[0]) else [h])]
+    A, B = [key(w) for _, w in W], [key(h[0]) for h in hw]
     T = [None] * len(W); miss = []
     for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(None, A, B, autojunk=False).get_opcodes():
         if tag == "equal":
@@ -124,8 +136,10 @@ for i in range(max(1, min(3, a.takes))):
     lead, tail = w[0]["s"], dur - w[-1]["e"]; extra = lead > .7 or tail > 1.0  # كلام مو من السكربت، حتى لو التفريغ ما كتبه
     print(f"تسجيل {i+1}: {dur:.1f} ث | مطابقة {sc:.0%} | {len(w)/dur:.1f} كلمة/ث" + (f" | مرفوض: صوت زايد (بداية {lead:.1f} ث، نهاية {tail:.1f} ث)" if extra else ""))
     if extra: continue
-    if best is None or sc > best[0] + 0.005: best = (sc, x, w, miss, dur, models[0])
-    if sc >= .97: break
+    # الأفضل: هوك تحت 3 ثواني، ومدة داخل المسموح، ثم المطابقة
+    vd = s["video"]; hook = max(q["e"] for q in w if q["line"] == 0); fit = (sc >= .93, hook <= vd["hook_max_seconds"], vd["min_seconds"] <= dur <= vd["max_seconds"]); rank = (sum(fit), sc)
+    if best is None or rank > top: best, top = (sc, x, w, miss, dur, models[0]), rank
+    if sc >= .95 and all(fit): break
 if best is None: die("كل التسجيلات فيها كلام زايد. أعد التشغيل")
 sc, x, w, miss, dur, model = best
 pcm = (np.clip(x / max(1e-6, np.abs(x).max()) * 0.89, -1, 1) * 32767).astype("<i2").tobytes()

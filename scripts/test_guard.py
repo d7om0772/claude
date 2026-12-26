@@ -7,6 +7,7 @@ from common import ROOT, now, settings
 tmp = Path(tempfile.mkdtemp()) / "t"; tmp.mkdir()
 for d in ("scripts", "config", ".claude"): shutil.copytree(ROOT / d, tmp / d)
 for d in ("content", "logs", "pipeline"): (tmp / d).mkdir()
+cfg = tmp / "config/settings.json"; cfg.write_text(__import__("re").sub(r'"launch_date": "[^"]*"', '"launch_date": null', cfg.read_text(encoding="utf-8")), encoding="utf-8")  # الاختبار يبدأ من قبل الإطلاق
 shutil.copy(ROOT / "content/published.md", tmp / "content"); s = settings(); D = str(now().date() + timedelta(days=1)); ID = D + "-1"; url = "https://res.cloudinary.com/x/video/upload/v1/taqteera/a.mp4"
 B = lambda *a, ok=True: (lambda r: (r.returncode == 0) == ok or sys.exit(f"batch {a}: {r.stdout}{r.stderr}"))(subprocess.run([sys.executable, str(tmp / "scripts/batch.py"), *a], capture_output=True, text=True))
 cap = "ليش قهوتك مرّة؟\n\nهذا المقطع برعاية متجر كرزة @karaza.966\n\n#قهوة #قهوة_مختصة #تقطير"
