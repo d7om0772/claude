@@ -8,14 +8,25 @@
       "id": "2026-12-26-1",
       "n": 1,
       "time": "20:00",
-      "stage": "approved",
+      "stage": "scheduled",
       "title": "قهوتك خفيفة؟ قبل ما تزيد البن، ارفع الإبريق",
       "slug": "pour-height-stronger-cup",
-      "qa_rounds": 0,
-      "video_url": null,
-      "cover_ms": null,
-      "seconds": null,
-      "posts": {},
+      "qa_rounds": 1,
+      "video_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798244114/taqteera/2026-12-26-1-r1.mp4",
+      "cover_ms": 900,
+      "seconds": 37.03,
+      "posts": {
+        "tiktok": {
+          "id": "fbf3bda0-f7c1-42b8-9b32-713aa70685a6",
+          "at": "2026-12-26T20:00:00+03:00",
+          "url": null
+        },
+        "instagram": {
+          "id": "9d3614de-acf0-4fcb-972f-4e12412c4ed6",
+          "at": "2026-12-26T20:00:00+03:00",
+          "url": null
+        }
+      },
       "history": [
         {
           "stage": "idea",
@@ -31,9 +42,31 @@
           "stage": "approved",
           "by": "taqteera-fact-checker",
           "at": "2026-12-25T20:10:32+03:00"
+        },
+        {
+          "stage": "produced",
+          "by": "taqteera-producer",
+          "at": "2026-12-26T03:11:53+03:00"
+        },
+        {
+          "stage": "qa_passed",
+          "by": "taqteera-qa-publisher",
+          "at": "2026-12-26T03:14:37+03:00"
+        },
+        {
+          "stage": "scheduled:tiktok",
+          "by": "taqteera-qa-publisher",
+          "at": "2026-12-26T03:15:30+03:00",
+          "note": "fbf3bda0-f7c1-42b8-9b32-713aa70685a6"
+        },
+        {
+          "stage": "scheduled:instagram",
+          "by": "taqteera-qa-publisher",
+          "at": "2026-12-26T03:15:30+03:00",
+          "note": "9d3614de-acf0-4fcb-972f-4e12412c4ed6"
         }
       ]
     }
   ],
-  "updated_at": "2026-12-25T20:10:32+03:00"
+  "updated_at": "2026-12-26T03:15:30+03:00"
 }

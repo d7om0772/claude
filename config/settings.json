@@ -1,7 +1,7 @@
 {
   "project": "taqteera",
   "timezone": "Asia/Riyadh",
-  "launch_date": null,
+  "launch_date": "2026-12-26",
   "_launch_date": "تاريخ نشر أول مقطع فعلي (YYYY-MM-DD). يتعبى لحاله أول ما تنجدول أول دفعة فعلية (مو التجريبية). لا تكتبه يدوياً.",
   "ramp": [
     { "from_day": 1, "to_day": 3, "count": 1, "times": ["20:00"] },
