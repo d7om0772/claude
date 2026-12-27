@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-27-1",
+  "at": "2026-12-27T03:09:09+03:00",
+  "pass_auto": true,
+  "errors": [],
+  "warnings": [],
+  "seconds": 29.3,
+  "size_mb": 11.9,
+  "lufs": -14.0,
+  "peak_db": -1.4,
+  "words_clear": 0.91,
+  "sync_error_s": 0.0,
+  "end": {
+    "motion": 0.0868,
+    "quiet_s": 0.04
+  },
+  "sponsor": [
+    {
+      "from": 6.57,
+      "to": 9.02
+    },
+    {
+      "from": 18.4,
+      "to": 20.9
+    }
+  ]
+}

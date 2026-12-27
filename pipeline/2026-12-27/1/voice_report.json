@@ -1,0 +1,17 @@
+{
+ "voice": "Puck",
+ "model": "gemini-3.8-flash-lite-tts",
+ "requests": 1,
+ "match": 0.98,
+ "duration": 29.26,
+ "hook_seconds": 2.1,
+ "words_per_sec": 2.53,
+ "differences": [
+  {
+   "script": "خمسطعش",
+   "heard": "خمسة عشر",
+   "at": 22.92,
+   "chars": 6
+  }
+ ]
+}
