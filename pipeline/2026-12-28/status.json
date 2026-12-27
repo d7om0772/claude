@@ -8,7 +8,7 @@
       "id": "2026-12-28-1",
       "n": 1,
       "time": "20:00",
-      "stage": "idea",
+      "stage": "script",
       "title": "تكيل البن بالملعقة؟ 6 جرام لكل 100 موية",
       "slug": "coffee-ratio-6-per-100",
       "qa_rounds": 0,
@@ -21,9 +21,14 @@
           "stage": "idea",
           "by": "taqteera-idea-researcher",
           "at": "2026-12-27T19:55:46+03:00"
+        },
+        {
+          "stage": "script",
+          "by": "taqteera-script-writer",
+          "at": "2026-12-27T19:56:44+03:00"
         }
       ]
     }
   ],
-  "updated_at": "2026-12-27T19:55:46+03:00"
+  "updated_at": "2026-12-27T19:56:44+03:00"
 }
