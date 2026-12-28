@@ -8,14 +8,25 @@
       "id": "2026-12-28-1",
       "n": 1,
       "time": "20:00",
-      "stage": "approved",
+      "stage": "scheduled",
       "title": "تكيل البن بالملعقة؟ 6 جرام لكل 100 موية",
       "slug": "coffee-ratio-6-per-100",
-      "qa_rounds": 0,
-      "video_url": null,
-      "cover_ms": null,
-      "seconds": null,
-      "posts": {},
+      "qa_rounds": 1,
+      "video_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798416576/taqteera/2026-12-28-1-r1.mp4",
+      "cover_ms": 900,
+      "seconds": 33.5,
+      "posts": {
+        "tiktok": {
+          "id": "86e3f5ee-4588-4cfe-89c5-bb310feddc7c",
+          "at": "2026-12-28T20:00:00+03:00",
+          "url": null
+        },
+        "instagram": {
+          "id": "0346c1a5-1da6-48be-89ba-c9e98d39c440",
+          "at": "2026-12-28T20:00:00+03:00",
+          "url": null
+        }
+      },
       "history": [
         {
           "stage": "idea",
@@ -31,9 +42,31 @@
           "stage": "approved",
           "by": "taqteera-fact-checker",
           "at": "2026-12-27T19:59:42+03:00"
+        },
+        {
+          "stage": "produced",
+          "by": "taqteera-producer",
+          "at": "2026-12-28T03:07:09+03:00"
+        },
+        {
+          "stage": "qa_passed",
+          "by": "taqteera-qa-publisher",
+          "at": "2026-12-28T03:08:55+03:00"
+        },
+        {
+          "stage": "scheduled:tiktok",
+          "by": "taqteera-qa-publisher",
+          "at": "2026-12-28T03:09:55+03:00",
+          "note": "86e3f5ee-4588-4cfe-89c5-bb310feddc7c"
+        },
+        {
+          "stage": "scheduled:instagram",
+          "by": "taqteera-qa-publisher",
+          "at": "2026-12-28T03:09:55+03:00",
+          "note": "0346c1a5-1da6-48be-89ba-c9e98d39c440"
         }
       ]
     }
   ],
-  "updated_at": "2026-12-27T19:59:42+03:00"
+  "updated_at": "2026-12-28T03:09:55+03:00"
 }
