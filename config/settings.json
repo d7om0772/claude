@@ -4,11 +4,10 @@
   "launch_date": "2026-12-26",
   "_launch_date": "تاريخ نشر أول مقطع فعلي (YYYY-MM-DD). يتعبى لحاله أول ما تنجدول أول دفعة فعلية (مو التجريبية). لا تكتبه يدوياً.",
   "ramp": [
-    { "from_day": 1, "to_day": 3, "count": 1, "times": ["20:00"] },
-    { "from_day": 4, "to_day": 6, "count": 2, "times": ["17:00", "20:00"] },
-    { "from_day": 7, "to_day": null, "count": 3, "times": ["17:00", "20:00", "23:00"] }
+    { "from_day": 1, "to_day": null, "count": 1, "times": ["20:00"] }
   ],
-  "max_per_day": 3,
+  "_ramp": "مقطع واحد يومياً 8 المسا، بدون زيادة أبداً (قرار صاحب الحساب 2026-12-30)",
+  "max_per_day": 1,
   "colors": { "orange": "#FE6801", "brown": "#5A1500", "cream": "#FDF8EB" },
   "voice": { "provider": "gemini", "model": "gemini-3.8-flash-lite-tts", "fallback_model": "gemini-3.8-flash-tts", "name": "Puck" },
   "video": { "width": 1080, "height": 1920, "fps": 30, "target_seconds": [25, 35], "min_seconds": 22, "max_seconds": 38, "words": [55, 78], "hook_max_seconds": 3.0, "loudness_lufs": -14 },

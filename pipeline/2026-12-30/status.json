@@ -2,43 +2,8 @@
   "publish_date": "2026-12-30",
   "trial": false,
   "day_number": 5,
-  "required": 2,
+  "required": 1,
   "videos": [
-    {
-      "id": "2026-12-30-1",
-      "n": 1,
-      "time": "17:00",
-      "stage": "approved",
-      "title": "تسخّن موية الموكا بوت قبل؟ توفّر دقيقة، والسحب نفسه",
-      "slug": "moka-pot-hot-or-cold-water",
-      "qa_rounds": 0,
-      "video_url": null,
-      "cover_ms": null,
-      "seconds": null,
-      "posts": {},
-      "history": [
-        {
-          "stage": "idea",
-          "by": "taqteera-idea-researcher",
-          "at": "2026-12-29T19:58:03+03:00"
-        },
-        {
-          "stage": "script",
-          "by": "taqteera-script-writer",
-          "at": "2026-12-29T19:59:15+03:00"
-        },
-        {
-          "stage": "script",
-          "by": "taqteera-script-writer",
-          "at": "2026-12-29T19:59:24+03:00"
-        },
-        {
-          "stage": "approved",
-          "by": "taqteera-fact-checker",
-          "at": "2026-12-29T20:01:46+03:00"
-        }
-      ]
-    },
     {
       "id": "2026-12-30-2",
       "n": 2,
