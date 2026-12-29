@@ -34,7 +34,7 @@ def ramp_for(day, s=None):
     s = s or settings()
     for r in s["ramp"]:
         if day >= r["from_day"] and (r["to_day"] is None or day <= r["to_day"]):
-            n = min(r["count"], s["max_per_day"], 3)  # 3 حد ثابت مهما صار
+            n = min(r["count"], s["max_per_day"], 1)  # مقطع واحد باليوم، حد ثابت (قرار صاحب الحساب 2026-12-30)
             return n, r["times"][:n]
     die("ما لقيت مرحلة لليوم %d في ramp" % day)
 

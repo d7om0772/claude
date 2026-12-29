@@ -32,6 +32,6 @@ U = "mcp__Schedulin_MCP__update_post"; (tmp / "PAUSE").touch(); t("تحويل ل
 t("تعديل منشور غريب", "deny", {"id": "zz", "status": "DRAFT"}, U)
 for op in ("delete_post", "publish_post", "delete_comment", "reply_to_comment"): t(op, "deny", {"id": "p1"}, "mcp__3965ffd3__" + op)
 t("قراءة", "allow", {}, "mcp__Schedulin_MCP__list_posts")
-r = subprocess.run([sys.executable, str(tmp / "scripts/batch.py"), "plan", "--date", str(now().date() + timedelta(days=4))], capture_output=True, text=True); assert json.loads(r.stdout)["count"] == 2
-r = subprocess.run([sys.executable, str(tmp / "scripts/batch.py"), "plan", "--date", str(now().date() + timedelta(days=7))], capture_output=True, text=True); p = json.loads(r.stdout); assert (p["day_number"], p["count"], p["times"]) == (7, 3, ["17:00", "20:00", "23:00"]); print("✓ التدرّج: يوم 4 = 2، يوم 7 = 3")
+r = subprocess.run([sys.executable, str(tmp / "scripts/batch.py"), "plan", "--date", str(now().date() + timedelta(days=4))], capture_output=True, text=True); assert json.loads(r.stdout)["count"] == 1
+r = subprocess.run([sys.executable, str(tmp / "scripts/batch.py"), "plan", "--date", str(now().date() + timedelta(days=7))], capture_output=True, text=True); p = json.loads(r.stdout); assert (p["day_number"], p["count"], p["times"]) == (7, 1, ["20:00"]); print("✓ مقطع واحد باليوم: يوم 4 ويوم 7")
 shutil.rmtree(tmp.parent); print("كلها سليمة" if not fail else f"فشل {fail}"); sys.exit(bool(fail))

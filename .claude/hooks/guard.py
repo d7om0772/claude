@@ -49,7 +49,7 @@ def check_create(i):
         if f"{at:%Y-%m-%d}" != d or f"{at:%H:%M}" != v["time"]: return f"موعد {v['id']} هو {d}T{v['time']}:00+03:00 مو {at.isoformat()}."
         if at <= datetime.now(TZ): return "الموعد فات."
         n = sum(plat in x["posts"] for x in st["videos"])
-        if n >= min(3, s["max_per_day"]) or n >= st["required"]: return f"وصل الحد الأعلى لليوم على {plat} ({n})."
+        if n >= min(1, s["max_per_day"]) or n >= st["required"]: return f"وصل الحد الأعلى لليوم على {plat} ({n})."
     return None
 
 
