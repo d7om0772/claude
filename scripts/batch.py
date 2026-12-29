@@ -3,6 +3,7 @@
 
   batch.py plan   [--for evening|night] [--date D]      أي يوم نشر نشتغل عليه، ورقم اليوم، والعدد، والمواعيد
   batch.py init   --date D [--trial]                    ينشئ pipeline/D/ بالعدد المطلوب (ما يعيد الموجود)
+  batch.py carry  --date D                              ينقل السكربتات المعتمدة اللي فات موعدها وما انتجت إلى الخانات الفاضية في D
   batch.py show   [--date D]                            حالة الدفعة
   batch.py set    ID STAGE --by موظف [--note ..] [--title ..] [--slug ..]
   batch.py media  ID --url رابط --cover-ms N --seconds S   بعد الرفع
@@ -48,6 +49,7 @@ ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDe
 sub = ap.add_subparsers(dest="cmd", required=True)
 p = sub.add_parser("plan"); p.add_argument("--for", dest="which", choices=["evening", "night"]); p.add_argument("--date")
 p = sub.add_parser("init"); p.add_argument("--date"); p.add_argument("--trial", action="store_true"); p.set_defaults(which=None)
+p = sub.add_parser("carry"); p.add_argument("--date", required=True)
 p = sub.add_parser("show"); p.add_argument("--date"); p.set_defaults(which=None)
 p = sub.add_parser("set"); p.add_argument("id"); p.add_argument("stage", choices=STAGES); p.add_argument("--by", required=True)
 for o in ("--note", "--title", "--slug"): p.add_argument(o)
@@ -72,6 +74,20 @@ elif a.cmd == "init":
                           "video_url": None, "cover_ms": None, "seconds": None, "posts": {}, "history": []} for k, i in enumerate(pl["ids"])]}
         for v in st["videos"]: (batch_dir(d) / str(v["n"])).mkdir(parents=True, exist_ok=True)
         save_status(d, st); print("انشأت", f.relative_to(ROOT), "بعدد", pl["count"])
+elif a.cmd == "carry":
+    d = str(date.fromisoformat(a.date)); st = load_status(d); free = [v for v in st["videos"] if v["stage"] == "idea" and not v["title"]]; moved = 0
+    old = [(o, s) for o, s in sorted(all_batches(), key=lambda x: x[0]) if not o.startswith("trial-") and str(date.fromisoformat(d) - timedelta(days=14)) <= o < d]
+    for o, src in old:
+        for v in src["videos"]:
+            if not free: break
+            if v["stage"] != "approved" or v["posts"] or v.get("moved_to"): continue
+            t = free.pop(0); A, B = batch_dir(o) / str(v["n"]), batch_dir(d) / str(t["n"]); B.mkdir(parents=True, exist_ok=True)
+            for f in ("idea.md", "script.md", "sources.md", "voice.txt"):
+                if (A / f).exists(): (B / f).write_text((A / f).read_text(encoding="utf-8").replace(v["id"], t["id"]), encoding="utf-8")
+            t.update(title=v["title"], slug=v["slug"], stage="approved", moved_from=v["id"], history=list(v["history"])); log(t, "moved", "batch.py", "من " + v["id"])
+            v["moved_to"] = t["id"]; v["stage"] = "blocked"; log(v, "moved", "batch.py", "إلى " + t["id"]); moved += 1; print(v["id"], "→", t["id"], v["title"])
+        save_status(o, src)
+    save_status(d, st); print(f"انتقل {moved}، والباقي يحتاج أفكار: {len(free)}" + (" (" + "، ".join(v["id"] for v in free) + ")" if free else ""))
 elif a.cmd == "show":
     st = load_status(target(a))
     print(f"نشر {st['publish_date']} | اليوم {st['day_number']} | المطلوب {st['required']}" + (" | تجريبي (مسودة)" if st.get("trial") else ""))
@@ -125,4 +141,4 @@ elif a.cmd == "link":
 elif a.cmd == "topics":
     for d, st in all_batches():
         for v in st["videos"]:
-            if v["title"]: print(f"{d} | {v['stage']} | {v['title']}")
+            if v["title"] and not v.get("moved_to"): print(f"{d} | {v['stage']} | {v['title']}")
