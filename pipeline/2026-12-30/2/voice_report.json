@@ -1,0 +1,23 @@
+{
+ "voice": "Puck",
+ "model": "gemini-3.8-flash-lite-tts",
+ "requests": 2,
+ "match": 0.953,
+ "duration": 32.56,
+ "hook_seconds": 2.36,
+ "words_per_sec": 2.27,
+ "differences": [
+  {
+   "script": "كِذَا",
+   "heard": "كده",
+   "at": 19.0,
+   "chars": 3
+  },
+  {
+   "script": "وحدة، مية وثمانين",
+   "heard": "واحدة، 180",
+   "at": 29.14,
+   "chars": 11
+  }
+ ]
+}

@@ -7,15 +7,26 @@
     {
       "id": "2026-12-30-2",
       "n": 2,
-      "time": "20:00",
-      "stage": "approved",
+      "time": "23:11",
+      "stage": "scheduled",
       "title": "ليش وصفة بطل العالم تصب 5 مرات؟ سر الـ4 والـ6",
       "slug": "four-six-method-five-pours",
-      "qa_rounds": 0,
-      "video_url": null,
-      "cover_ms": null,
-      "seconds": null,
-      "posts": {},
+      "qa_rounds": 1,
+      "video_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798661217/taqteera/2026-12-30-2-r1.mp4",
+      "cover_ms": 900,
+      "seconds": 32.6,
+      "posts": {
+        "tiktok": {
+          "id": "a707a2cf-8d19-4e2b-8434-5c05b6972850",
+          "at": "2026-12-30T23:11:00+03:00",
+          "url": null
+        },
+        "instagram": {
+          "id": "4bced7ed-c431-4634-a838-0554682e5515",
+          "at": "2026-12-30T23:11:00+03:00",
+          "url": null
+        }
+      },
       "history": [
         {
           "stage": "idea",
@@ -36,9 +47,37 @@
           "stage": "approved",
           "by": "taqteera-fact-checker",
           "at": "2026-12-29T20:01:03+03:00"
+        },
+        {
+          "stage": "produced",
+          "by": "المدير-بطلب-صاحب-الحساب",
+          "at": "2026-12-30T23:05:04+03:00"
+        },
+        {
+          "stage": "qa_passed",
+          "by": "taqteera-qa-publisher",
+          "at": "2026-12-30T23:06:38+03:00"
+        },
+        {
+          "stage": "qa_passed",
+          "by": "المدير-بطلب-صاحب-الحساب",
+          "at": "2026-12-30T23:06:58+03:00",
+          "note": "الموعد من 20:00 إلى 23:11: صاحب الحساب طلب ينزل الحين"
+        },
+        {
+          "stage": "scheduled:tiktok",
+          "by": "taqteera-qa-publisher",
+          "at": "2026-12-30T23:07:22+03:00",
+          "note": "a707a2cf-8d19-4e2b-8434-5c05b6972850"
+        },
+        {
+          "stage": "scheduled:instagram",
+          "by": "taqteera-qa-publisher",
+          "at": "2026-12-30T23:07:22+03:00",
+          "note": "4bced7ed-c431-4634-a838-0554682e5515"
         }
       ]
     }
   ],
-  "updated_at": "2026-12-30T19:52:45+03:00"
+  "updated_at": "2026-12-30T23:07:22+03:00"
 }
