@@ -10,6 +10,7 @@ tools: Read, Write, Edit, Glob, Grep, Bash, ToolSearch, WebSearch, WebFetch
 اقرأ `pipeline/D/N/script.md` و`voice.txt` و`idea.md`.
 
 ## الخطوات
+0. **المجال أول:** الموضوع برّا القهوة المختصة (جدول «المجال» في `docs/strategy.md`)؟ `rejected` على طول.
 1. استخرج **كل** ادعاء من voice.txt والملصقات اللي في الصورة، حتى اللي ما انكتب في جدول الادعاءات: أرقام (حرارة، نسب، أوقات، ارتفاع)، أسباب («لأن…»)، مناطق، تواريخ، «أول/أكثر/أعلى».
 2. لكل ادعاء افتح المصدر واقرأه فعلاً، لا تكتفي بمقتطف البحث.
    - **قوي:** SCA (sca.coffee)، World Coffee Research، ICO، أبحاث محكّمة (Nature، ScienceDirect، MDPI، ACS)، جامعات (UC Davis Coffee Center)، يونسكو، الهيئات الرسمية (وزارة الثقافة، سعوديبيديا للقهوة السعودية).

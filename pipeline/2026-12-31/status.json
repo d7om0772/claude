@@ -8,25 +8,14 @@
       "id": "2026-12-31-1",
       "n": 1,
       "time": "20:00",
-      "stage": "scheduled",
+      "stage": "blocked",
       "title": "قهوتك السعودية ما تطلع شقراء؟ الحمسة وربع ساعة غلي",
       "slug": "saudi-coffee-blonde-color",
       "qa_rounds": 2,
       "video_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798675902/taqteera/2026-12-31-1-r2.mp4",
       "cover_ms": 900,
       "seconds": 26.43,
-      "posts": {
-        "tiktok": {
-          "id": "1b151642-8757-4ad1-863c-4e33becba761",
-          "at": "2026-12-31T20:00:00+03:00",
-          "url": null
-        },
-        "instagram": {
-          "id": "3a4fbff1-0fec-4b9c-87ed-61f7db2b6b22",
-          "at": "2026-12-31T20:00:00+03:00",
-          "url": null
-        }
-      },
+      "posts": {},
       "history": [
         {
           "stage": "idea",
@@ -81,10 +70,54 @@
           "by": "taqteera-qa-publisher",
           "at": "2026-12-31T03:12:07+03:00",
           "note": "3a4fbff1-0fec-4b9c-87ed-61f7db2b6b22"
+        },
+        {
+          "stage": "cancelled",
+          "by": "المدير-بطلب-صاحب-الحساب",
+          "at": "2026-12-31T17:33:58+03:00",
+          "note": "صاحب الحساب ألغاه: كل المحتوى عن القهوة المختصة بس. المنشورين تحولوا مسودة"
         }
       ],
-      "moved_from": "2026-12-29-1"
+      "moved_from": "2026-12-29-1",
+      "cancelled_posts": {
+        "tiktok": {
+          "id": "1b151642-8757-4ad1-863c-4e33becba761",
+          "at": "2026-12-31T20:00:00+03:00",
+          "url": null
+        },
+        "instagram": {
+          "id": "3a4fbff1-0fec-4b9c-87ed-61f7db2b6b22",
+          "at": "2026-12-31T20:00:00+03:00",
+          "url": null
+        }
+      }
+    },
+    {
+      "id": "2026-12-31-2",
+      "n": 2,
+      "time": "20:00",
+      "stage": "script",
+      "title": "حبة سودا تطلّع البُن من المختصة؟ كيف تنعطى الدرجة",
+      "slug": "specialty-grade-black-bean",
+      "qa_rounds": 0,
+      "video_url": null,
+      "cover_ms": null,
+      "seconds": null,
+      "posts": {},
+      "replaces": "2026-12-31-1",
+      "history": [
+        {
+          "stage": "idea",
+          "by": "المدير-بطلب-صاحب-الحساب",
+          "at": "2026-12-31T17:34:46+03:00"
+        },
+        {
+          "stage": "script",
+          "by": "المدير-بطلب-صاحب-الحساب",
+          "at": "2026-12-31T17:34:46+03:00"
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-31T03:12:07+03:00"
+  "updated_at": "2026-12-31T17:34:46+03:00"
 }
