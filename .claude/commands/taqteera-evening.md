@@ -4,6 +4,8 @@ argument-hint: "[trial]"
 ---
 شغّل تشغيلة المسا لتقطيرة. الخيارات: `$ARGUMENTS`. ما فيه أحد يرد، فلا تسأل. أنت المنسق: الموظفين يشتغلون بأداة Agent (كل واحد `run_in_background: false`)، وأنت ما تكتب بدالهم.
 
+**قرار صاحب الحساب (2026-12-31): كل المحتوى عن القهوة المختصة بس.** الجدول في `docs/strategy.md` قسم «المجال». اكتبه في برومبت كل موظف، وأي فكرة برّا المجال ما تمر حتى لو معتمدة من قبل.
+
 1. **التجهيز:** تأكد إنك في مشروع تقطيرة (`config/settings.json → project`). `git fetch origin taqteera && git checkout taqteera && git merge --ff-only origin/taqteera` ثم `bash scripts/bootstrap.sh`.
 2. **PAUSE موجود (ومو trial)؟** حوّل أي منشور لتقطيرة لسا مجدول إلى مسودة (`update_post` بـ `status:"DRAFT"` على المعرّفات اللي في status.json)، سجّل في `logs/runs.md`، احفظ، ووقّف.
 3. **الدفعة:** `python3 scripts/batch.py plan --for evening` ثم `init --date <publish_date>` (مع trial: `init --trial --date <publish_date>`، والمعرّف يصير `trial-…`). لو الدفعة موجودة وبعض المقاطع خلصت مرحلة، كمّل من وين وقفت ولا تعيد.

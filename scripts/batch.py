@@ -94,6 +94,7 @@ elif a.cmd == "replace":
     st, v = get_video(a.id)
     if any(p.get("url") for p in v["posts"].values()): die(f"{a.id} نزل فعلاً، ما ينلغى")
     if st["publish_date"].startswith("trial-"): die("التجريبي ما يحتاج بديل")
+    if v["posts"] and f"{now():%Y-%m-%dT%H:%M}" >= f"{st['publish_date']}T{v['time']}": die(f"{a.id} مر موعده وممكن نزل. تأكد من Schedulin، وما ينفتح له بديل بنفس اليوم")
     v["cancelled_posts"], v["posts"], v["stage"] = v["posts"], {}, "blocked"; log(v, "cancelled", a.by, a.note)
     k = max(x["n"] for x in st["videos"]) + 1; new = f"{st['publish_date']}-{k}"
     st["videos"].append({"id": new, "n": k, "time": v["time"], "stage": "idea", "title": None, "slug": None, "qa_rounds": 0, "video_url": None, "cover_ms": None, "seconds": None, "posts": {}, "replaces": a.id, "history": []})

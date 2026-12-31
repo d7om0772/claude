@@ -30,6 +30,8 @@ t("موعد غلط", "deny", post(scheduledAt=f"{D}T21:00:00+03:00")); t("موع
 B("posted", ID, "--platform", "tiktok", "--post-id", "p1"); t("تكرار", "deny", post()); assert json.loads((tmp / "config/settings.json").read_text())["launch_date"] == D; print("✓ launch_date انضبط لحاله")
 U = "mcp__Schedulin_MCP__update_post"; (tmp / "PAUSE").touch(); t("تحويل لمسودة مع PAUSE", "allow", {"id": "p1", "status": "DRAFT"}, U); t("تعديل مع PAUSE", "deny", {"id": "p1", "caption": cap}, U); (tmp / "PAUSE").unlink()
 t("تعديل منشور غريب", "deny", {"id": "zz", "status": "DRAFT"}, U)
+B("replace", ID, "--by", "المدير", "--note", "تجربة"); t("المقطع الملغي ما يرجع ينشر", "deny", post()); N = D + "-2"; B("set", N, "idea", "--by", "x", "--title", "كولد برو ولا مثلجة", ok=False); B("set", N, "idea", "--by", "x", "--title", "محصول مختص"); print("✓ برّا المجال → مرفوض")
+(tmp / "pipeline" / D / "2/voice.txt").write_text("كلمة " * 70 + "الدلة", encoding="utf-8"); B("set", N, "script", "--by", "x", ok=False); (tmp / "pipeline" / D / "2/voice.txt").write_text("كلمة " * 70, encoding="utf-8"); B("set", N, "script", "--by", "x"); B("media", N, "--url", url + "2", "--cover-ms", "900", "--seconds", "30"); t("البديل بدون اعتماد", "deny", post(media=[{"url": url + "2"}]))
 for op in ("delete_post", "publish_post", "delete_comment", "reply_to_comment"): t(op, "deny", {"id": "p1"}, "mcp__3965ffd3__" + op)
 t("قراءة", "allow", {}, "mcp__Schedulin_MCP__list_posts")
 r = subprocess.run([sys.executable, str(tmp / "scripts/batch.py"), "plan", "--date", str(now().date() + timedelta(days=4))], capture_output=True, text=True); assert json.loads(r.stdout)["count"] == 1

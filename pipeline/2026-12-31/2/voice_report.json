@@ -1,0 +1,29 @@
+{
+ "voice": "Puck",
+ "model": "gemini-3.8-flash-lite-tts",
+ "requests": 1,
+ "match": 0.956,
+ "duration": 30.1,
+ "hook_seconds": 2.76,
+ "words_per_sec": 2.19,
+ "differences": [
+  {
+   "script": "",
+   "heard": "HARF.",
+   "at": 0.0,
+   "chars": 4
+  },
+  {
+   "script": "وحدة",
+   "heard": "واحدة",
+   "at": 11.78,
+   "chars": 5
+  },
+  {
+   "script": "",
+   "heard": "شكرا",
+   "at": 30.0,
+   "chars": 4
+  }
+ ]
+}
