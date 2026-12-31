@@ -8,7 +8,7 @@
       "id": "2026-12-31-1",
       "n": 1,
       "time": "20:00",
-      "stage": "approved",
+      "stage": "produced",
       "title": "قهوتك السعودية ما تطلع شقراء؟ الحمسة وربع ساعة غلي",
       "slug": "saudi-coffee-blonde-color",
       "qa_rounds": 0,
@@ -37,10 +37,15 @@
           "by": "batch.py",
           "at": "2026-12-30T19:52:45+03:00",
           "note": "من 2026-12-29-1"
+        },
+        {
+          "stage": "produced",
+          "by": "taqteera-producer",
+          "at": "2026-12-31T03:04:18+03:00"
         }
       ],
       "moved_from": "2026-12-29-1"
     }
   ],
-  "updated_at": "2026-12-30T19:52:45+03:00"
+  "updated_at": "2026-12-31T03:04:18+03:00"
 }

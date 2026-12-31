@@ -1,0 +1,17 @@
+{
+ "voice": "Puck",
+ "model": "gemini-3.8-flash-lite-tts",
+ "requests": 1,
+ "match": 0.967,
+ "duration": 26.39,
+ "hook_seconds": 2.0,
+ "words_per_sec": 2.43,
+ "differences": [
+  {
+   "script": "الشقراء",
+   "heard": "newspقراء",
+   "at": 2.0,
+   "chars": 9
+  }
+ ]
+}
