@@ -96,14 +96,25 @@
       "id": "2026-12-31-2",
       "n": 2,
       "time": "20:00",
-      "stage": "produced",
+      "stage": "scheduled",
       "title": "حبة سودا تطلّع البُن من المختصة؟ كيف تنعطى الدرجة",
       "slug": "specialty-grade-black-bean",
-      "qa_rounds": 0,
-      "video_url": null,
-      "cover_ms": null,
-      "seconds": null,
-      "posts": {},
+      "qa_rounds": 1,
+      "video_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798728517/taqteera/2026-12-31-2-r1.mp4",
+      "cover_ms": 900,
+      "seconds": 29.67,
+      "posts": {
+        "tiktok": {
+          "id": "fa10962b-0faf-409d-8633-e3ce78dab621",
+          "at": "2026-12-31T20:00:00+03:00",
+          "url": null
+        },
+        "instagram": {
+          "id": "aea4b71b-2737-4b43-9e21-58ef92335aff",
+          "at": "2026-12-31T20:00:00+03:00",
+          "url": null
+        }
+      },
       "replaces": "2026-12-31-1",
       "history": [
         {
@@ -126,9 +137,26 @@
           "by": "taqteera-producer",
           "at": "2026-12-31T17:45:58+03:00",
           "note": "أنتجه المدير بطلب صاحب الحساب"
+        },
+        {
+          "stage": "qa_passed",
+          "by": "taqteera-qa-publisher",
+          "at": "2026-12-31T17:48:26+03:00"
+        },
+        {
+          "stage": "scheduled:tiktok",
+          "by": "taqteera-qa-publisher",
+          "at": "2026-12-31T17:49:11+03:00",
+          "note": "fa10962b-0faf-409d-8633-e3ce78dab621"
+        },
+        {
+          "stage": "scheduled:instagram",
+          "by": "taqteera-qa-publisher",
+          "at": "2026-12-31T17:49:11+03:00",
+          "note": "aea4b71b-2737-4b43-9e21-58ef92335aff"
         }
       ]
     }
   ],
-  "updated_at": "2026-12-31T17:45:58+03:00"
+  "updated_at": "2026-12-31T17:49:11+03:00"
 }

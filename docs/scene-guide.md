@@ -51,6 +51,7 @@ start({shots:[{id,a,b,draw(c,t,lt),trans:{type,dur,..}}], hl:{0:['كلمة'],1:[
 أداة ناقصة؟ ارسمها داخل scene.js بنفس الأسلوب: `glass(c,path,{box,tint,shadow})` و`liquid` و`glowFill`. لو تنفع لمقاطع ثانية، اذكرها في ملخصك.
 
 ## وش يخلي المقطع قوي
+- **العداد:** الرقم الكبير يظهر مع بداية العد، ما يوقف على «0» والكلام يقول «المسموح». الصفر الواقف ينقري كأنه المعلومة.
 1. **شي يتحرك من أول فريم**، والهوك يوري المشكلة نفسها مو عنوان على خلفية.
 2. لقطة كل 3–6 ثواني، وداخل كل لقطة حدثين أو أكثر على كلمات محددة. الكاميرا ما توقف أبداً (زوم خفيف).
 3. لقطة وحدة على الأقل **من داخل الشي**: داخل القمع، داخل الحبة، بين الحبيبات.
@@ -64,6 +65,7 @@ start({shots:[{id,a,b,draw(c,t,lt),trans:{type,dur,..}}], hl:{0:['كلمة'],1:[
 ## الأوامر
 ```bash
 python3 scripts/voice.py ID                 # voice.txt ← صوت + توقيت + مطابقة
+python3 scripts/voice.py ID --realign       # نفس التسجيل، يعيد التوقيت والمطابقة بس (بدون حصة Gemini)
 python3 scripts/build.py ID check           # فحص آلي سريع
 python3 scripts/build.py ID stills          # ورقة لقطات work/ID/stills.jpg
 python3 scripts/build.py ID stills 4.2 4.6  # أوقات محددة، بحجم أكبر في work/ID/stills/
