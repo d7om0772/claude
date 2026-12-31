@@ -8,14 +8,25 @@
       "id": "2026-12-31-1",
       "n": 1,
       "time": "20:00",
-      "stage": "produced",
+      "stage": "scheduled",
       "title": "قهوتك السعودية ما تطلع شقراء؟ الحمسة وربع ساعة غلي",
       "slug": "saudi-coffee-blonde-color",
-      "qa_rounds": 0,
-      "video_url": null,
-      "cover_ms": null,
-      "seconds": null,
-      "posts": {},
+      "qa_rounds": 2,
+      "video_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798675902/taqteera/2026-12-31-1-r2.mp4",
+      "cover_ms": 900,
+      "seconds": 26.43,
+      "posts": {
+        "tiktok": {
+          "id": "1b151642-8757-4ad1-863c-4e33becba761",
+          "at": "2026-12-31T20:00:00+03:00",
+          "url": null
+        },
+        "instagram": {
+          "id": "3a4fbff1-0fec-4b9c-87ed-61f7db2b6b22",
+          "at": "2026-12-31T20:00:00+03:00",
+          "url": null
+        }
+      },
       "history": [
         {
           "stage": "idea",
@@ -42,10 +53,38 @@
           "stage": "produced",
           "by": "taqteera-producer",
           "at": "2026-12-31T03:04:18+03:00"
+        },
+        {
+          "stage": "qa_failed",
+          "by": "taqteera-qa-publisher",
+          "at": "2026-12-31T03:06:46+03:00",
+          "note": "المؤثرات: أعلى مؤثر تحت الكلام 18 dB (المطلوب 20+) عند 9.65 ث، و19.3 عند 16.75 ث. التصليح في qa.md (مستويات events بس، بدون إعادة تسجيل)"
+        },
+        {
+          "stage": "produced",
+          "by": "taqteera-producer",
+          "at": "2026-12-31T03:10:19+03:00"
+        },
+        {
+          "stage": "qa_passed",
+          "by": "taqteera-qa-publisher",
+          "at": "2026-12-31T03:11:30+03:00"
+        },
+        {
+          "stage": "scheduled:tiktok",
+          "by": "taqteera-qa-publisher",
+          "at": "2026-12-31T03:12:07+03:00",
+          "note": "1b151642-8757-4ad1-863c-4e33becba761"
+        },
+        {
+          "stage": "scheduled:instagram",
+          "by": "taqteera-qa-publisher",
+          "at": "2026-12-31T03:12:07+03:00",
+          "note": "3a4fbff1-0fec-4b9c-87ed-61f7db2b6b22"
         }
       ],
       "moved_from": "2026-12-29-1"
     }
   ],
-  "updated_at": "2026-12-31T03:04:18+03:00"
+  "updated_at": "2026-12-31T03:12:07+03:00"
 }
