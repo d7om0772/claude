@@ -1,7 +1,7 @@
-// حبة سودا تطلّع البُن من المختصة — 2026-12-31-2
-// كل التوقيت من الصوت (LINE/WORD/END). الأرقام من script.md: عينة 350، حبة سودا: 0، عيوب صغيرة: 5، الدرجة من 100، البداية 80.
+// حبة سودا ممكن تطلّع البُن من المختصة — 2026-12-31-2
+// كل التوقيت من الصوت (LINE/WORD/END). الأرقام من script.md: عينة 350، حبة سودا: 0، عيوب صغيرة: 5 (كل 5 حبات مكسورة عيب)، الدرجة من 100، البداية 80.
 const W_=(i,w,d=0,n=0)=>WORD(i,w,n)+d,S0=i=>LINE(i).s;
-const T1=S0(1)-.12,T2=S0(2)-.12,T2b=W_(2,'ولو',-.12),T3=S0(3)-.12,T4=S0(4)-.12,T4b=W_(4,'ويذوقونه',-.14),T5=S0(5)-.1,T6=S0(6)-.12;
+const T1=S0(1)-.12,T2=S0(2)-.12,T2b=W_(2,'ولو',-.12),T3=S0(3)-.12,T3b=W_(3,'وكل',-.12),T4=S0(4)-.12,T4b=W_(4,'ويذوقونه',-.14),T5=S0(5)-.1,T6=S0(6)-.12;
 const pt=(t,y0,y1,z0,z1,a,b)=>({y:lerp(y0,y1,P(t,a,b)),z:lerp(z0,z1,ioS(P(t,a,b)))});
 const bump=(t,a,w=.16)=>Math.exp(-Math.pow((t-a)/w,2));
 
@@ -46,9 +46,9 @@ function lens(c,x,y,R,z,a,draw){if(a<=.01)return;const e=oB(a),r=R*e;c.save();c.
 const near=(L,x,y)=>L.reduce((m,b)=>Math.hypot(b.x-x,b.y-y)<Math.hypot(m.x-x,m.y-y)?b:m,L[0]);
 const F=[near(D2,170,-120),near(D2,-165,-30),near(D2,40,165)],DEF={[F[0].i]:{cut:1},[F[1].i]:{cut:1},[F[2].i]:{cut:1}};
 D2.sort((a,b)=>(DEF[a.i]?1:0)-(DEF[b.i]?1:0));
-function sample(c,t){backdrop(c,t);const {y,z}=pt(t,1000,1000,1,1.05,T1,T2+.3),cy=1040,st=[W_(1,'ويدورون',.05),W_(1,'العيوب',0),W_(1,'فيها',-.02)];camera(c,{y,z},c=>{const n=P(t,T1+.12,W_(1,'بعينه',.25)),D=c=>dish(c,CX,cy,318,D2,44,t,{n:n>=1?1.3:n,def:DEF,col:b=>DEF[b.i]?'#B9A86A':GRN(b.i)});
+function sample(c,t){backdrop(c,t);const {y,z}=pt(t,1000,1000,1,1.05,T1,T2+.3),cy=1040,st=[W_(1,'ولسا',.05),W_(1,'جهات',.02),W_(1,'تمشي',.12)];camera(c,{y,z},c=>{const n=P(t,T1+.12,W_(1,'القديم',.1)),D=c=>dish(c,CX,cy,318,D2,44,t,{n:n>=1?1.3:n,def:DEF,col:b=>DEF[b.i]?'#B9A86A':GRN(b.i)});
     snap(c);D(c);
-    const la=ioS(P(t,W_(1,'قبل',-.05),W_(1,'قبل',.25)))*(1-P(t,st[0]-.25,st[0]));label(c,'بُن أخضر',CX,1486,{a:la,size:62});
+    const la=ioS(P(t,W_(1,'القديم',-.05),W_(1,'القديم',.25)));label(c,'بُن أخضر، قبل التحميص',CX,1486,{a:la*(1-P(t,T2-.14,T2)),size:54});
     const lk=P(t,st[0]-.12,st[0]+.2);if(lk>0){const m1=ioC(P(t,st[1]-.3,st[1]+.08)),m2=ioC(P(t,st[2]-.22,st[2]+.14)),X=CX+lerp(lerp(F[0].x,F[1].x,m1),F[2].x,m2),Y=cy+lerp(lerp(F[0].y,F[1].y,m1),F[2].y,m2)+4*Math.sin(t*3);
       F.forEach((b,i)=>{const a=P(t,st[i]+(i?.12:.2),st[i]+(i?.3:.4));if(a>0){c.save();c.strokeStyle=C.orange;c.lineWidth=8;c.globalAlpha=a;c.beginPath();c.arc(CX+b.x,cy+b.y,54+18*(1-oC(a)),0,TAU);c.stroke();c.restore();}});
       lens(c,X,Y,150,2.05,lk,D);}});}
@@ -69,19 +69,27 @@ function macro(c,t){backdrop(c,t,.4);const no=W_(2,'تنحسب',-.05),{y,z}=pt(t
     const h=P(t,W_(2,'كامله',-.1),W_(2,'كامله',.35));if(h>0){c.save();c.strokeStyle=C.orange;c.lineWidth=12;c.shadowColor=C.orange;c.shadowBlur=20*SC;c.lineCap='round';c.beginPath();c.ellipse(CX,cy,222*s,300*s,0,-Math.PI/2,-Math.PI/2+TAU*ioS(h));c.stroke();c.restore();}
     snap(c);tick(c,CX,cy,104,P(t,no,no+.3),false);label(c,'عيب كبير: المسموح 0',CX,1462,{a:oC(P(t,W_(2,'كامله',.05),W_(2,'كامله',.35)))*(1-P(t,T3-.14,T3)),size:58});});}
 
-// ٤) الحبة تنكسر، وكل خمس مكسورة تصير عيب واحد، والمسموح خمسة
-const SLOT=i=>CX+332-166*i;
-function broken(c,t){backdrop(c,t);const {y,z}=pt(t,1010,1010,1,1.05,T3,T4+.3),br=W_(3,'المكسوره',-.02),five=W_(3,'خمسه',-.1);camera(c,{y,z},c=>{const cy=935,g=oB(P(t,br,br+.3)),up=ioC(P(t,five-.5,five-.15)),shake=t<br?5*Math.sin(t*46)*P(t,br-.35,br):0;
-    c.save();c.globalAlpha=oC(P(t,T3-.05,T3+.2));const r=lerp(192,160,up);if(g<=0)big(c,CX+shake,cy,r,0,'#AEB27C');else{[1,-1].forEach(s=>{c.save();c.translate(CX,cy+s*(8+30*g));c.scale(1,s);gb(c,0,-0,r,0,'#AEB27C',{cut:1});c.restore();});
-      for(let i=0;i<14;i++){const q=P(t,br,br+.6);if(q<=0||q>=1)break;const an=rnd(i)*TAU,d=60+260*oC(q);c.save();c.globalAlpha=1-q;c.fillStyle='#D8CF9F';c.beginPath();c.arc(CX+Math.cos(an)*d,cy+Math.sin(an)*d*.5,5+8*rnd(i*3),0,TAU);c.fill();c.restore();}}c.restore();
-    snap(c);for(let i=0;i<5;i++){const a=five+i*.13,k=P(t,a,a+.28),x=SLOT(i),e=oC(P(t,T3+.12+i*.06,T3+.42+i*.06));if(e<=0)continue;c.save();c.globalAlpha*=e;pane(c,x-76,1190,152,190,38,{tint:k>0?rgba(C.orange,.16+.5*oC(k)):OR(.12),shadow:.4,lw:5,edge:1.1});
-      if(k>0){const q=oB(k);for(let j=0;j<5;j++){const [ox,oy]=[[-34,-40],[34,-40],[0,2],[-34,44],[34,44]][j];gb(c,x+ox*q,1285+oy*q-(1-k)*70,25*q,rnd(i*5+j)*.8-.4,GRN(i*7+j),{cut:1});}}c.restore();}
-    const last=P(t,W_(3,'بالكثير',-.05),W_(3,'بالكثير',.25));if(last>0){c.save();c.strokeStyle=C.orange;c.lineWidth=11;c.lineCap='round';const L=(SLOT(0)-SLOT(4)+170)*oC(last);c.beginPath();c.moveTo(CX-L/2,1418);c.lineTo(CX+L/2,1418);c.stroke();c.restore();}
-    label(c,'5 حبات مكسورة = عيب واحد',CX,1486,{a:oC(P(t,five-.2,five+.1)),size:52});});}
+// ٤أ) المسموح خمسة عيوب صغيرة: خمس خانات تتعبى، وفي كل خانة خمس حبات مكسورة
+const SLOT=i=>CX+332-166*i,FIVE=W_(3,'خمسه',-.12),QX=[[-1,-1],[1,-1],[0,0],[-1,1],[1,1]];
+function limit(c,t){backdrop(c,t);const {y,z}=pt(t,1010,1010,1,1.06,T3,T3b+.3);camera(c,{y,z},c=>{const n=[0,1,2,3,4].reduce((m,i)=>m+(t>=FIVE+i*.13+.04?1:0),0);
+    snap(c);bigNum(c,n?String(n):'0',CX,880,300*(1+.1*[0,1,2,3,4].reduce((m,i)=>m+bump(t,FIVE+i*.13+.1,.07),0)),oC(P(t,T3+.05,T3+.35)),n===5?C.orange:C.brown);
+    snap(c);for(let i=0;i<5;i++){const a=FIVE+i*.13,k=P(t,a,a+.26),x=SLOT(i),e=oC(P(t,T3+.12+i*.06,T3+.42+i*.06));if(e<=0)continue;c.save();c.globalAlpha*=e;pane(c,x-77,1080,154,270,40,{tint:k>0?rgba(C.orange,.16+.5*oC(k)):OR(.12),shadow:.45,lw:5,edge:1.1});
+      if(k>0){const q=oB(k);QX.forEach(([ox,oy],j)=>gb(c,x+ox*35*q,1218+oy*72*q-(1-k)*90,34*q,rnd(i*5+j)*.5-.25,GRN(i*7+j),{cut:1}));}c.restore();}
+    const last=P(t,W_(3,'بالكثير',-.05),W_(3,'بالكثير',.25));if(last>0){c.save();c.strokeStyle=C.orange;c.lineWidth=12;c.lineCap='round';const L=(SLOT(0)-SLOT(4)+154)*oC(last);c.beginPath();c.moveTo(CX-L/2,1396);c.lineTo(CX+L/2,1396);c.stroke();c.restore();}
+    label(c,'عيوب صغيرة: 5 بالكثير',CX,1482,{a:oC(last)*(1-P(t,T3b-.12,T3b)),size:54});});}
+
+// ٤ب) ندخل خانة وحدة: خمس حبات تنكسر، ومجموعها عيب واحد
+function one(c,t){backdrop(c,t);const {y,z}=pt(t,1010,1010,1,1.06,T3b,T4+.3),br=W_(3,'مكسوره',-.02),w1=W_(3,'عيب',-.06);camera(c,{y,z},c=>{const hot=ioS(P(t,w1,w1+.35));
+    snap(c);pane(c,CX-320,720,640,640,90,{tint:rgba(C.orange,.12+.4*hot),shadow:.55,lw:7,edge:1.2});
+    QX.forEach(([ox,oy],j)=>{const a=T3b+.12+j*.09,e=oB(P(t,a,a+.3));if(e<=.02)return;const x=CX+ox*176,Y=1040+oy*172,b0=br+j*.07,g=oB(P(t,b0,b0+.26)),sh=t<b0?3.5*Math.sin(t*48+j)*P(t,br-.3,br):0;
+      if(g<=0)big(c,x+sh,Y,98*e,0,GRN(j+11));else{[1,-1].forEach(q=>{c.save();c.translate(x,Y+q*(3+15*g));c.scale(1,q);gb(c,0,0,98,0,GRN(j+11),{cut:1});c.restore();});
+        for(let i=0;i<8;i++){const q=P(t,b0,b0+.5);if(q>=1)break;const an=rnd(i+j*9)*TAU,d=34+120*oC(q);c.save();c.globalAlpha=1-q;c.fillStyle='#D8CF9F';c.beginPath();c.arc(x+Math.cos(an)*d,Y+Math.sin(an)*d*.6,4+5*rnd(i*3+j),0,TAU);c.fill();c.restore();}}});
+    if(hot>0){c.save();c.globalAlpha=hot;c.strokeStyle=C.orange;c.lineWidth=12;c.shadowColor=C.orange;c.shadowBlur=20*SC;rr(c,CX-320,720,640,640,90);c.stroke();c.restore();}
+    label(c,'5 حبات مكسورة = عيب واحد',CX,1452,{a:oC(P(t,w1,w1+.28))*(1-P(t,T4-.12,T4)),size:54});});}
 
 // ٥أ) الصحن يتحمّص من أخضر لبني
 const toRoast=k=>k<.4?mixC('#B4B37E','#C88A44',k/.4):mixC('#C88A44','#5C2A10',(k-.4)/.6);
-function roast(c,t){backdrop(c,t);const {y,z}=pt(t,1010,1010,1,1.07,T4,T4b+.3);camera(c,{y,z},c=>{const a=T4+.12,b=T4b+.1;snap(c);const kk=P(t,a,b);
+function roast(c,t){backdrop(c,t);const {y,z}=pt(t,1010,1010,1,1.07,T4,T4b+.3);camera(c,{y,z},c=>{const a=W_(4,'يحمصون',-.12),b=T4b+.1;snap(c);const kk=P(t,a,b);
     c.save();c.globalAlpha=.55*kk;const g=c.createRadialGradient(CX,1040,280,CX,1040,470);g.addColorStop(0,OR(.75));g.addColorStop(1,OR(0));c.fillStyle=g;c.fillRect(CX-480,560,960,960);c.restore();
     dish(c,CX,1040,318,D2,44,t,{base:mixC('#8B9060','#3A1606',kk),push:b=>3.5*Math.sin(t*22+b.i*1.9)*P(t,a,a+.3),col:b=>{const k=cl(kk*1.7-b.d/318*.55-.15*rnd(b.i));return mixC(toRoast(k),GRN(b.i),.35*(1-k));}});});}
 
@@ -116,16 +124,16 @@ function eighty(c,t){backdrop(c,t);const h=W_(6,'ثمانين',.12),{y,z}=pt(t,1
     snap(c);gauge(c,CX,gy,330,v,{lw:80,zone:oC(P(t,W_(6,'المختصه',-.1),W_(6,'المختصه',.3))),hit:1});
     bigNum(c,String(Math.round(Math.min(80,v))),CX,1100,216*(1+.12*p),1,t<h-.03?C.brown:C.orange);bigNum(c,'0',CX-330,gy+74,60,1,C.brown);bigNum(c,'100',CX+330,gy+74,60,1,C.brown);
     if(p>.02){c.save();c.globalAlpha=p;c.strokeStyle=C.orange;c.lineWidth=8;c.beginPath();c.arc(CX,1100,140+80*P(t,h-.1,h+.4),0,TAU);c.stroke();c.restore();}
-    label(c,'مختصة: 80 وفوق',CX,1420,{a:oC(P(t,h-.02,h+.22)),size:62});});}
+    label(c,'المتعارف عليه: 80 وفوق',CX,1420,{a:oC(P(t,h-.02,h+.22)),size:62});});}
 
-const B1=T1+.75,B2=T3+.7,B3=T5+.55;
+const B1=T1+.6,B2=T3b+.5,B3=T5+.5;
 window.SPONSOR=[{a:B1,b:B1+2.5},{a:B2,b:B2+2.4},{a:B3,b:B3+2.1}];
 start({
   shots:[{id:'hook',a:0,b:T1,draw:hook},{id:'sample',a:T1,b:T2,draw:sample,trans:{type:'whip',dir:'up',dur:.42}},{id:'weigh',a:T2,b:T2b,draw:weigh,trans:{type:'wipe',dur:.45}},{id:'macro',a:T2b,b:T3,draw:macro,trans:{type:'flood',dur:.5,x:CX,y:1040}},
-    {id:'broken',a:T3,b:T4,draw:broken,trans:{type:'whip',dir:'up',dur:.42}},{id:'roast',a:T4,b:T4b,draw:roast,trans:{type:'wipe',dur:.42}},{id:'taste',a:T4b,b:T5,draw:taste,trans:{type:'flood',dur:.44,x:CX,y:1040}},{id:'bag',a:T5,b:T6,draw:bag,trans:{type:'whip',dir:'up',dur:.42}},{id:'eighty',a:T6,b:END+1,draw:eighty,trans:{type:'flood',dur:.46,x:CX,y:1280}}],
-  hl:{0:['سودا'],1:['العيوب'],2:['سودا'],3:['خمسة'],4:['درجة'],5:['الرقم'],6:['ثمانين']},
-  events:[{at:.4,sfx:'tap',db:-18,pitch:.8},{at:W_(0,'تطلع',.14),sfx:'pop',db:-20,pitch:.75},{at:T1+.14,sfx:'whoosh',db:-22},{at:T1+.3,sfx:'grind',len:.9,db:-24},{at:W_(1,'قبل',.02),sfx:'pop',db:-21},{at:W_(1,'ويدورون',.02),sfx:'glass',db:-24},{at:W_(1,'العيوب',.12),sfx:'tick',db:-21},{at:W_(1,'فيها',.14),sfx:'tick',db:-21,pitch:1.12},
+    {id:'limit',a:T3,b:T3b,draw:limit,trans:{type:'whip',dir:'up',dur:.42}},{id:'one',a:T3b,b:T4,draw:one,trans:{type:'flood',dur:.46,x:CX,y:1215}},{id:'roast',a:T4,b:T4b,draw:roast,trans:{type:'wipe',dur:.42}},{id:'taste',a:T4b,b:T5,draw:taste,trans:{type:'flood',dur:.44,x:CX,y:1040}},{id:'bag',a:T5,b:T6,draw:bag,trans:{type:'whip',dir:'up',dur:.42}},{id:'eighty',a:T6,b:END+1,draw:eighty,trans:{type:'flood',dur:.46,x:CX,y:1280}}],
+  hl:{0:['سودا'],1:['القديم'],2:['سودا'],3:['خمسة'],4:['درجة'],5:['الرقم'],6:['ثمانين']},
+  events:[{at:.4,sfx:'tap',db:-18,pitch:.8},{at:W_(0,'تطلع',.14),sfx:'pop',db:-20,pitch:.75},{at:T1+.14,sfx:'whoosh',db:-22},{at:T1+.3,sfx:'grind',len:.8,db:-24},{at:W_(1,'القديم',.02),sfx:'pop',db:-21},{at:W_(1,'ولسا',.02),sfx:'glass',db:-24},{at:W_(1,'جهات',.14),sfx:'tick',db:-21},{at:W_(1,'تمشي',.26),sfx:'tick',db:-21,pitch:1.12},
     {at:T2+.14,sfx:'whoosh',db:-22},{at:T2+.25,sfx:'grind',len:1.2,db:-24},{at:W_(2,'وخمسين',.3),sfx:'tick',db:-20},{at:T2b+.16,sfx:'whoosh',db:-22},{at:W_(2,'سودا',.04),sfx:'tap',db:-20,pitch:.8},{at:W_(2,'كامله',.1),sfx:'pop',db:-21},{at:W_(2,'تنحسب'),sfx:'pop',db:-20,pitch:.75},
-    {at:T3+.14,sfx:'whip',db:-22},{at:W_(3,'المكسوره'),sfx:'tap',db:-19},...[0,1,2,3,4].map(i=>({at:W_(3,'خمسه',-.08+i*.13),sfx:'tick',db:-22,pitch:.9+.07*i})),{at:W_(3,'بالكثير'),sfx:'pop',db:-21},
-    {at:T4+.14,sfx:'whoosh',db:-22},{at:T4+.35,sfx:'grind',len:.9,db:-25},{at:T4b+.14,sfx:'whoosh',db:-23},{at:T4b+.3,sfx:'bubble',len:.7,db:-24},{at:W_(4,'درجه'),sfx:'glass',db:-24},{at:W_(4,'ميه'),sfx:'tick',db:-21},
+    {at:T3+.14,sfx:'whip',db:-22},...[0,1,2,3,4].map(i=>({at:FIVE+.04+i*.13,sfx:'tick',db:-22,pitch:.9+.07*i})),{at:W_(3,'بالكثير'),sfx:'pop',db:-21},{at:T3b+.14,sfx:'whoosh',db:-22},{at:W_(3,'مكسوره'),sfx:'tap',db:-20},{at:W_(3,'مكسوره',.2),sfx:'tap',db:-22,pitch:1.15},{at:W_(3,'عيب'),sfx:'pop',db:-21,pitch:.85},
+    {at:T4+.14,sfx:'whoosh',db:-22},{at:W_(4,'يحمصون'),sfx:'grind',len:.9,db:-25},{at:T4b+.14,sfx:'whoosh',db:-23},{at:T4b+.3,sfx:'bubble',len:.7,db:-24},{at:W_(4,'درجه'),sfx:'glass',db:-24},{at:W_(4,'ميه'),sfx:'tick',db:-21},
     {at:T5+.14,sfx:'whip',db:-22},{at:W_(5,'الدرجه'),sfx:'pop',db:-21},{at:W_(5,'شيك'),sfx:'glass',db:-24},{at:W_(5,'الرقم'),sfx:'tick',db:-21},{at:T6+.14,sfx:'whoosh',db:-22},{at:W_(6,'ثمانين',.12),sfx:'pop',db:-20}]});

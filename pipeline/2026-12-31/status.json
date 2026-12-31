@@ -96,7 +96,7 @@
       "id": "2026-12-31-2",
       "n": 2,
       "time": "20:00",
-      "stage": "script",
+      "stage": "produced",
       "title": "حبة سودا تطلّع البُن من المختصة؟ كيف تنعطى الدرجة",
       "slug": "specialty-grade-black-bean",
       "qa_rounds": 0,
@@ -115,9 +115,20 @@
           "stage": "script",
           "by": "المدير-بطلب-صاحب-الحساب",
           "at": "2026-12-31T17:34:46+03:00"
+        },
+        {
+          "stage": "approved",
+          "by": "taqteera-fact-checker",
+          "at": "2026-12-31T17:40:18+03:00"
+        },
+        {
+          "stage": "produced",
+          "by": "taqteera-producer",
+          "at": "2026-12-31T17:45:58+03:00",
+          "note": "أنتجه المدير بطلب صاحب الحساب"
         }
       ]
     }
   ],
-  "updated_at": "2026-12-31T17:34:46+03:00"
+  "updated_at": "2026-12-31T17:45:58+03:00"
 }

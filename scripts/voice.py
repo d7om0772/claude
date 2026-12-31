@@ -74,8 +74,9 @@ def heard(x, prompt):
         from faster_whisper import WhisperModel
         _M = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8", cpu_threads=os.cpu_count() or 4)
     y = np.interp(np.arange(0, len(x), SR / 16000), np.arange(len(x)), x).astype("float32")
+    lead = 0.6; y = np.concatenate([np.zeros(int(lead * 16000), "float32"), y])  # سكتة قبل الكلام: بدونها التفريغ يضيّع أول جملة لو بدت من الثانية صفر
     seg, _ = _M.transcribe(y, language="ar", beam_size=3, word_timestamps=True, initial_prompt=prompt[:220], condition_on_previous_text=False)
-    return [(w.word.strip(), float(w.start), float(w.end)) for s in seg for w in s.words]
+    return [(w.word.strip(), max(0.0, float(w.start) - lead), max(0.05, float(w.end) - lead)) for s in seg for w in s.words]
 
 
 # التفريغ يكتب الأرقام مرة بالحروف ومرة «5» أو «10%»: نساويها قبل المقارنة
@@ -113,7 +114,7 @@ def align(lines, hw, dur):
 
 
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-ap.add_argument("id"); ap.add_argument("--takes", type=int, default=2); ap.add_argument("--speed", type=float, default=1.0, help="0.92-1.0 تهدية بدون تغيير الطبقة. ما فيه تسريع"); a = ap.parse_args()
+ap.add_argument("id"); ap.add_argument("--takes", type=int, default=2); ap.add_argument("--speed", type=float, default=1.0, help="0.92-1.0 تهدية بدون تغيير الطبقة. ما فيه تسريع"); ap.add_argument("--realign", action="store_true", help="نفس voice.wav الموجود بدون تسجيل جديد: يعيد التفريغ والتوقيت بس"); a = ap.parse_args()
 s = settings()
 if s["voice"]["name"] != "Puck": die("المؤدي دايماً Puck")
 D = video_dir(a.id); lines = [l.strip() for l in (D / "voice.txt").read_text(encoding="utf-8").splitlines() if l.strip()]
@@ -125,7 +126,9 @@ if (c := closing(lines[-1])): die(c)
 models = [m for m in (s["voice"]["model"], s["voice"].get("fallback_model")) if m]; best = None; used = 0
 for i in range(max(1, min(3, a.takes))):
     while True:
-        try: raw = tts(text, models[0]); used += 1; break
+        try:
+            if a.realign: raw = np.frombuffer(subprocess.run(["ffmpeg", "-v", "error", "-i", str(D / "voice.wav"), "-f", "s16le", "-ar", str(SR), "-ac", "1", "-"], capture_output=True, check=True).stdout, dtype="<i2").astype(np.float64) / 32768; a.takes = 1; break
+            raw = tts(text, models[0]); used += 1; break
         except DailyQuota as q:
             print(f"⚠ حصة اليوم خلصت لموديل {q}"); models.pop(0)
             if not models:

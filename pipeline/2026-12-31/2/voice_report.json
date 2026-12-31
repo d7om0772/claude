@@ -1,29 +1,23 @@
 {
  "voice": "Puck",
  "model": "gemini-3.8-flash-lite-tts",
- "requests": 1,
- "match": 0.956,
- "duration": 30.1,
- "hook_seconds": 2.76,
- "words_per_sec": 2.19,
+ "requests": 0,
+ "match": 0.981,
+ "duration": 29.6,
+ "hook_seconds": 2.36,
+ "words_per_sec": 2.5,
  "differences": [
   {
-   "script": "",
-   "heard": "HARF.",
+   "script": "حبة",
+   "heard": "هبة",
    "at": 0.0,
-   "chars": 4
+   "chars": 3
   },
   {
-   "script": "وحدة",
-   "heard": "واحدة",
-   "at": 11.78,
-   "chars": 5
-  },
-  {
-   "script": "",
-   "heard": "شكرا",
-   "at": 30.0,
-   "chars": 4
+   "script": "حبة",
+   "heard": "هبة",
+   "at": 10.36,
+   "chars": 3
   }
  ]
 }
