@@ -8,7 +8,7 @@
       "id": "2027-01-02-1",
       "n": 1,
       "time": "20:00",
-      "stage": "idea",
+      "stage": "script",
       "title": "آخر الكوب أحلى من أوله؟ محصولك يتغيّر وهو يبرد",
       "slug": "cooling-cup-flavor",
       "qa_rounds": 0,
@@ -21,9 +21,19 @@
           "stage": "idea",
           "by": "taqteera-idea-researcher",
           "at": "2027-01-01T19:58:09+03:00"
+        },
+        {
+          "stage": "script",
+          "by": "taqteera-script-writer",
+          "at": "2027-01-01T19:59:12+03:00"
+        },
+        {
+          "stage": "script",
+          "by": "taqteera-script-writer",
+          "at": "2027-01-01T19:59:22+03:00"
         }
       ]
     }
   ],
-  "updated_at": "2027-01-01T19:58:09+03:00"
+  "updated_at": "2027-01-01T19:59:22+03:00"
 }
