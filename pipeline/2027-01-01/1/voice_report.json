@@ -1,0 +1,17 @@
+{
+ "voice": "Puck",
+ "model": "gemini-3.8-flash-lite-tts",
+ "requests": 1,
+ "match": 0.98,
+ "duration": 37.29,
+ "hook_seconds": 2.06,
+ "words_per_sec": 2.09,
+ "differences": [
+  {
+   "script": "في سِكستي",
+   "heard": "V60",
+   "at": 24.52,
+   "chars": 7
+  }
+ ]
+}
