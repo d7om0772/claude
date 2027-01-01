@@ -8,14 +8,25 @@
       "id": "2027-01-01-1",
       "n": 1,
       "time": "20:00",
-      "stage": "produced",
+      "stage": "scheduled",
       "title": "قمعك مخروطي ولا مسطّح؟ نفس المحصول بإيحاءات ثانية",
       "slug": "conical-vs-flat-dripper",
-      "qa_rounds": 0,
-      "video_url": null,
-      "cover_ms": null,
-      "seconds": null,
-      "posts": {},
+      "qa_rounds": 1,
+      "video_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798762233/taqteera/2027-01-01-1-r1.mp4",
+      "cover_ms": 900,
+      "seconds": 37.33,
+      "posts": {
+        "tiktok": {
+          "id": "72198759-4fca-4d7e-9d42-fcaef68610b3",
+          "at": "2027-01-01T20:00:00+03:00",
+          "url": null
+        },
+        "instagram": {
+          "id": "ca3ccc58-def5-4314-92a4-714938f46678",
+          "at": "2027-01-01T20:00:00+03:00",
+          "url": null
+        }
+      },
       "history": [
         {
           "stage": "idea",
@@ -36,9 +47,26 @@
           "stage": "produced",
           "by": "taqteera-producer",
           "at": "2027-01-01T03:08:15+03:00"
+        },
+        {
+          "stage": "qa_passed",
+          "by": "taqteera-qa-publisher",
+          "at": "2027-01-01T03:09:48+03:00"
+        },
+        {
+          "stage": "scheduled:tiktok",
+          "by": "taqteera-qa-publisher",
+          "at": "2027-01-01T03:10:50+03:00",
+          "note": "72198759-4fca-4d7e-9d42-fcaef68610b3"
+        },
+        {
+          "stage": "scheduled:instagram",
+          "by": "taqteera-qa-publisher",
+          "at": "2027-01-01T03:10:50+03:00",
+          "note": "ca3ccc58-def5-4314-92a4-714938f46678"
         }
       ]
     }
   ],
-  "updated_at": "2027-01-01T03:08:15+03:00"
+  "updated_at": "2027-01-01T03:10:50+03:00"
 }
