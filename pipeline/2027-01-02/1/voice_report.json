@@ -1,0 +1,23 @@
+{
+ "voice": "Puck",
+ "model": "gemini-3.8-flash-lite-tts",
+ "requests": 2,
+ "match": 0.949,
+ "duration": 35.38,
+ "hook_seconds": 1.58,
+ "words_per_sec": 2.15,
+ "differences": [
+  {
+   "script": "ثلاثة وستين",
+   "heard": "63",
+   "at": 30.6,
+   "chars": 6
+  },
+  {
+   "script": "وواحد وعشرين",
+   "heard": "و21 %",
+   "at": 33.18,
+   "chars": 11
+  }
+ ]
+}
