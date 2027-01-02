@@ -8,7 +8,7 @@
       "id": "2027-01-03-1",
       "n": 1,
       "time": "20:00",
-      "stage": "idea",
+      "stage": "script",
       "title": "مكتوب على الكيس قيشا؟ الاسم لحاله ما يكفي",
       "slug": "geisha-name-not-enough",
       "qa_rounds": 0,
@@ -21,9 +21,14 @@
           "stage": "idea",
           "by": "taqteera-idea-researcher",
           "at": "2027-01-02T19:57:20+03:00"
+        },
+        {
+          "stage": "script",
+          "by": "taqteera-script-writer",
+          "at": "2027-01-02T19:58:43+03:00"
         }
       ]
     }
   ],
-  "updated_at": "2027-01-02T19:57:20+03:00"
+  "updated_at": "2027-01-02T19:58:43+03:00"
 }
