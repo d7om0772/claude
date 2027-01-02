@@ -22,8 +22,9 @@ def heard():
     from faster_whisper import WhisperModel
     raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(mp4), "-f", "f32le", "-ac", "1", "-ar", "16000", "-"], capture_output=True, check=True).stdout
     m = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8", cpu_threads=3)
-    seg, _ = m.transcribe(np.frombuffer(raw, "<f4"), language="ar", beam_size=1, word_timestamps=True, initial_prompt=" ".join(l["text"] for l in words["lines"])[:200], condition_on_previous_text=False)
-    return [(norm(w.word), w.start) for x in seg for w in x.words]
+    lead = 0.6  # سكتة قبل الكلام: بدونها التفريغ يتلخبط في أول جملة ويطلع words_clear متذبذب لنفس المقطع
+    seg, _ = m.transcribe(np.concatenate([np.zeros(int(lead * 16000), "<f4"), np.frombuffer(raw, "<f4")]), language="ar", beam_size=1, word_timestamps=True, initial_prompt=" ".join(l["text"] for l in words["lines"])[:200], condition_on_previous_text=False)
+    return [(norm(w.word), max(0.0, w.start - lead)) for x in seg for w in x.words]
 
 
 sp = sorted(p["sponsor"], key=lambda q: q["a"]); jobs = [((q["a"] + q["b"]) / 2, Q / f"badge_{i+1}.jpg", 1080) for i, q in enumerate(sp)]
