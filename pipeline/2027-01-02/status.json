@@ -8,14 +8,25 @@
       "id": "2027-01-02-1",
       "n": 1,
       "time": "20:00",
-      "stage": "qa_passed",
+      "stage": "scheduled",
       "title": "آخر الكوب أحلى من أوله؟ محصولك يتغيّر وهو يبرد",
       "slug": "cooling-cup-flavor",
       "qa_rounds": 2,
-      "video_url": null,
-      "cover_ms": null,
-      "seconds": null,
-      "posts": {},
+      "video_url": "https://res.cloudinary.com/dcbqslxew/video/upload/v1798849589/taqteera/2027-01-02-1-r2.mp4",
+      "cover_ms": 900,
+      "seconds": 35.43,
+      "posts": {
+        "tiktok": {
+          "id": "76df5ffb-7b88-474c-8073-2a3a59277658",
+          "at": "2027-01-02T20:00:00+03:00",
+          "url": null
+        },
+        "instagram": {
+          "id": "a310a798-c2a6-4791-9630-97779c3061ad",
+          "at": "2027-01-02T20:00:00+03:00",
+          "url": null
+        }
+      },
       "history": [
         {
           "stage": "idea",
@@ -57,9 +68,21 @@
           "stage": "qa_passed",
           "by": "taqteera-qa-publisher",
           "at": "2027-01-02T03:25:43+03:00"
+        },
+        {
+          "stage": "scheduled:tiktok",
+          "by": "taqteera-qa-publisher",
+          "at": "2027-01-02T03:26:45+03:00",
+          "note": "76df5ffb-7b88-474c-8073-2a3a59277658"
+        },
+        {
+          "stage": "scheduled:instagram",
+          "by": "taqteera-qa-publisher",
+          "at": "2027-01-02T03:26:45+03:00",
+          "note": "a310a798-c2a6-4791-9630-97779c3061ad"
         }
       ]
     }
   ],
-  "updated_at": "2027-01-02T03:25:43+03:00"
+  "updated_at": "2027-01-02T03:26:45+03:00"
 }
