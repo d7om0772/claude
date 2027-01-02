@@ -1,0 +1,29 @@
+{
+  "publish_date": "2027-01-03",
+  "trial": false,
+  "day_number": 9,
+  "required": 1,
+  "videos": [
+    {
+      "id": "2027-01-03-1",
+      "n": 1,
+      "time": "20:00",
+      "stage": "idea",
+      "title": "مكتوب على الكيس قيشا؟ الاسم لحاله ما يكفي",
+      "slug": "geisha-name-not-enough",
+      "qa_rounds": 0,
+      "video_url": null,
+      "cover_ms": null,
+      "seconds": null,
+      "posts": {},
+      "history": [
+        {
+          "stage": "idea",
+          "by": "taqteera-idea-researcher",
+          "at": "2027-01-02T19:57:20+03:00"
+        }
+      ]
+    }
+  ],
+  "updated_at": "2027-01-02T19:57:20+03:00"
+}
