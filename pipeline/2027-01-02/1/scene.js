@@ -199,7 +199,7 @@ start({shots:[
 ],hl:{0:['أحلى'],1:['مرارتها'],2:['أربعين'],3:['ربع'],4:['وقارن'],5:['تجربة'],6:['ثلاثة','وستين']},
 events:[
   ev(.05,'drip',-22),ev(wK+.04,'drip',-22),ev(wAh-.1,'drip',-21),ev(wAh+.04,'glass',-25),ev(wMk,'pour',-25,{len:.8}),
-  ev(cut2,'whoosh',-24),ev(cut2+.4,'bubble',-26,{len:3}),ev(wMx,'tick',-25),ev(wHt-.1,'steam',-25,{len:1.4}),ev(wBi,'pop',-22),ev(wRo,'pop',-22),
+  ev(cut2,'whoosh',-24),ev(cut2+.4,'bubble',-34,{len:3}),ev(wMx,'tick',-25),ev(wHt-.1,'steam',-25,{len:1.4}),ev(wBi,'pop',-22),ev(wRo,'pop',-22),
   ev(cut3+.1,'whoosh',-25),ev(wCo+.1,'tick',-24),ev(wCo+.45,'tick',-24),ev(w40+.3,'tap',-22),ev(wAc,'glass',-24),ev(wMr,'pop',-24),ev(wSw-.1,'drip',-23),
   ev(cut4,'whoosh',-24),ev(wZ-.06,'drip',-21),ev(wH3-.1,'steam',-25,{len:.9}),ev(wKh+.02,'drip',-22),ev(wRb-.12,'drip',-22),ev(wRb+.18,'tap',-22),ev(wZ2,'drip',-21),ev(wTh,'pop',-24),
   ev(cut5,'whip',-24),ev(wQr+.2,'tap',-23),ev(wQb-.1,'pop',-23),ev(wHr,'steam',-26,{len:.8}),ev(wTg,'pop',-22),ev(wTa,'pop',-22),

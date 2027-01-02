@@ -8,10 +8,10 @@
       "id": "2027-01-02-1",
       "n": 1,
       "time": "20:00",
-      "stage": "qa_failed",
+      "stage": "qa_passed",
       "title": "آخر الكوب أحلى من أوله؟ محصولك يتغيّر وهو يبرد",
       "slug": "cooling-cup-flavor",
-      "qa_rounds": 1,
+      "qa_rounds": 2,
       "video_url": null,
       "cover_ms": null,
       "seconds": null,
@@ -47,9 +47,19 @@
           "by": "taqteera-qa-publisher",
           "at": "2027-01-02T03:16:45+03:00",
           "note": "words_clear 0.67 < 0.7: مؤثر الفقاعات cut2+.4 ورا الهوك. خل db -34 أو شيله ثم مكس ورندر وqa.py (مجرّب: 0.85-0.88). لا تعيد الصوت"
+        },
+        {
+          "stage": "produced",
+          "by": "taqteera-producer",
+          "at": "2027-01-02T03:21:22+03:00"
+        },
+        {
+          "stage": "qa_passed",
+          "by": "taqteera-qa-publisher",
+          "at": "2027-01-02T03:25:43+03:00"
         }
       ]
     }
   ],
-  "updated_at": "2027-01-02T03:16:45+03:00"
+  "updated_at": "2027-01-02T03:25:43+03:00"
 }
